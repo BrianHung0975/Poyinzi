@@ -2,7 +2,11 @@
  * @OnlyCurrentDoc
  */
 
-function onOpen() {
+function onInstall(e) {
+  onOpen(e);
+}
+
+function onOpen(e) {
   DocumentApp.getUi()
     .createMenu('破音字標注 Poyinzi')
     .addItem('開啟破音字校正', 'showNativeSidebar')
