@@ -104,9 +104,13 @@ function changePhonetic(payload) {
 
       // 1. 取得原本第一個字的樣式屬性 (包含大小、粗體、文字顏色、背景色等)
       var originalAttributes = textElement.getAttributes(startOffset);
+      var originalFont = originalAttributes[DocumentApp.Attribute.FONT_FAMILY] || '';
       
-      // 2. 覆寫字體屬性：確保修改後一定是「字嗨注音標楷體」，否則注音出不來
-      originalAttributes[DocumentApp.Attribute.FONT_FAMILY] = 'Bpmf Zihi Kai Std';
+      // 2. 若原本已是 Bpmf 系列注音字型（如 Bpmf Huninn、Bpmf Iansui、Bpmf Zihi Kai Std），則保留原字型；
+      //    否則補套預設「字嗨注音標楷體」，確保注音能正常顯示
+      if (originalFont.indexOf('Bpmf ') !== 0) {
+        originalAttributes[DocumentApp.Attribute.FONT_FAMILY] = 'Bpmf Zihi Kai Std';
+      }
 
       // 3. 刪除原本的字
       textElement.deleteText(startOffset, endOffset);

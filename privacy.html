@@ -22,10 +22,11 @@
 
 <div class="container">
     <h1>隱私權政策 (Privacy Policy)</h1>
-    <p>最後更新日期：2026年4月11日</p>
+    <p>最後更新日期：2026年12月11日 (Last Updated: December 11, 2026)</p>
 
     <div class="compliance-box">
         <strong>Google API Services User Data Policy Compliance:</strong><br>
+        <span class="eng-text" style="margin-top: 6px; color: #3c4043;">Poyinzi's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank">Google API Services User Data Policy</a>, including the Limited Use requirements.</span>
         本外掛對從 Google API 接收到的資訊的使用與處理，將遵循 <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank">Google API 服務使用者資料政策</a>，包括其中的「有限使用」要求。
     </div>
 
@@ -49,19 +50,33 @@
     </section>
 
     <section>
-        <h2>3. 第三方服務 (Third-Party Services)</h2>
-        <span class="eng-text">The Add-on uses Google Fonts to render the "Bpmf Zihi Kai Std" font. No data is shared with other third parties.</span>
-        <p>本外掛僅使用 Google Fonts 服務來載入「字嗨注音標楷體 (Bpmf Zihi Kai Std)」以正確顯示注音。除此之外，我們<strong>不會</strong>與任何第三方共享您的數據或文件內容。</p>
+        <h2>3. 資料共享、傳輸與揭露 (Data Sharing, Transfer, and Disclosure)</h2>
+        <span class="eng-text">We do NOT share, transfer, sell, or disclose any Google user data or document content to any third parties, advertisers, data brokers, or external AI/ML models. No user data is shared with third-party services. The Add-on only loads the public "Bpmf Zihi Kai Std" font stylesheet from Google Fonts to render Zhuyin characters in the sidebar, without transmitting any document content or personal user data.</span>
+        <p>本外掛<strong>不會</strong>將任何 Google 使用者資料或文件內容共享、傳輸、出售或揭露給任何第三方（包含廣告商、資料仲介或外部 AI 模型）。我們不與任何第三方共享您的資料；側邊欄僅從 Google Fonts 載入公開的「字嗨注音標楷體 (Bpmf Zihi Kai Std)」字型樣式以顯示注音，該過程不會傳送任何文件內容或個人資料。</p>
     </section>
 
     <section>
-        <h2>4. 資料保留 (Data Retention)</h2>
-        <span class="eng-text">Since we do not collect any data, no data retention policy applies.</span>
-        <p>由於本外掛不具備後端資料庫，且不收集任何使用者資訊，因此不適用資料保留政策。您的資料始終留在您的 Google 文件™中。</p>
+        <h2>4. 敏感資料保護機制 (Data Protection Mechanisms)</h2>
+        <span class="eng-text">To protect sensitive Google user data, the Add-on implements the following security and data protection mechanisms:
+        <br>- <strong>Encryption in Transit:</strong> All interactions between Google Docs™ and Google Apps Script occur strictly over HTTPS/TLS-encrypted connections managed by Google.
+        <br>- <strong>Isolated Execution &amp; Zero External Storage:</strong> All text reading and phonetic replacement are processed ephemerally in memory within Google's isolated Apps Script runtime sandbox. No external servers, third-party databases, or persistent logs/caches are used.
+        <br>- <strong>Minimum Scope Isolation:</strong> Using the <code>documents.currentonly</code> (<code>@OnlyCurrentDoc</code>) scope, the Add-on can only access the user-selected text in the currently active document upon explicit user action, and cannot access any other files in Google Drive™.</span>
+        <p>為保護敏感的 Google 使用者資料，本外掛採取以下安全與資料保護機制：</p>
+        <ul>
+            <li><strong>傳輸加密：</strong>所有 Google Docs™ 與 Google Apps Script 之間的資料互動，皆全程透過 Google 管理的 HTTPS/TLS 加密連線傳輸。</li>
+            <li><strong>隔離執行與零外部儲存：</strong>所有文字讀取與破音字替換僅在 Google Apps Script 受控沙盒環境的記憶體中即時處理；不使用任何外部伺服器、第三方資料庫，也不會留存或快取任何文件內容。</li>
+            <li><strong>最小權限隔離：</strong>透過 <code>documents.currentonly</code>（<code>@OnlyCurrentDoc</code>）權限限制，本外掛僅能在使用者主動操作時存取目前開啟文件中的反白選取範圍，無法存取您的其他 Google Drive™ 檔案。</li>
+        </ul>
     </section>
 
     <section>
-        <h2>5. 聯絡方式 (Contact)</h2>
+        <h2>5. 資料保留 (Data Retention)</h2>
+        <span class="eng-text">Since we do not collect or store any Google user data on external servers, no data retention policy applies. All document content remains solely within your Google Docs™ document.</span>
+        <p>由於本外掛不具備後端資料庫，且不收集或儲存任何使用者資訊，因此不適用資料保留政策。您的資料始終留在您的 Google 文件™中。</p>
+    </section>
+
+    <section>
+        <h2>6. 聯絡方式 (Contact)</h2>
         <span class="eng-text">If you have any questions about this Privacy Policy, please contact the developer:</span>
         <p>
             <strong>開發者：</strong>BrianHung<br>
@@ -70,7 +85,7 @@
     </section>
 
     <div class="footer">
-        <p>Google Docs™ is a trademark of Google LLC.</p>
+        <p>Google Docs™ and Google Drive™ are trademarks of Google LLC.</p>
         <p><a href="index.html">← 返回首頁 (Back to Home)</a></p>
     </div>
 </div>
