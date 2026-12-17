@@ -7,10 +7,15 @@ function onInstall(e) {
 }
 
 function onOpen(e) {
-  DocumentApp.getUi()
-    .createMenu('破音字標注 Poyinzi')
+  var ui = DocumentApp.getUi();
+  ui.createMenu('破音字標注 Poyinzi')
     .addItem('開啟破音字校正', 'showNativeSidebar')
-    .addItem('一鍵套用注音字型 (反白文字)', 'applyMagicFontToSelection')
+    .addSubMenu(
+      ui.createMenu('一鍵套用注音字型 (反白文字)')
+        .addItem('Bpmf Zihi Kai Std（字嗨注音標楷）', 'applyFontZihiKai')
+        .addItem('Bpmf Huninn（字嗨注音粉圓）', 'applyFontHuninn')
+        .addItem('Bpmf Iansui（字嗨注音芫荽）', 'applyFontIansui')
+    )
     .addToUi();
 }
 
@@ -21,8 +26,21 @@ function showNativeSidebar() {
   DocumentApp.getUi().showSidebar(html);
 }
 
+function applyFontZihiKai() {
+  return applyMagicFontToSelection('Bpmf Zihi Kai Std');
+}
+
+function applyFontHuninn() {
+  return applyMagicFontToSelection('Bpmf Huninn');
+}
+
+function applyFontIansui() {
+  return applyMagicFontToSelection('Bpmf Iansui');
+}
+
 // 自動幫反白的文字套用字型 (不強制改變字體大小)
-function applyMagicFontToSelection() {
+function applyMagicFontToSelection(fontFamily) {
+  var targetFont = fontFamily || 'Bpmf Zihi Kai Std';
   var doc = DocumentApp.getActiveDocument();
   var selection = doc.getSelection();
   
@@ -41,12 +59,11 @@ function applyMagicFontToSelection() {
       if (end === -1) end = text.getText().length - 1;
 
       if (end >= start) {
-        // 1. 套用字嗨注音標楷
-        text.setFontFamily(start, end, "Bpmf Zihi Kai Std");
+        text.setFontFamily(start, end, targetFont);
       }
     }
   });
-  return "✨ 字型套用與排版完成！";
+  return "✨ 已套用 " + targetFont + "！";
 }
 
 function getSelectedChar() {
@@ -65,8 +82,14 @@ function getSelectedChar() {
   var selectedText = textElement.asText().getText().substring(startOffset, endOffset + 1);
   var match = selectedText.match(/[\u4e00-\u9fa5]/);
   if (!match) return { error: '沒有找到中文字喔！' };
+
+  var charOffset = startOffset + match.index;
+  var fontFamily = textElement.asText().getFontFamily(charOffset) || '';
+  if (fontFamily.indexOf('Bpmf ') !== 0) {
+    fontFamily = 'Bpmf Zihi Kai Std';
+  }
   
-  return { success: true, char: match[0] };
+  return { success: true, char: match[0], fontFamily: fontFamily };
 }
 
 function changePhonetic(payload) {
