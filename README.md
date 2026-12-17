@@ -1,6 +1,6 @@
 # 破音字標注 Poyinzi
 
-解決 Google Docs™ 無法標注破音字的工具。
+解決 Google Docs™ 無法註破音字的工具。
 Solution tools for fixing the inability to annotate phonetic tone marks (Zhuyin) in Google Docs™.
 
 ## 專案簡介 Project Overview
