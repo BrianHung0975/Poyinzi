@@ -325,6 +325,36 @@
             border-top: 1px solid var(--border);
         }
 
+        .faq-list {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            margin-top: 18px;
+        }
+
+        .faq-item {
+            padding: 16px 20px;
+            border: 1px solid var(--border);
+            border-left: 4px solid var(--teal);
+            border-radius: 10px;
+            background: #FAFCFC;
+        }
+
+        .faq-item h3 {
+            margin: 0 0 6px;
+            color: var(--navy);
+            font-size: 16px;
+            font-weight: 700;
+            line-height: 1.45;
+        }
+
+        .faq-item p {
+            margin: 0;
+            color: var(--text);
+            font-size: 15px;
+            line-height: 1.65;
+        }
+
         .terms-box {
             font-size: 0.92rem;
             color: var(--muted);
@@ -425,6 +455,10 @@
                 grid-template-columns: 1fr;
             }
 
+            .faq-item {
+                padding: 14px 16px;
+            }
+
             .lang-switch {
                 padding: 4px 12px;
                 font-size: 12px;
@@ -444,6 +478,10 @@
             <a href="#how-to-use">
                 <span data-lang="zh">使用說明</span>
                 <span data-lang="en">How to Use</span>
+            </a>
+            <a href="#faq">
+                <span data-lang="zh">常見問題</span>
+                <span data-lang="en">FAQ</span>
             </a>
             <a href="#terms">
                 <span data-lang="zh">服務條款</span>
@@ -601,6 +639,49 @@
                                 alt="STEP 03：反白單一破音字，點擊讀取並選擇正確讀音"
                                 width="1920" height="1200" loading="lazy" decoding="async">
                         </picture>
+                    </article>
+                </div>
+            </section>
+
+            <section id="faq">
+                <h2 data-lang="zh">常見問題</h2>
+                <h2 data-lang="en">FAQ</h2>
+
+                <p data-lang="zh">安裝後找不到外掛嗎？請依以下三點快速排查：</p>
+                <p data-lang="en">Can't find the add-on after installing? Check these three quick tips:</p>
+
+                <div class="faq-list">
+                    <article class="faq-item">
+                        <div data-lang="zh">
+                            <h3>為什麼在 Chrome 擴充功能裡找不到破音字標注 Poyinzi？</h3>
+                            <p>破音字標注 Poyinzi 是 <strong>Google 文件™（Google Docs™）專屬外掛</strong>，不是 Chrome 瀏覽器擴充功能，因此不會出現在 Chrome 網址列右側的擴充功能列或擴充功能清單中。</p>
+                        </div>
+                        <div data-lang="en">
+                            <h3>Why can't I find Poyinzi in Chrome extensions?</h3>
+                            <p>Poyinzi is a <strong>Google Docs™ Editor Add-on</strong>, not a Chrome browser extension, so it will not appear in Chrome's extension bar or extensions list.</p>
+                        </div>
+                    </article>
+
+                    <article class="faq-item">
+                        <div data-lang="zh">
+                            <h3>安裝完成後要從哪裡開啟？</h3>
+                            <p>請先<strong>重新整理</strong>已開啟的 Google 文件™分頁，接著於文件上方選單點擊 <strong>擴充功能（Extensions）→ 破音字標注 Poyinzi</strong> 即可開啟使用。</p>
+                        </div>
+                        <div data-lang="en">
+                            <h3>Where do I open it after installing?</h3>
+                            <p><strong>Refresh</strong> any already-open Google Docs™ tab, then open the top menu <strong>Extensions → 破音字標注 Poyinzi</strong>.</p>
+                        </div>
+                    </article>
+
+                    <article class="faq-item">
+                        <div data-lang="zh">
+                            <h3>我已經用個人帳號安裝了，為什麼還是看不到？</h3>
+                            <p>若瀏覽器同時登入多個 Google 帳號，請確認目前開啟文件的帳號與安裝 Poyinzi 的帳號一致；若使用學校或公司帳號，外掛也可能受 Google Workspace 管理員政策限制。</p>
+                        </div>
+                        <div data-lang="en">
+                            <h3>I installed it on my personal account, why isn't it showing up?</h3>
+                            <p>If you are signed into multiple Google accounts in your browser, verify that the active account on the Google Doc matches the account used to install Poyinzi. Note that school or work accounts may also be restricted by Google Workspace IT admin policies.</p>
+                        </div>
                     </article>
                 </div>
             </section>
