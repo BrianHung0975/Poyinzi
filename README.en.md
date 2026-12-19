@@ -8,7 +8,7 @@ A Google Docs™ add-on designed for educators to apply Bpmf Zhuyin phonetic fon
 - **Google Workspace Marketplace**: [Install Poyinzi on Marketplace](https://workspace.google.com/marketplace/app/%E7%A0%B4%E9%9F%B3%E5%AD%97%E6%A8%99%E6%B3%A8_poyinzi/619911617707)
 - **Privacy Policy**: [privacy.html](privacy.html) (Live: <https://brianhung0975.github.io/Poyinzi/privacy.html>)
 
-![Poyinzi Overview Preview](images/1-overview.png)
+![Poyinzi Overview Preview](images/banner.jpg)
 
 ## Project Overview
 
