@@ -33,6 +33,14 @@ This repository hosts the official GitHub Pages website for **Poyinzi (破音字
 2. **Open the Sidebar**: Select `Extensions → 破音字標注 Poyinzi → 開啟破音字校正側邊欄`.
 3. **Correct Heteronyms**: Highlight text or click **Load** to scan the full document, review readings (with optional common-character filtering, keyboard shortcuts, or Gemini AI), and click **Apply All**.
 
+### FAQ (Can't Find the Add-on?)
+- **Why can't I find Poyinzi in Chrome extensions?**  
+  Poyinzi is a **Google Docs™ Editor Add-on**, not a Chrome browser extension, so it will not appear in Chrome's extension bar or extensions list.
+- **Where do I open it after installing?**  
+  **Refresh** any already-open Google Docs™ tab, then open the top menu **Extensions → 破音字標注 Poyinzi**.
+- **I installed it on my personal account, why isn't it showing up?**  
+  If you are signed into multiple Google accounts in your browser, verify that the active account on the Google Doc matches the account used to install Poyinzi. Note that school or work accounts may also be restricted by Google Workspace IT admin policies.
+
 ## Repository Structure
 
 ```text
