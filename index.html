@@ -7,14 +7,14 @@
     <meta name="google-site-verification" content="X2s4MaW24voWbOD4_dw6heNhtnlnijRFmhwp71yTvvg" />
     <title>破音字標注 Poyinzi - 官方網站</title>
     <meta name="description" content="專為教育工作者設計的 Google Docs™ 擴充功能，一鍵套用注音字型並智慧校正破音字讀音。">
-    <link rel="icon" type="image/jpeg" href="https://brianhung0975.github.io/Poyinzi/logo.jpg">
-    <link rel="apple-touch-icon" href="https://brianhung0975.github.io/Poyinzi/logo.jpg">
+    <link rel="icon" type="image/jpeg" href="images/logo.jpg">
+    <link rel="apple-touch-icon" href="images/logo.jpg">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="破音字標注 Poyinzi">
     <meta property="og:title" content="破音字標注 Poyinzi - 官方網站">
     <meta property="og:description" content="解決 Google Docs™ 無法標註破音字的工具，支援三種 Bpmf 注音字型與側邊欄即時校正。">
     <meta property="og:url" content="https://brianhung0975.github.io/Poyinzi/">
-    <meta property="og:image" content="https://brianhung0975.github.io/Poyinzi/1-overview.png">
+    <meta property="og:image" content="https://brianhung0975.github.io/Poyinzi/images/1-overview.png">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -136,20 +136,17 @@
 
         .hero-media {
             display: flex;
-            justify-content: flex-end;
+            justify-content: center;
             align-items: center;
         }
 
         .hero-visual {
             display: block;
-            width: 100%;
-            max-width: 360px;
-            max-height: 225px;
+            width: 240px;
+            max-width: 100%;
             height: auto;
-            object-fit: cover;
-            border-radius: 10px;
-            border: 1px solid rgba(255, 255, 255, 0.2);
-            box-shadow: 0 10px 24px rgba(0, 0, 0, 0.26);
+            object-fit: contain;
+            filter: drop-shadow(0 8px 18px rgba(0, 0, 0, 0.28));
         }
 
         .lang-switch {
@@ -168,24 +165,6 @@
             background: var(--teal);
             border-color: var(--teal);
             transform: translateY(-1px);
-        }
-
-        .install-card {
-            padding: 22px 24px;
-            border: 1px solid #CBE0E3;
-            border-left: 4px solid var(--teal);
-            border-radius: 12px;
-            background: var(--teal-light);
-            margin-top: 16px;
-        }
-
-        .install-card ol {
-            margin: 0 0 18px;
-            padding-left: 20px;
-        }
-
-        .install-card li {
-            margin-bottom: 6px;
         }
 
         .btn-install {
@@ -411,12 +390,13 @@
             }
 
             .hero-media {
+                order: -1;
                 justify-content: center;
             }
 
             .hero-visual {
+                width: 190px;
                 max-width: 100%;
-                max-height: none;
             }
 
             .content {
@@ -444,10 +424,6 @@
 
     <div class="container">
         <nav class="nav" aria-label="主要導覽">
-            <a href="#install">
-                <span data-lang="zh">安裝方式</span>
-                <span data-lang="en">Install</span>
-            </a>
             <a href="#features">
                 <span data-lang="zh">功能特色</span>
                 <span data-lang="en">Features</span>
@@ -497,41 +473,14 @@
                     </div>
                 </div>
                 <div class="hero-media">
-                    <img class="hero-visual" src="1-overview.png"
-                        alt="破音字標注 Poyinzi Google Docs 注音套用與破音字校正側邊欄預覽"
-                        width="2560" height="1600" fetchpriority="high">
+                    <img class="hero-visual" src="images/logo-mark.png"
+                        alt="破音字標注 Poyinzi 標誌"
+                        width="536" height="274" fetchpriority="high">
                 </div>
             </div>
         </header>
 
         <main class="content">
-            <section id="install">
-                <h2 data-lang="zh">安裝方式</h2>
-                <h2 data-lang="en">How to Install</h2>
-
-                <div class="install-card">
-                    <ol data-lang="zh">
-                        <li>點擊下方按鈕前往 Google Workspace Marketplace 頁面。</li>
-                        <li>點擊「安裝」並選擇您的 Google 帳號完成授權。</li>
-                        <li>安裝完成後開啟任一份 Google 文件™，於上方「擴充功能 (Extensions)」選單即可找到「破音字標注 Poyinzi」。</li>
-                    </ol>
-                    <ol data-lang="en">
-                        <li>Click the button below to open the Google Workspace Marketplace listing.</li>
-                        <li>Click <strong>Install</strong> and authorize with your Google account.</li>
-                        <li>Open any Google Docs™ document and find <strong>破音字標注 Poyinzi</strong> under
-                            <strong>Extensions</strong>.
-                        </li>
-                    </ol>
-
-                    <a class="btn-install"
-                        href="https://workspace.google.com/marketplace/app/%E7%A0%B4%E9%9F%B3%E5%AD%97%E6%A8%99%E6%B3%A8_poyinzi/619911617707"
-                        target="_blank" rel="noopener">
-                        <span data-lang="zh">前往 Google Workspace Marketplace 安裝</span>
-                        <span data-lang="en">Install from Google Workspace Marketplace</span>
-                    </a>
-                </div>
-            </section>
-
             <section id="features">
                 <h2 data-lang="zh">為什麼需要破音字標注 Poyinzi？</h2>
                 <h2 data-lang="en">Why Poyinzi?</h2>
@@ -600,10 +549,10 @@
                 <div class="guide-steps">
                     <article class="step-card">
                         <picture>
-                            <source type="image/webp" srcset="2-step1-font-960.webp 960w, 2-step1-font-1920.webp 1920w"
+                            <source type="image/webp" srcset="images/2-step1-font-960.webp 960w, images/2-step1-font-1920.webp 1920w"
                                 sizes="(max-width: 680px) calc(100vw - 68px), (max-width: 992px) calc(100vw - 104px), 888px">
-                            <img src="2-step1-font-1920.jpg"
-                                srcset="2-step1-font-960.jpg 960w, 2-step1-font-1920.jpg 1920w"
+                            <img src="images/2-step1-font-1920.jpg"
+                                srcset="images/2-step1-font-960.jpg 960w, images/2-step1-font-1920.jpg 1920w"
                                 sizes="(max-width: 680px) calc(100vw - 68px), (max-width: 992px) calc(100vw - 104px), 888px"
                                 alt="STEP 01：反白文字，點擊擴充功能 → 破音字標注 Poyinzi → 一鍵套用注音字型 (反白文字)"
                                 width="1920" height="1200" loading="lazy" decoding="async">
@@ -619,10 +568,10 @@
 
                     <article class="step-card">
                         <picture>
-                            <source type="image/webp" srcset="3-step2-sidebar-960.webp 960w, 3-step2-sidebar-1920.webp 1920w"
+                            <source type="image/webp" srcset="images/3-step2-sidebar-960.webp 960w, images/3-step2-sidebar-1920.webp 1920w"
                                 sizes="(max-width: 680px) calc(100vw - 68px), (max-width: 992px) calc(100vw - 104px), 888px">
-                            <img src="3-step2-sidebar-1920.jpg"
-                                srcset="3-step2-sidebar-960.jpg 960w, 3-step2-sidebar-1920.jpg 1920w"
+                            <img src="images/3-step2-sidebar-1920.jpg"
+                                srcset="images/3-step2-sidebar-960.jpg 960w, images/3-step2-sidebar-1920.jpg 1920w"
                                 sizes="(max-width: 680px) calc(100vw - 68px), (max-width: 992px) calc(100vw - 104px), 888px"
                                 alt="STEP 02：點擊擴充功能 → 破音字標注 Poyinzi → 開啟破音字校正側邊欄"
                                 width="1920" height="1200" loading="lazy" decoding="async">
@@ -631,10 +580,10 @@
 
                     <article class="step-card">
                         <picture>
-                            <source type="image/webp" srcset="4-step3-heteronym-960.webp 960w, 4-step3-heteronym-1920.webp 1920w"
+                            <source type="image/webp" srcset="images/4-step3-heteronym-960.webp 960w, images/4-step3-heteronym-1920.webp 1920w"
                                 sizes="(max-width: 680px) calc(100vw - 68px), (max-width: 992px) calc(100vw - 104px), 888px">
-                            <img src="4-step3-heteronym-1920.jpg"
-                                srcset="4-step3-heteronym-960.jpg 960w, 4-step3-heteronym-1920.jpg 1920w"
+                            <img src="images/4-step3-heteronym-1920.jpg"
+                                srcset="images/4-step3-heteronym-960.jpg 960w, images/4-step3-heteronym-1920.jpg 1920w"
                                 sizes="(max-width: 680px) calc(100vw - 68px), (max-width: 992px) calc(100vw - 104px), 888px"
                                 alt="STEP 03：反白單一破音字，點擊讀取並選擇正確讀音"
                                 width="1920" height="1200" loading="lazy" decoding="async">
