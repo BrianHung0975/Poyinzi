@@ -1,30 +1,65 @@
+繁體中文 | [English](README.en.md)
+
 # 破音字標注 Poyinzi
 
-解決 Google Docs™ 無法註破音字的工具。
-Solution tools for fixing the inability to annotate phonetic tone marks (Zhuyin) in Google Docs™.
+專為教育工作者設計的 Google Docs™ 擴充功能，一鍵套用注音字型並智慧校正破音字讀音。
 
-## 專案簡介 Project Overview
-這是一款專為教育工作者設計的 Google Docs™ 擴充功能，旨在解決 Google 文件™中無法套用注音字型並智慧校正破音字的問題。
+- **官方網站**：<https://brianhung0975.github.io/Poyinzi/>
+- **Google Workspace Marketplace**：[前往安裝 破音字標注 Poyinzi](https://workspace.google.com/marketplace/app/%E7%A0%B4%E9%9F%B3%E5%AD%97%E6%A8%99%E6%B3%A8_poyinzi/619911617707)
+- **隱私權政策**：[privacy.html](privacy.html)（線上版：<https://brianhung0975.github.io/Poyinzi/privacy.html>）
 
-This is a Google Docs™ Add-on designed for educators, aiming to solve the issue of applying phonetic fonts and intelligently correcting heteronyms in Google Docs™.
+![破音字標注 Poyinzi 預覽](images/1-overview.png)
 
-## 主要功能 Features
-- **🎨 一鍵套用注音字型**：快速為選取文字套用注音字型。
-- **🔍 智慧掃描破音字**：自動偵測可能的破音字。
-- **✅ 即時校正面板**：提供直觀的面板進行人工校正。
-- **☁️ 完全本地運算**：所有的處理都在 Google Apps Script 環境內完成，確保隱私。
+## 專案簡介
 
-## 支援與回饋 Support & Feedback
-如果您有任何問題或建議，歡迎透過以下表單與我聯絡：
-If you have any questions or suggestions, please contact me via the following form:
+本儲存庫為 **破音字標注 Poyinzi** 的官方網站（GitHub Pages）。Poyinzi 是一款專為繁體中文教材製作與教育工作者打造的 Google Docs™ 擴充功能，旨在解決 Google 文件™中無法直接套用注音字型並校正破音字讀音的問題。
 
-**支援表單 Support Form：** [Google 表單 (Google Forms)](https://forms.gle/PdeWb9z8v6pLjBLv7)
+## 主要功能
 
-## 最近更新 Recent Updates
-- **📋 支援管道更新**：改用 Google 表單作為主要的支援與回饋管道，以便更好地追蹤您的建議。
-- **🚀 介面優化**：導覽列支援中英文換行，並加入微動態效果，提升視覺層次。
+- **一鍵套用三種注音字型**：快速套用 `Bpmf Zihi Kai Std`（字嗨注音標楷）、`Bpmf Huninn`（粉圓）與 `Bpmf Iansui`（芫荽），並保留原本的字體大小。
+- **智慧掃描破音字變體**：反白單一中文字即可自動偵測該字支援的所有注音讀音變體，不需手動查表輸入 IVS 變體碼。
+- **所見即所得校正側邊欄**：側邊欄即時依原文字型預覽各讀音，點擊即可替換並保留粗體、顏色與底色格式。
+- **完全本地安全運算**：所有文字掃描與注音轉換皆在您個人的 Google Apps Script 環境內完成，不收集或傳送文件內容至外部伺服器。
 
-## 授權條款 License
+## 安裝與使用方式
+
+### 安裝步驟
+1. 前往 [Google Workspace Marketplace 頁面](https://workspace.google.com/marketplace/app/%E7%A0%B4%E9%9F%B3%E5%AD%97%E6%A8%99%E6%B3%A8_poyinzi/619911617707)。
+2. 點擊「安裝」並選擇您的 Google 帳號完成授權。
+3. 開啟任一份 Google 文件™，於上方「擴充功能 (Extensions)」選單即可找到「破音字標注 Poyinzi」。
+
+### 使用流程
+1. **套用注音字型**：反白文字後，點擊 `擴充功能 → 破音字標注 Poyinzi → 一鍵套用注音字型`。
+2. **開啟側邊欄**：點擊 `擴充功能 → 破音字標注 Poyinzi → 開啟破音字校正側邊欄`。
+3. **校正破音字**：反白單一破音字，點擊側邊欄的「讀取」並選擇正確讀音。
+
+## 儲存庫結構
+
+```text
+.
+├── index.html          # 官方網站主頁（繁體中文 / 英文切換）
+├── privacy.html        # 隱私權政策頁面
+├── README.md           # 繁體中文說明文件
+├── README.en.md        # 英文說明文件
+└── images/             # 網站 Logo、橫幅與使用步驟截圖（含響應式 WebP / JPEG）
+    ├── logo-transparent.png
+    ├── logo.jpg
+    ├── 1-overview.png
+    ├── 2-step1-font*
+    ├── 3-step2-sidebar*
+    ├── 4-step3-heteronym*
+    └── banner*
+```
+
+## 支援與回饋
+
+如果您有任何問題、建議或回報，歡迎透過以下方式聯絡：
+
+- **支援表單**：[Google 表單](https://forms.gle/PdeWb9z8v6pLjBLv7)
+- **聯絡信箱**：[brianhung0975@gmail.com](mailto:brianhung0975@gmail.com)
+
+## 授權與聲明
+
 © 2026 破音字標注 Poyinzi. 版權所有。
 
-Google Docs™ is a trademark of Google LLC.
+Google Docs™ is a trademark of Google LLC. 本外掛與 Google LLC 無隸屬或背書關係。
