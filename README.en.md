@@ -42,6 +42,7 @@ This repository hosts the official GitHub Pages website for **Poyinzi (破音字
 ├── README.md           # Traditional Chinese README
 ├── README.en.md        # English README
 └── images/             # Logo, banner, and step-by-step screenshots (with responsive WebP / JPEG variants)
+    ├── logo-mark.png
     ├── logo-transparent.png
     ├── logo.jpg
     ├── 1-overview.png

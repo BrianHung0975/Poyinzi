@@ -42,6 +42,7 @@
 ├── README.md           # 繁體中文說明文件
 ├── README.en.md        # 英文說明文件
 └── images/             # 網站 Logo、橫幅與使用步驟截圖（含響應式 WebP / JPEG）
+    ├── logo-mark.png
     ├── logo-transparent.png
     ├── logo.jpg
     ├── 1-overview.png
