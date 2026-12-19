@@ -206,8 +206,19 @@
             box-shadow: 0 6px 16px rgba(19, 43, 76, 0.28);
         }
 
+        a:focus-visible,
+        button:focus-visible {
+            outline: 2px solid var(--teal);
+            outline-offset: 2px;
+        }
+
+        .hero a:focus-visible {
+            outline: 2px solid #FFFFFF;
+            outline-offset: 2px;
+        }
+
         .content {
-            padding: 28px 36px 36px;
+            padding: 28px 36px 0;
         }
 
         .nav {
@@ -272,11 +283,11 @@
             background: #FAFCFC;
         }
 
-        .feature-item strong {
-            display: block;
+        .feature-item h3 {
+            margin: 0 0 6px;
             color: var(--navy);
             font-size: 16px;
-            margin-bottom: 6px;
+            font-weight: 700;
         }
 
         .guide-steps {
@@ -333,10 +344,25 @@
             border: 1px solid var(--border);
         }
 
+        .terms-box:focus-visible {
+            outline: 3px solid var(--teal);
+            outline-offset: 2px;
+        }
+
+        .terms-box h3 {
+            font-size: 1em;
+            font-weight: 700;
+            margin: 1em 0 0;
+        }
+
+        .terms-box h3 + p {
+            margin-top: 0;
+        }
+
         footer {
             text-align: center;
-            margin-top: 48px;
-            padding-top: 24px;
+            margin: 48px 36px 0;
+            padding: 24px 0 36px;
             border-top: 1px solid var(--border);
             font-size: 14px;
             color: var(--muted);
@@ -394,7 +420,12 @@
             }
 
             .content {
-                padding: 22px 18px 24px;
+                padding: 22px 18px 0;
+            }
+
+            footer {
+                margin: 48px 18px 0;
+                padding: 24px 0 24px;
             }
 
             .feature-grid {
@@ -412,7 +443,7 @@
 <body class="lang-zh">
 
     <div class="container">
-        <nav class="nav">
+        <nav class="nav" aria-label="主要導覽">
             <a href="#install">
                 <span data-lang="zh">安裝方式</span>
                 <span data-lang="en">Install</span>
@@ -473,7 +504,7 @@
             </div>
         </header>
 
-        <div class="content">
+        <main class="content">
             <section id="install">
                 <h2 data-lang="zh">安裝方式</h2>
                 <h2 data-lang="en">How to Install</h2>
@@ -512,45 +543,45 @@
                 <div class="feature-grid">
                     <div class="feature-item">
                         <div data-lang="zh">
-                            <strong>一鍵套用三種注音字型</strong>
+                            <h3>一鍵套用三種注音字型</h3>
                             可自由套用 <code>Bpmf Zihi Kai Std</code>（字嗨注音標楷）、<code>Bpmf Huninn</code>（粉圓）與
                             <code>Bpmf Iansui</code>（芫荽），並保留原字體大小。
                         </div>
                         <div data-lang="en">
-                            <strong>Three Bpmf Zhuyin Fonts</strong>
+                            <h3>Three Bpmf Zhuyin Fonts</h3>
                             Apply <code>Bpmf Zihi Kai Std</code>, <code>Bpmf Huninn</code>, or <code>Bpmf Iansui</code>
                             in one click while keeping your original font size.
                         </div>
                     </div>
                     <div class="feature-item">
                         <div data-lang="zh">
-                            <strong>智慧掃描破音字變體</strong>
+                            <h3>智慧掃描破音字變體</h3>
                             反白單一中文字即可自動偵測該字支援的所有注音讀音變體，不需手動查表輸入變體碼。
                         </div>
                         <div data-lang="en">
-                            <strong>Smart Heteronym Detection</strong>
+                            <h3>Smart Heteronym Detection</h3>
                             Highlight a single Chinese character to automatically detect all available Zhuyin
                             pronunciation variants without manual IVS codes.
                         </div>
                     </div>
                     <div class="feature-item">
                         <div data-lang="zh">
-                            <strong>所見即所得側邊欄</strong>
+                            <h3>所見即所得側邊欄</h3>
                             側邊欄即時依原文字型預覽各讀音，點擊即可替換並保留粗體、顏色與底色格式。
                         </div>
                         <div data-lang="en">
-                            <strong>WYSIWYG Correction Sidebar</strong>
+                            <h3>WYSIWYG Correction Sidebar</h3>
                             Preview every pronunciation in your selected font and apply it while preserving bold, text
                             color, and highlight formatting.
                         </div>
                     </div>
                     <div class="feature-item">
                         <div data-lang="zh">
-                            <strong>完全本地安全運算</strong>
+                            <h3>完全本地安全運算</h3>
                             所有處理皆在您的 Google Apps Script 環境內完成，不收集或傳送文件內容至外部伺服器。
                         </div>
                         <div data-lang="en">
-                            <strong>100% Local Privacy</strong>
+                            <h3>100% Local Privacy</h3>
                             All processing runs inside your Google Apps Script environment. No document content is
                             collected or sent to external servers.
                         </div>
@@ -619,57 +650,59 @@
             </section>
 
             <section id="terms">
-                <h2 data-lang="zh">服務條款</h2>
-                <h2 data-lang="en">Terms of Service</h2>
+                <h2 id="terms-heading">
+                    <span data-lang="zh">服務條款</span>
+                    <span data-lang="en">Terms of Service</span>
+                </h2>
 
-                <div class="terms-box">
+                <div class="terms-box" tabindex="0" role="region" aria-labelledby="terms-heading">
                     <div data-lang="zh">
                         <p>歡迎使用「破音字標注 Poyinzi」(以下簡稱「本外掛」)。當您安裝或使用本外掛時，即表示您同意以下條款：</p>
-                        <p><strong>1. 服務內容</strong><br>
-                            本外掛為一個輔助教學工具，旨在提供 Google 文件™中的注音字型套用與破音字校正功能。本服務完全免費提供。</p>
-                        <p><strong>2. 使用規範</strong><br>
-                            您可以將本外掛用於教育、個人或商業用途。您不得嘗試破解、反編譯或干擾本外掛運作。</p>
-                        <p><strong>3. 免責聲明</strong><br>
-                            <strong>重要：</strong>本外掛依「現況」提供。開發者不保證注音轉換結果 100%
+                        <h3>1. 服務內容</h3>
+                        <p>本外掛為一個輔助教學工具，旨在提供 Google 文件™中的注音字型套用與破音字校正功能。本服務完全免費提供。</p>
+                        <h3>2. 使用規範</h3>
+                        <p>您可以將本外掛用於教育、個人或商業用途。您不得嘗試破解、反編譯或干擾本外掛運作。</p>
+                        <h3>3. 免責聲明</h3>
+                        <p><strong>重要：</strong>本外掛依「現況」提供。開發者不保證注音轉換結果 100%
                             正確。使用者在列印考卷前，應負起最後校對之責任。對於因使用本外掛而產生的任何教學失誤、成績爭議，開發者不承擔法律責任。
                         </p>
-                        <p><strong>4. 智慧財產權</strong><br>
-                            程式碼版權歸開發者「BrianHung」所有。「Bpmf Zihi Kai Std」、「Bpmf Huninn」與「Bpmf Iansui」字型版權歸其原始作者所有。</p>
+                        <h3>4. 智慧財產權</h3>
+                        <p>程式碼版權歸開發者「BrianHung」所有。「Bpmf Zihi Kai Std」、「Bpmf Huninn」與「Bpmf Iansui」字型版權歸其原始作者所有。</p>
                     </div>
 
                     <div data-lang="en">
                         <p>By installing or using "Poyinzi" (the "Add-on"), you agree to the following terms:</p>
-                        <p><strong>1. Service Description</strong><br>
-                            This Add-on is a teaching aid for applying Zhuyin phonetic fonts and correcting heteronyms
+                        <h3>1. Service Description</h3>
+                        <p>This Add-on is a teaching aid for applying Zhuyin phonetic fonts and correcting heteronyms
                             in Google Docs™. The service is provided free of charge.</p>
-                        <p><strong>2. Use of Service</strong><br>
-                            You may use this Add-on for educational, personal, or commercial purposes. Reverse
+                        <h3>2. Use of Service</h3>
+                        <p>You may use this Add-on for educational, personal, or commercial purposes. Reverse
                             engineering, decompiling, or interfering with the Add-on is prohibited.</p>
-                        <p><strong>3. Disclaimer</strong><br>
-                            <strong>IMPORTANT:</strong> This tool is provided "as-is". The developer does not guarantee
+                        <h3>3. Disclaimer</h3>
+                        <p><strong>IMPORTANT:</strong> This tool is provided "as-is". The developer does not guarantee
                             100% accuracy. Users are responsible for final proofreading before printing or publishing
                             materials. The developer is not liable for any errors or disputes arising from its use.
                         </p>
-                        <p><strong>4. Intellectual Property</strong><br>
-                            Source code copyright belongs to BrianHung. The "Bpmf Zihi Kai Std", "Bpmf Huninn", and
+                        <h3>4. Intellectual Property</h3>
+                        <p>Source code copyright belongs to BrianHung. The "Bpmf Zihi Kai Std", "Bpmf Huninn", and
                             "Bpmf Iansui" fonts belong to their respective original authors.</p>
                     </div>
                 </div>
             </section>
+        </main>
 
-            <footer>
-                <p data-lang="zh">© 2026 破音字標注 Poyinzi | 開發者：BrianHung<br>
-                    聯絡信箱：<a href="mailto:brianhung0975@gmail.com"
-                        style="color: var(--teal);">brianhung0975@gmail.com</a><br>
-                    Google Docs™ is a trademark of Google LLC. 本外掛與 Google LLC 無隸屬或背書關係。</p>
+        <footer>
+            <p data-lang="zh">© 2026 破音字標注 Poyinzi | 開發者：BrianHung<br>
+                聯絡信箱：<a href="mailto:brianhung0975@gmail.com"
+                    style="color: var(--teal);">brianhung0975@gmail.com</a><br>
+                <span lang="en">Google Docs™ is a trademark of Google LLC.</span> 本外掛與 Google LLC 無隸屬或背書關係。</p>
 
-                <p data-lang="en">© 2026 Poyinzi | Developer: BrianHung<br>
-                    Contact: <a href="mailto:brianhung0975@gmail.com"
-                        style="color: var(--teal);">brianhung0975@gmail.com</a><br>
-                    Google Docs™ is a trademark of Google LLC. This add-on is not affiliated with or endorsed by Google
-                    LLC.</p>
-            </footer>
-        </div>
+            <p data-lang="en">© 2026 Poyinzi | Developer: BrianHung<br>
+                Contact: <a href="mailto:brianhung0975@gmail.com"
+                    style="color: var(--teal);">brianhung0975@gmail.com</a><br>
+                Google Docs™ is a trademark of Google LLC. This add-on is not affiliated with or endorsed by Google
+                LLC.</p>
+        </footer>
     </div>
 
     <script>
