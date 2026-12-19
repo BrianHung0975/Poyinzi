@@ -17,9 +17,9 @@ This repository hosts the official GitHub Pages website for **Poyinzi (破音字
 ## Key Features
 
 - **Three Bpmf Zhuyin Fonts**: Apply `Bpmf Zihi Kai Std`, `Bpmf Huninn`, or `Bpmf Iansui` in one click while preserving your original font size.
-- **Smart Heteronym Detection**: Highlight a single Chinese character to automatically detect all supported Zhuyin pronunciation variants without manually entering IVS codes.
-- **WYSIWYG Correction Sidebar**: Preview every pronunciation in your selected font inside the sidebar and apply it while preserving bold, text color, and highlight formatting.
-- **100% Local Privacy**: All text scanning and phonetic conversion run locally within your Google Apps Script environment; no document content is collected or sent to external servers.
+- **Smart Heteronym Detection &amp; Phrase Hints**: Scan a selection or the entire document to detect common (668) or all heteronyms with local phrase-based reading suggestions—no manual IVS codes needed.
+- **Bilingual Sidebar &amp; Batch Apply**: Includes a Traditional Chinese / English UI, keyboard shortcuts, and font previews, then batch-applies changes while preserving bold, text color, and highlight formatting.
+- **Local-First + Optional Gemini AI**: Core scanning and phrase matching run inside your Google Apps Script environment with no external data transfers. Optional context disambiguation using your own Gemini API key is disabled by default (see [Privacy Policy](privacy.html)).
 
 ## Installation & Usage
 
@@ -31,7 +31,7 @@ This repository hosts the official GitHub Pages website for **Poyinzi (破音字
 ### How to Use
 1. **Apply a Zhuyin Font**: Highlight text and select `Extensions → 破音字標注 Poyinzi → 一鍵套用注音字型`.
 2. **Open the Sidebar**: Select `Extensions → 破音字標注 Poyinzi → 開啟破音字校正側邊欄`.
-3. **Correct Heteronyms**: Highlight a single heteronym character, click **讀取** in the sidebar, and choose the correct pronunciation.
+3. **Correct Heteronyms**: Highlight text or click **Load** to scan the full document, review readings (with optional common-character filtering, keyboard shortcuts, or Gemini AI), and click **Apply All**.
 
 ### FAQ (Can't Find the Add-on?)
 - **Why can't I find Poyinzi in Chrome extensions?**  
@@ -51,13 +51,12 @@ This repository hosts the official GitHub Pages website for **Poyinzi (破音字
 ├── README.en.md        # English README
 └── images/             # Logo, banner, and step-by-step screenshots (with responsive WebP / JPEG variants)
     ├── logo-mark.png
-    ├── logo-transparent.png
     ├── logo.jpg
     ├── 1-overview.png
-    ├── 2-step1-font*
-    ├── 3-step2-sidebar*
-    ├── 4-step3-heteronym*
-    └── banner*
+    ├── 2-step1-font-960/1920.{jpg,webp}
+    ├── 3-step2-sidebar-960/1920.{jpg,webp}
+    ├── 4-step3-heteronym-960/1920.{jpg,webp}
+    └── banner.jpg
 ```
 
 ## Support & Feedback

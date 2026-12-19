@@ -283,7 +283,6 @@
         .feature-item {
             padding: 18px;
             border: 1px solid var(--border);
-            border-top: 3px solid var(--teal);
             border-radius: 10px;
             background: #FAFCFC;
         }
@@ -470,6 +469,35 @@
 <body class="lang-zh">
 
     <div class="container">
+        <header class="hero">
+            <div class="hero-inner">
+                <div class="hero-copy">
+                    <h1 data-lang="zh">破音字標注 Poyinzi</h1>
+                    <h1 data-lang="en">Poyinzi — Zhuyin &amp; Heteronym Tool</h1>
+                    <p class="hero-tagline" data-lang="zh">專為教育工作者設計的 Google Docs™ 擴充功能，一鍵套用注音字型並智慧校正破音字讀音。</p>
+                    <p class="hero-tagline" data-lang="en">One-click Bpmf Zhuyin fonts and a live heteronym correction
+                        sidebar for Google Docs™ educators.</p>
+                    <div class="hero-actions">
+                        <a class="btn-install"
+                            href="https://workspace.google.com/marketplace/app/%E7%A0%B4%E9%9F%B3%E5%AD%97%E6%A8%99%E6%B3%A8_poyinzi/619911617707"
+                            target="_blank" rel="noopener">
+                            <span data-lang="zh">前往 Marketplace 安裝</span>
+                            <span data-lang="en">Install on Marketplace</span>
+                        </a>
+                        <a class="hero-secondary-link" href="#how-to-use">
+                            <span data-lang="zh">查看使用說明</span>
+                            <span data-lang="en">How to Use</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-media">
+                    <img class="hero-visual" src="images/logo-mark.png"
+                        alt="破音字標注 Poyinzi 標誌"
+                        width="536" height="274" fetchpriority="high">
+                </div>
+            </div>
+        </header>
+
         <nav class="nav" aria-label="主要導覽">
             <a href="#features">
                 <span data-lang="zh">功能特色</span>
@@ -502,35 +530,6 @@
             </button>
         </nav>
 
-        <header class="hero">
-            <div class="hero-inner">
-                <div class="hero-copy">
-                    <h1 data-lang="zh">破音字標注 Poyinzi</h1>
-                    <h1 data-lang="en">Poyinzi — Zhuyin &amp; Heteronym Tool</h1>
-                    <p class="hero-tagline" data-lang="zh">專為教育工作者設計的 Google Docs™ 擴充功能，一鍵套用注音字型並智慧校正破音字讀音。</p>
-                    <p class="hero-tagline" data-lang="en">One-click Bpmf Zhuyin fonts and a live heteronym correction
-                        sidebar for Google Docs™ educators.</p>
-                    <div class="hero-actions">
-                        <a class="btn-install"
-                            href="https://workspace.google.com/marketplace/app/%E7%A0%B4%E9%9F%B3%E5%AD%97%E6%A8%99%E6%B3%A8_poyinzi/619911617707"
-                            target="_blank" rel="noopener">
-                            <span data-lang="zh">前往 Marketplace 安裝</span>
-                            <span data-lang="en">Install on Marketplace</span>
-                        </a>
-                        <a class="hero-secondary-link" href="#how-to-use">
-                            <span data-lang="zh">查看使用說明</span>
-                            <span data-lang="en">How to Use</span>
-                        </a>
-                    </div>
-                </div>
-                <div class="hero-media">
-                    <img class="hero-visual" src="images/logo-mark.png"
-                        alt="破音字標注 Poyinzi 標誌"
-                        width="536" height="274" fetchpriority="high">
-                </div>
-            </div>
-        </header>
-
         <main class="content">
             <section id="features">
                 <h2 data-lang="zh">為什麼需要破音字標注 Poyinzi？</h2>
@@ -556,34 +555,31 @@
                     <div class="feature-item">
                         <div data-lang="zh">
                             <h3>智慧掃描破音字變體</h3>
-                            反白單一中文字即可自動偵測該字支援的所有注音讀音變體，不需手動查表輸入變體碼。
+                            支援反白範圍或掃描全文，自動偵測常用（668 字）與全部破音字並透過詞庫推薦預設讀音，免手動查表輸入 IVS 變體碼。
                         </div>
                         <div data-lang="en">
                             <h3>Smart Heteronym Detection</h3>
-                            Highlight a single Chinese character to automatically detect all available Zhuyin
-                            pronunciation variants without manual IVS codes.
+                            Scan a selection or the entire document to detect common (668) or all heteronyms with local phrase-based suggestions—no manual IVS codes needed.
                         </div>
                     </div>
                     <div class="feature-item">
                         <div data-lang="zh">
-                            <h3>所見即所得側邊欄</h3>
-                            側邊欄即時依原文字型預覽各讀音，點擊即可替換並保留粗體、顏色與底色格式。
+                            <h3>雙語即時校正與批次套用</h3>
+                            提供繁體中文／英文介面、鍵盤快捷操作與字型預覽，可一鍵批次套用並保留粗體、顏色與底色格式。
                         </div>
                         <div data-lang="en">
-                            <h3>WYSIWYG Correction Sidebar</h3>
-                            Preview every pronunciation in your selected font and apply it while preserving bold, text
-                            color, and highlight formatting.
+                            <h3>Bilingual Sidebar &amp; Batch Apply</h3>
+                            Preview pronunciations in your chosen font with a zh-TW/English UI and keyboard shortcuts, then batch-apply while preserving bold, color, and highlight formatting.
                         </div>
                     </div>
                     <div class="feature-item">
                         <div data-lang="zh">
-                            <h3>完全本地安全運算</h3>
-                            所有處理皆在您的 Google Apps Script 環境內完成，不收集或傳送文件內容至外部伺服器。
+                            <h3>預設本地運算＋選用 AI 判讀</h3>
+                            核心掃描與詞庫比對全程在 Google Apps Script 內完成，不外傳文件；亦支援自備 Gemini API Key 的選用 AI 上下文判讀（預設關閉）。
                         </div>
                         <div data-lang="en">
-                            <h3>100% Local Privacy</h3>
-                            All processing runs inside your Google Apps Script environment. No document content is
-                            collected or sent to external servers.
+                            <h3>Local-First + Optional Gemini AI</h3>
+                            Core scanning and phrase matching run inside Google Apps Script with no external transfers. Optional context disambiguation using your own Gemini API key is off by default.
                         </div>
                     </div>
                 </div>
@@ -636,7 +632,7 @@
                             <img src="images/4-step3-heteronym-1920.jpg"
                                 srcset="images/4-step3-heteronym-960.jpg 960w, images/4-step3-heteronym-1920.jpg 1920w"
                                 sizes="(max-width: 680px) calc(100vw - 68px), (max-width: 992px) calc(100vw - 104px), 888px"
-                                alt="STEP 03：反白單一破音字，點擊讀取並選擇正確讀音"
+                                alt="STEP 03：反白文字或點擊讀取掃描全文，確認各破音字讀音後一鍵批次套用"
                                 width="1920" height="1200" loading="lazy" decoding="async">
                         </picture>
                     </article>
