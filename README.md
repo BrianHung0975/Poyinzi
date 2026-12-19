@@ -8,7 +8,7 @@
 - **Google Workspace Marketplace**：[前往安裝 破音字標注 Poyinzi](https://workspace.google.com/marketplace/app/%E7%A0%B4%E9%9F%B3%E5%AD%97%E6%A8%99%E6%B3%A8_poyinzi/619911617707)
 - **隱私權政策**：[privacy.html](privacy.html)（線上版：<https://brianhung0975.github.io/Poyinzi/privacy.html>）
 
-![破音字標注 Poyinzi 預覽](images/1-overview.png)
+![破音字標注 Poyinzi 預覽](images/banner.jpg)
 
 ## 專案簡介
 
