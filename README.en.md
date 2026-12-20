@@ -70,21 +70,15 @@ This repository hosts the official GitHub Pages website for **Poyinzi (破音字
 ├── privacy.html                # Privacy Policy page
 ├── README.md                   # Traditional Chinese README
 ├── README.en.md                # English README
-├── images/                     # 2x real-UI screenshots, zoomed callouts, Logo covers, and demo video
+├── images/                     # 2x real-UI screenshots, zoomed callouts, and Logo covers
 │   ├── hero-workspace.{png,webp}
 │   ├── feature-pure-hanzi-zoom.webp
 │   ├── feature-personal-dict.webp
 │   ├── feature-settings-ai.webp
-│   ├── demo.{mp4,webm}
-│   ├── demo-poster.webp
 │   ├── og-cover.jpg
 │   ├── banner.jpg
 │   ├── logo-mark.png
 │   └── logo.jpg
-└── scripts/
-    └── render-assets/          # Playwright Mock Harness to regenerate real-UI screenshots and video
-        ├── package.json
-        └── render.mjs
 ```
 
 ### Regenerating Visual Assets

@@ -1,5 +1,7 @@
 .DS_Store
 .stitch.json
 .agents/
-scripts/render-assets/node_modules/
-scripts/render-assets/tmp/
+scripts/render-assets/
+images/demo.mp4
+images/demo.webm
+images/demo-poster.webp

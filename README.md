@@ -70,21 +70,15 @@ Google Docs™ 注音排版、破音字校正與純國字切換工具（v2.0.0�
 ├── privacy.html                # 隱私權政策頁面
 ├── README.md                   # 繁體中文說明文件
 ├── README.en.md                # 英文說明文件
-├── images/                     # 2x 真實介面截圖、放大特寫、純 Logo 封面與示範影片
+├── images/                     # 2x 真實介面截圖、放大特寫與純 Logo 封面
 │   ├── hero-workspace.{png,webp}
 │   ├── feature-pure-hanzi-zoom.webp
 │   ├── feature-personal-dict.webp
 │   ├── feature-settings-ai.webp
-│   ├── demo.{mp4,webm}
-│   ├── demo-poster.webp
 │   ├── og-cover.jpg
 │   ├── banner.jpg
 │   ├── logo-mark.png
 │   └── logo.jpg
-└── scripts/
-    └── render-assets/          # Playwright Mock Harness（用於重跑渲染真實介面圖與影片）
-        ├── package.json
-        └── render.mjs
 ```
 
 ### 重新渲染官網視覺素材
