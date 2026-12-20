@@ -97,6 +97,15 @@ If you have any questions, suggestions, or bug reports, please reach out:
 - **Support Form**: [Google Forms](https://forms.gle/PdeWb9z8v6pLjBLv7)
 - **Email**: [brianhung0975@gmail.com](mailto:brianhung0975@gmail.com)
 
+## Data Sources & Attribution
+
+Fonts and heteronym data used in this add-on are attributed under their respective upstream licenses:
+
+- **Zhuyin Fonts**: `Bpmf Zihi Kai Std`, `Bpmf Huninn`, and `Bpmf Iansui`, derived from But Ko's (ButTaiwan) [ButTaiwan/bpmfvs](https://github.com/ButTaiwan/bpmfvs) project (**SIL OFL 1.1**). "字嗨" is a registered trademark of ButTaiwan.
+- **Heteronym & Phrase Data**: Derived from `phonic_table_Z.txt` and `poyin_db.txt` in [ButTaiwan/bpmfvs](https://github.com/ButTaiwan/bpmfvs) (Copyright 2020 But Ko, licensed under the [Apache License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0)).
+- **Modifications**: Converted into compact JSON for client-side scanning and annotated with scope levels using the Taiwan MOE references below.
+- **MOE Reading References**: Taiwan Ministry of Education's 2012 *Dictionary of Heteronyms* draft, 2024 Common Pronunciation Survey Report, and dictionary difference table.
+
 ## License & Trademark
 
 © 2026 Poyinzi. All rights reserved.

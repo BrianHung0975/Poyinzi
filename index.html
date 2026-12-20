@@ -2249,13 +2249,13 @@
             background: #F6F8F9;
             padding: 24px;
             border-radius: 12px;
-            height: 260px;
-            overflow-y: scroll;
             border: 1px solid var(--border);
         }
 
         .terms-box h3 { font-size: 14.5px; font-weight: 700; color: var(--navy); margin: 1em 0 0.2em; }
         .terms-box h3 + p { margin-top: 0; }
+        .terms-box > div > p:first-child { margin-top: 0; }
+        .terms-box > div > p:last-child { margin-bottom: 0; }
 
         code {
             font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
@@ -3308,7 +3308,7 @@
                     <h2 id="terms-heading-en" data-lang="en">Terms of Service</h2>
                 </div>
 
-                <div class="terms-box" tabindex="0" role="region" aria-labelledby="terms-heading">
+                <div class="terms-box" role="region" aria-labelledby="terms-heading">
                     <div data-lang="zh">
                         <p>歡迎使用「破音字標注 Poyinzi」(以下簡稱「本外掛」)。當您安裝或使用本外掛時，即表示您同意以下條款：</p>
                         <h3>1. 服務內容</h3>
@@ -3317,8 +3317,8 @@
                         <p>您可以將本外掛用於教育、個人或商業用途。您不得嘗試破解、反編譯或干擾本外掛運作。</p>
                         <h3>3. 免責聲明</h3>
                         <p><strong>重要：</strong>本外掛依「現況」提供。開發者不保證注音轉換結果 100% 正確。使用者在列印考卷前，應負起最後校對之責任。對於因使用本外掛而產生的任何教學失誤、成績爭議，開發者不承擔法律責任。</p>
-                        <h3>4. 智慧財產權</h3>
-                        <p>程式碼版權歸開發者「BrianHung」所有。「Bpmf Zihi Kai Std」、「Bpmf Huninn」與「Bpmf Iansui」字型版權歸其原始作者所有。</p>
+                        <h3>4. 智慧財產權與資料來源</h3>
+                        <p>程式碼版權歸開發者「BrianHung」所有。「Bpmf Zihi Kai Std」、「Bpmf Huninn」與「Bpmf Iansui」字型源自 But Ko（ButTaiwan）的 <a href="https://github.com/ButTaiwan/bpmfvs" target="_blank" rel="noopener">ButTaiwan/bpmfvs</a> 專案（SIL OFL 1.1）；「字嗨」為 ButTaiwan 註冊商標。內建破音字與詞庫資料延伸自 <code>phonic_table_Z.txt</code> 與 <code>poyin_db.txt</code>（Copyright 2020 But Ko，依 <a href="https://www.apache.org/licenses/LICENSE-2.0" target="_blank" rel="noopener">Apache License, Version 2.0</a> 授權）；本外掛將其轉製為精簡 JSON 格式供前端掃描，並結合中華民國教育部《國語一字多音審訂表》101 年初稿、2024 常用語音調查報告與取音差異表加上分級標記。</p>
                     </div>
 
                     <div data-lang="en">
@@ -3329,8 +3329,8 @@
                         <p>You may use this Add-on for educational, personal, or commercial purposes. Reverse engineering, decompiling, or interfering with the Add-on is prohibited.</p>
                         <h3>3. Disclaimer</h3>
                         <p><strong>IMPORTANT:</strong> This tool is provided "as-is". The developer does not guarantee 100% accuracy. Users are responsible for final proofreading before printing or publishing materials. The developer is not liable for any errors or disputes arising from its use.</p>
-                        <h3>4. Intellectual Property</h3>
-                        <p>Source code copyright belongs to BrianHung. The "Bpmf Zihi Kai Std", "Bpmf Huninn", and "Bpmf Iansui" fonts belong to their respective original authors.</p>
+                        <h3>4. Intellectual Property &amp; Attribution</h3>
+                        <p>Source code copyright belongs to BrianHung. The "Bpmf Zihi Kai Std", "Bpmf Huninn", and "Bpmf Iansui" fonts originate from But Ko's (ButTaiwan) <a href="https://github.com/ButTaiwan/bpmfvs" target="_blank" rel="noopener">ButTaiwan/bpmfvs</a> project (SIL OFL 1.1); "字嗨" is a registered trademark of ButTaiwan. Heteronym and phrase data are derived from <code>phonic_table_Z.txt</code> and <code>poyin_db.txt</code> (Copyright 2020 But Ko, licensed under the <a href="https://www.apache.org/licenses/LICENSE-2.0" target="_blank" rel="noopener">Apache License, Version 2.0</a>), converted into compact JSON for sidebar scanning and tagged with scope levels referencing the Taiwan MOE heteronym draft (2012), 2024 survey report, and dictionary diff table.</p>
                     </div>
                 </div>
             </div>
@@ -3343,12 +3343,14 @@
                 &copy; 2026 破音字標注 Poyinzi | 開發者：BrianHung |
                 聯絡信箱：<a href="mailto:brianhung0975@gmail.com">brianhung0975@gmail.com</a> |
                 <a href="privacy.html">隱私權政策</a><br>
+                字型與破音字資料延伸自 <a href="https://github.com/ButTaiwan/bpmfvs" target="_blank" rel="noopener">ButTaiwan/bpmfvs</a>（Copyright 2020 But Ko；SIL OFL 1.1 / Apache-2.0）<br>
                 <span lang="en">Google Docs™ and Google Drive™ are trademarks of Google LLC.</span> 本外掛與 Google LLC 無隸屬或背書關係。
             </p>
             <p data-lang="en">
                 &copy; 2026 Poyinzi | Developer: BrianHung |
                 Contact: <a href="mailto:brianhung0975@gmail.com">brianhung0975@gmail.com</a> |
                 <a href="privacy.html">Privacy Policy</a><br>
+                Fonts and heteronym data derived from <a href="https://github.com/ButTaiwan/bpmfvs" target="_blank" rel="noopener">ButTaiwan/bpmfvs</a> (Copyright 2020 But Ko; SIL OFL 1.1 / Apache-2.0)<br>
                 Google Docs™ and Google Drive™ are trademarks of Google LLC. This add-on is not affiliated with or endorsed by Google LLC.
             </p>
         </div>

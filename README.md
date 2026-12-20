@@ -97,6 +97,15 @@ node render.mjs
 - **支援表單**：[Google 表單](https://forms.gle/PdeWb9z8v6pLjBLv7)
 - **聯絡信箱**：[brianhung0975@gmail.com](mailto:brianhung0975@gmail.com)
 
+## 資料來源與授權聲明
+
+本工具使用之字型與破音字資料，依各來源授權條款與標示規範使用：
+
+- **注音字型**：`Bpmf Zihi Kai Std`（字嗨注音標楷）、`Bpmf Huninn`（粉圓）、`Bpmf Iansui`（芫荽），源自 But Ko（ButTaiwan）的 [ButTaiwan/bpmfvs](https://github.com/ButTaiwan/bpmfvs) 專案（**SIL OFL 1.1**）；「字嗨」為 ButTaiwan 註冊商標。
+- **破音字與詞庫資料**：延伸自 [ButTaiwan/bpmfvs](https://github.com/ButTaiwan/bpmfvs) 之 `phonic_table_Z.txt` 與 `poyin_db.txt`（Copyright 2020 But Ko，依 [Apache License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0) 授權）。
+- **修改說明**：將上述原始文字表轉製為精簡 JSON 格式供側邊欄前端掃描，並結合中華民國教育部審訂資料加上分級標記。
+- **讀音審訂參考資料**：中華民國教育部《國語一字多音審訂表》101 年初稿、2024 常用語音調查報告與取音差異表。
+
 ## 授權與聲明
 
 © 2026 破音字標注 Poyinzi. 版權所有。

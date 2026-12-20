@@ -1,0 +1,38 @@
+破音字標注 Poyinzi — Third-Party Notices and Attribution
+=====================================================
+
+1. Bopomofo IVS Font Specification（注音IVS字型規格）
+------------------------------------------------------
+Copyright 2020 But Ko
+Repository: https://github.com/ButTaiwan/bpmfvs
+License: Apache License, Version 2.0
+https://www.apache.org/licenses/LICENSE-2.0
+
+Original NOTICE from ButTaiwan/bpmfvs:
+本專案所有程式碼（.rb）與標註用注音字型（GenyoMinBopomofo-Regular.ttf／f_bpmfgen.js）均以 Apache 2.0 授權條款釋出。
+此專案所參考之資料來源授權方式另外標示。
+衍生自此專案所製作之各字型檔，可訂定不同授權條款。但應依循 Apache 2.0 規範標示原始著作權聲明與修改內容。
+
+Modifications made in Poyinzi:
+- Parsed phonic_table_Z.txt and poyin_db.txt into a compact runtime JSON dataset.
+- Excluded select colloquial tone-sandhi / optional neutral-tone overrides to improve written-text annotation accuracy.
+- Adjusted over-broad phrase-matching patterns (e.g. 「都」) and added modern high-frequency Taiwan Mandarin phrase rules.
+- Tagged entries with Taiwan MOE reference scope flags (101 draft / 2024 survey) and adapted the IVS font-switching concept for Google Docs™.
+
+Note: Upstream reference data sources cited by ButTaiwan/bpmfvs retain their respective licenses and terms.
+
+2. Zhuyin Fonts & Trademark
+---------------------------
+Poyinzi does not bundle or redistribute font binary files; it references Google Fonts by family name in Google Docs™ and loads font CSS via Google Fonts.
+- Bpmf Zihi Kai Std（字嗨注音標楷）
+- Bpmf Huninn（字嗨注音粉圓）
+- Bpmf Iansui（字嗨注音芫荽）
+Licensed under the SIL Open Font License, Version 1.1 (SIL OFL 1.1).
+「字嗨」is a registered trademark in Taiwan owned by ButTaiwan.
+
+3. Taiwan Ministry of Education (MOE) References
+------------------------------------------------
+- 《國語一字多音審訂表》101 年初稿
+- 《國語一字多音審訂表》常用語音調查報告（2024）
+- 重編國語辭典與一字多音審訂表取音差異表
+Used solely as linguistic reference materials for annotation tiers and polyphonic reading tags.
