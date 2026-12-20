@@ -2,58 +2,95 @@
 
 # 破音字標注 Poyinzi
 
-專為教育工作者設計的 Google Docs™ 擴充功能，一鍵套用注音字型並智慧校正破音字讀音。
+Google Docs™ 注音排版、破音字校正與純國字切換工具（v2.0.0）
 
 - **官方網站**：<https://toobuzy.dev/Poyinzi/>
-- **Google Workspace Marketplace**：[前往安裝 破音字標注 Poyinzi](https://workspace.google.com/marketplace/app/%E7%A0%B4%E9%9F%B3%E5%AD%97%E6%A8%99%E6%B3%A8_poyinzi/619911617707)
+- **Google Workspace Marketplace**：[前往免費安裝 破音字標注 Poyinzi](https://workspace.google.com/marketplace/app/%E7%A0%B4%E9%9F%B3%E5%AD%97%E6%A8%99%E6%B3%A8_poyinzi/619911617707)
 - **隱私權政策**：[privacy.html](privacy.html)（線上版：<https://toobuzy.dev/Poyinzi/privacy.html>）
 
-![破音字標注 Poyinzi 預覽](images/banner.jpg)
+![破音字標注 Poyinzi 橫幅預覽](images/banner.jpg)
 
 ## 專案簡介
 
-本儲存庫為 **破音字標注 Poyinzi** 的官方網站（GitHub Pages）。Poyinzi 是一款專為繁體中文教材製作與教育工作者打造的 Google Docs™ 擴充功能，旨在解決 Google 文件™中無法直接套用注音字型並校正破音字讀音的問題。
+本儲存庫為 **破音字標注 Poyinzi** 的官方網站（GitHub Pages）。Poyinzi 是一款專為教育工作者與繁體中文教材製作設計的免費 Google Docs™ 擴充功能，整合三種 Bpmf 注音字型套用、4 層多音字掃描校正、無痛「注／純國字」切換、個人字典與選用台灣教育部標準 Gemini AI 上下文判讀。
 
 ## 主要功能
 
-- **一鍵套用三種注音字型**：快速套用 `Bpmf Zihi Kai Std`（字嗨注音標楷）、`Bpmf Huninn`（粉圓）與 `Bpmf Iansui`（芫荽），並保留原本的字體大小。
-- **智慧掃描破音字與詞庫推薦**：支援反白範圍或掃描全文，自動偵測常用（668 字）與全部破音字，並以內建詞庫推薦預設讀音，免手動輸入 IVS 變體碼。
-- **雙語即時校正與批次套用**：支援繁體中文／英文介面、鍵盤快捷操作與字型預覽，可一鍵批次套用並保留粗體、顏色與底色格式。
-- **預設本地運算＋選用 Gemini AI 判讀**：核心掃描與詞庫比對完全在 Google Apps Script 內完成，不外傳文件內容；亦可選用自備 Gemini API Key 進行上下文判讀（預設關閉，詳見[隱私權政策](privacy.html)）。
+- **一鍵套用三種 Bpmf 注音字型**：快速套用 `Bpmf Zihi Kai Std`（字嗨注音標楷）、`Bpmf Huninn`（粉圓）與 `Bpmf Iansui`（芫荽）。支援反白範圍；未反白時自動套用全文並保留原字體大小。
+- **「注／純」一鍵切換與單字去注音**：透過字嗨注音字型內建的 `U+E01E0`（`.ss00`）變體選擇符，在不更換字型、不跳行跑版的前提下，將選取範圍或全文轉為純國字（選單與歡迎頁皆提供 `純標楷`、`純粉圓`、`純芫荽`）。點選「注」或重套注音字型即可立即還原；每張破音字卡片選項末端亦內建「純國字」供局部隱藏注音。
+- **4 層多音字掃描範圍與本地詞庫推薦**：
+  - **爭議（163 字）**：2024 教育部《國語一字多音審訂表》常用語音調查報告具爭議字
+  - **審訂（578 字）**：民國 101 年《國語一字多音審訂表》初稿
+  - **常用（668 字，預設）**：常用核心破音字
+  - **全部（3,235 字）**：完整多音字庫，其中 **531 字** 內建本地詞庫比對推薦規則
+- **雙向一鍵定位與保留格式批次寫回**：點選側邊欄卡片可同步反白定位至文件該字；點擊工具列「定位」準星鈕可依游標或選取處捲動到對應卡片。批次套用嚴格由後往前寫回並保留粗體、顏色與底色格式。
+- **個人字典與雙隱藏模式**：
+  - 卡片右上角一鍵 `+` 加入或移除預設讀音，附狀態列即時「復原」
+  - 專屬管理頁支援國字與免聲調注音搜尋、4–8 欄字體縮放、多選與滑鼠拖曳圈選批次刪除
+  - 支援 JSON 匯出／匯入（匿名 ID 檔名），匯入前顯示新增／變更／相同／覆蓋移除差異預覽，可選「合併」或「覆蓋」
+  - 支援兩種隱藏模式：字間虛線（inline）與折疊膠囊（capsule，可置頂或置底）
+- **9 組自訂快捷鍵與精簡介面模式**：支援錄製上／下／左／右、確認、讀／套、AI、加入字典、展開隱藏共 9 組快捷鍵（中英文輸入法皆適用），搭配數字鍵 `1–9` 快選讀音。設定頁可開啟「在首頁隱藏底部連結列」精簡模式，將「注／純／定位／設定」收合至操作列右側。
+- **本地優先隱私＋選用 BYOK Gemini AI 判讀**：核心掃描與詞庫比對全程於 Google Apps Script 環境內完成，不設開發者外部伺服器，僅請求 `documents.currentonly` 與 `script.container.ui` 兩項必要權限。選用的 Gemini AI（`gemini-3.5-flash-lite`）預設關閉，需填入自備 API Key 並勾選同意書才會啟用；會以完整段落＋前後鄰句分批送出（每批最多 40 目標字 / 2,200 字元），依台灣教育部《重編國語辭典修訂本》與《國語一字多音審訂表》標準判讀，並自動跳過個人字典與手動確認項（詳見[隱私權政策](privacy.html)）。
+
+## 介面預覽
+
+![完整工作區與 4 層掃描定位](images/hero-workspace.webp)
+
+| 注／純一鍵切換（局部放大聚焦） | 個人字典管理與讀音展開 |
+| :---: | :---: |
+| ![注與純國字切換放大特寫](images/feature-pure-hanzi-zoom.webp) | ![個人字典管理頁](images/feature-personal-dict.webp) |
+
+![設定頁：4 層掃描範圍、隱藏模式與自訂快捷鍵](images/feature-settings-ai.webp)
 
 ## 安裝與使用方式
 
 ### 安裝步驟
 1. 前往 [Google Workspace Marketplace 頁面](https://workspace.google.com/marketplace/app/%E7%A0%B4%E9%9F%B3%E5%AD%97%E6%A8%99%E6%B3%A8_poyinzi/619911617707)。
-2. 點擊「安裝」並選擇您的 Google 帳號完成授權。
+2. 點擊「安裝」並選擇 Google 帳號完成授權。
 3. 開啟任一份 Google 文件™，於上方「擴充功能 (Extensions)」選單即可找到「破音字標注 Poyinzi」。
 
 ### 使用流程
-1. **套用注音字型**：反白文字後，點擊 `擴充功能 → 破音字標注 Poyinzi → 一鍵套用注音字型`。
-2. **開啟側邊欄**：點擊 `擴充功能 → 破音字標注 Poyinzi → 開啟破音字校正側邊欄`。
-3. **校正破音字**：反白文字或直接點擊側邊欄的「讀取」（掃描全文），確認各處讀音（可搭配常用字篩選、鍵盤快捷鍵或選用 AI 判讀）後點擊「一鍵套用」。
+1. **套用注音字型（反白或全文）**：於側邊欄歡迎頁或 `擴充功能 → 破音字標注 Poyinzi → 一鍵套用注音字型` 選擇字嗨注音標楷、粉圓或芫荽；亦可使用 `轉成純國字（去注音）`。
+2. **掃描破音字**：開啟側邊欄後，反白文字或直接點擊「讀取」（掃描全文），可於設定頁切換 4 層掃描範圍。
+3. **校正與批次套用**：確認各處讀音（可點選卡片定位、按 `+` 收進個人字典、使用快捷鍵或選用 Gemini AI），最後點擊「一鍵套用」寫回文件。需要無注音版本時，點擊「純」即可隱藏注音，點擊「注」可還原。
 
 ## 儲存庫結構
 
 ```text
 .
-├── index.html          # 官方網站主頁（繁體中文 / 英文切換）
-├── privacy.html        # 隱私權政策頁面
-├── README.md           # 繁體中文說明文件
-├── README.en.md        # 英文說明文件
-└── images/             # 網站 Logo、橫幅與使用步驟截圖（含響應式 WebP / JPEG）
-    ├── logo-mark.png
-    ├── logo.jpg
-    ├── 1-overview.png
-    ├── 2-step1-font-960/1920.{jpg,webp}
-    ├── 3-step2-sidebar-960/1920.{jpg,webp}
-    ├── 4-step3-heteronym-960/1920.{jpg,webp}
-    └── banner.jpg
+├── index.html                  # 官方網站主頁（Logo Hero、內建精簡互動試玩區、可點擊設定元件與 SEO）
+├── privacy.html                # 隱私權政策頁面
+├── README.md                   # 繁體中文說明文件
+├── README.en.md                # 英文說明文件
+├── images/                     # 2x 真實介面截圖、放大特寫、純 Logo 封面與示範影片
+│   ├── hero-workspace.{png,webp}
+│   ├── feature-pure-hanzi-zoom.webp
+│   ├── feature-personal-dict.webp
+│   ├── feature-settings-ai.webp
+│   ├── demo.{mp4,webm}
+│   ├── demo-poster.webp
+│   ├── og-cover.jpg
+│   ├── banner.jpg
+│   ├── logo-mark.png
+│   └── logo.jpg
+└── scripts/
+    └── render-assets/          # Playwright Mock Harness（用於重跑渲染真實介面圖與影片）
+        ├── package.json
+        └── render.mjs
+```
+
+### 重新渲染官網視覺素材
+
+```bash
+cd scripts/render-assets
+npm install
+npx playwright install chromium
+node render.mjs
 ```
 
 ## 支援與回饋
 
-如果您有任何問題、建議或回報，歡迎透過以下方式聯絡：
+如果有任何問題、建議或回報，歡迎透過以下方式聯絡：
 
 - **支援表單**：[Google 表單](https://forms.gle/PdeWb9z8v6pLjBLv7)
 - **聯絡信箱**：[brianhung0975@gmail.com](mailto:brianhung0975@gmail.com)
@@ -62,4 +99,4 @@
 
 © 2026 破音字標注 Poyinzi. 版權所有。
 
-Google Docs™ is a trademark of Google LLC. 本外掛與 Google LLC 無隸屬或背書關係。
+Google Docs™ and Google Drive™ are trademarks of Google LLC. 本外掛與 Google LLC 無隸屬或背書關係。

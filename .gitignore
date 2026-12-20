@@ -1,3 +1,5 @@
 .DS_Store
 .stitch.json
 .agents/
+scripts/render-assets/node_modules/
+scripts/render-assets/tmp/

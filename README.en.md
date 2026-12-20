@@ -1,25 +1,46 @@
 [繁體中文](README.md) | English
 
-# Poyinzi — Zhuyin & Heteronym Tool
+# Poyinzi
 
-A Google Docs™ add-on designed for educators to apply Bpmf Zhuyin phonetic fonts in one click and intelligently correct Chinese heteronym pronunciations.
+Zhuyin Typography, Heteronym Correction & Pure Hanzi Toggle for Google Docs™ (v2.0.0)
 
 - **Official Website**: <https://toobuzy.dev/Poyinzi/>
-- **Google Workspace Marketplace**: [Install Poyinzi on Marketplace](https://workspace.google.com/marketplace/app/%E7%A0%B4%E9%9F%B3%E5%AD%97%E6%A8%99%E6%B3%A8_poyinzi/619911617707)
+- **Google Workspace Marketplace**: [Install Poyinzi Free on Marketplace](https://workspace.google.com/marketplace/app/%E7%A0%B4%E9%9F%B3%E5%AD%97%E6%A8%99%E6%B3%A8_poyinzi/619911617707)
 - **Privacy Policy**: [privacy.html](privacy.html) (Live: <https://toobuzy.dev/Poyinzi/privacy.html>)
 
-![Poyinzi Overview Preview](images/banner.jpg)
+![Poyinzi Banner Preview](images/banner.jpg)
 
 ## Project Overview
 
-This repository hosts the official GitHub Pages website for **Poyinzi (破音字標注 Poyinzi)**. Poyinzi is a Google Docs™ add-on built for educators and Traditional Chinese teaching material creators, solving the challenge of applying Zhuyin phonetic fonts and accurately adjusting heteronym readings inside Google Docs™.
+This repository hosts the official GitHub Pages website for **Poyinzi (破音字標注 Poyinzi)**. Poyinzi is a free Google Docs™ add-on built for educators and Traditional Chinese teaching material creators, combining one-click Bpmf Zhuyin fonts, 4-tier heteronym scanning, zero-reflow Pure Hanzi toggling, a personal dictionary, and optional Taiwan MOE-standard Gemini AI context disambiguation.
 
 ## Key Features
 
-- **Three Bpmf Zhuyin Fonts**: Apply `Bpmf Zihi Kai Std`, `Bpmf Huninn`, or `Bpmf Iansui` in one click while preserving your original font size.
-- **Smart Heteronym Detection &amp; Phrase Hints**: Scan a selection or the entire document to detect common (668) or all heteronyms with local phrase-based reading suggestions—no manual IVS codes needed.
-- **Bilingual Sidebar &amp; Batch Apply**: Includes a Traditional Chinese / English UI, keyboard shortcuts, and font previews, then batch-applies changes while preserving bold, text color, and highlight formatting.
-- **Local-First + Optional Gemini AI**: Core scanning and phrase matching run inside your Google Apps Script environment with no external data transfers. Optional context disambiguation using your own Gemini API key is disabled by default (see [Privacy Policy](privacy.html)).
+- **One-Click Bpmf Zhuyin Fonts**: Apply `Bpmf Zihi Kai Std` (Kai), `Bpmf Huninn` (Huninn), or `Bpmf Iansui` (Iansui) to a selection—or automatically to the full document when nothing is selected—while preserving original font sizes.
+- **Zhuyin / Pure Hanzi Toggle & Per-Char Hide**: Uses the `U+E01E0` (`.ss00`) variation selector built into Bpmf fonts to hide Zhuyin without swapping fonts or shifting lines (quick Pure Kai / Pure Huninn / Pure Iansui actions are available on both the welcome screen and Docs menu). Click **Bpmf** or reapply a font to restore Zhuyin. Every heteronym card also includes a **Pure Hanzi** option for selective quiz items.
+- **4-Tier Heteronym Scan Scopes & Local Phrase Hints**:
+  - **Disputed (163 chars)**: Disputed characters from the 2024 Taiwan MOE survey report
+  - **MOE 101 (578 chars)**: Characters from the 2012 MOE Heteronym Draft
+  - **Common (668 chars, default)**: Core everyday heteronyms
+  - **All (3,235 chars)**: Complete database, including **531 characters** with built-in local phrase-matching suggestions
+- **Two-Way Locate & Format-Preserving Batch Apply**: Click any sidebar card to highlight that exact character in Google Docs, or click the toolbar crosshair to scroll to the card matching your cursor or selection. Batch edits apply back-to-front while keeping bold, text color, and highlight formatting intact.
+- **Personal Dictionary & Two Hide Modes**:
+  - Click `+` on any card to save or remove default readings, with instant Undo in the status bar
+  - Dedicated manager supporting Hanzi and toneless Zhuyin search, 4–8 column zoom, and multi-select or mouse drag-select deletion
+  - JSON export/import (anonymous ID filename) with a visual diff preview (add / change / same / overwrite-remove) and Merge or Overwrite choices
+  - Two hide modes: **Dashed Line** (inline) or **Capsule** (top or bottom)
+- **9 Custom Shortcuts & Compact Home Mode**: Record bindings for Up, Down, Left, Right, Confirm, Load/Apply, AI, Add Dict, and Show Hidden (works with Chinese and English IMEs), plus `1–9` digit quick-select. Enable compact mode in Settings to hide the bottom links bar and tuck Bpmf/Pure/Locate/Settings beside the Apply button.
+- **Local-First Privacy + Optional BYOK Gemini AI**: Core scanning and phrase matching run inside your Google Apps Script environment with zero developer servers and only two minimal scopes (`documents.currentonly` and `script.container.ui`). Optional Gemini AI (`gemini-3.5-flash-lite`) is disabled by default; when enabled with your own API key and consent, it sends full paragraphs with neighbor context (up to 40 targets / 2,200 chars per batch) directly from your browser using Taiwan MOE dictionary standards while skipping dictionary and manually set items (see [Privacy Policy](privacy.html)).
+
+## Screenshots
+
+![Workspace and 4-Tier Heteronym Sync](images/hero-workspace.webp)
+
+| Zero-Reflow Pure Hanzi Toggle (Zoomed) | Personal Dictionary Manager |
+| :---: | :---: |
+| ![Pure Hanzi Toggle Zoomed](images/feature-pure-hanzi-zoom.webp) | ![Personal Dictionary](images/feature-personal-dict.webp) |
+
+![Settings: 4-Tier Scopes, Hide Modes, and Custom Shortcuts](images/feature-settings-ai.webp)
 
 ## Installation & Usage
 
@@ -29,26 +50,42 @@ This repository hosts the official GitHub Pages website for **Poyinzi (破音字
 3. Open any Google Docs™ document and find **破音字標注 Poyinzi** under **Extensions**.
 
 ### How to Use
-1. **Apply a Zhuyin Font**: Highlight text and select `Extensions → 破音字標注 Poyinzi → 一鍵套用注音字型`.
-2. **Open the Sidebar**: Select `Extensions → 破音字標注 Poyinzi → 開啟破音字校正側邊欄`.
-3. **Correct Heteronyms**: Highlight text or click **Load** to scan the full document, review readings (with optional common-character filtering, keyboard shortcuts, or Gemini AI), and click **Apply All**.
+1. **Apply a Zhuyin Font (Selection or Full Doc)**: Pick Kai, Huninn, or Iansui from the sidebar welcome screen or `Extensions → 破音字標注 Poyinzi → Apply Zhuyin Font`. You can also run `Convert to Pure Hanzi (No Zhuyin)`.
+2. **Scan Heteronyms**: Open the sidebar, highlight text or click **Load** to scan the full document, and switch between the 4 scan scopes in Settings.
+3. **Review, Batch Apply & Toggle Pure**: Click cards to locate in the doc, save frequent items with `+`, use shortcuts or optional Gemini AI, and click **Apply All**. Use **Pure** to hide Zhuyin and **Bpmf** to restore it anytime.
 
 ## Repository Structure
 
 ```text
 .
-├── index.html          # Official landing page (Traditional Chinese / English toggle)
-├── privacy.html        # Privacy Policy page
-├── README.md           # Traditional Chinese README
-├── README.en.md        # English README
-└── images/             # Logo, banner, and step-by-step screenshots (with responsive WebP / JPEG variants)
-    ├── logo-mark.png
-    ├── logo.jpg
-    ├── 1-overview.png
-    ├── 2-step1-font-960/1920.{jpg,webp}
-    ├── 3-step2-sidebar-960/1920.{jpg,webp}
-    ├── 4-step3-heteronym-960/1920.{jpg,webp}
-    └── banner.jpg
+├── index.html                  # Official landing page (Logo Hero, native demo playground, interactive cards, SEO)
+├── privacy.html                # Privacy Policy page
+├── README.md                   # Traditional Chinese README
+├── README.en.md                # English README
+├── images/                     # 2x real-UI screenshots, zoomed callouts, Logo covers, and demo video
+│   ├── hero-workspace.{png,webp}
+│   ├── feature-pure-hanzi-zoom.webp
+│   ├── feature-personal-dict.webp
+│   ├── feature-settings-ai.webp
+│   ├── demo.{mp4,webm}
+│   ├── demo-poster.webp
+│   ├── og-cover.jpg
+│   ├── banner.jpg
+│   ├── logo-mark.png
+│   └── logo.jpg
+└── scripts/
+    └── render-assets/          # Playwright Mock Harness to regenerate real-UI screenshots and video
+        ├── package.json
+        └── render.mjs
+```
+
+### Regenerating Visual Assets
+
+```bash
+cd scripts/render-assets
+npm install
+npx playwright install chromium
+node render.mjs
 ```
 
 ## Support & Feedback
@@ -62,4 +99,4 @@ If you have any questions, suggestions, or bug reports, please reach out:
 
 © 2026 Poyinzi. All rights reserved.
 
-Google Docs™ is a trademark of Google LLC. This add-on is not affiliated with or endorsed by Google LLC.
+Google Docs™ and Google Drive™ are trademarks of Google LLC. This add-on is not affiliated with or endorsed by Google LLC.
