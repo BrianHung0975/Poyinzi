@@ -2234,17 +2234,35 @@
         .faq-item[open] summary::after { content: "−"; }
         .faq-answer { padding: 0 0 18px; margin: 0; color: var(--muted); font-size: 15px; line-height: 1.75; }
 
-        /* Closing CTA */
+        /* Closing CTA & #support Anchor */
         .closing-cta {
             background: linear-gradient(135deg, var(--navy-deep) 0%, var(--navy) 55%, var(--teal) 100%);
             color: #FFFFFF;
             padding: 64px 0;
             text-align: center;
+            scroll-margin-top: 84px;
         }
 
         .closing-cta h2 { margin: 0 0 12px; font-size: clamp(26px, 3vw, 34px); font-weight: 800; }
         .closing-cta p { margin: 0 auto 26px; max-width: 600px; color: #D7EAEB; font-size: 16px; }
         .closing-actions { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; }
+        .support-faq-hint {
+            margin: 18px auto 0 !important;
+            font-size: 14px !important;
+            color: #CBE2E4 !important;
+        }
+        .support-faq-hint a {
+            color: #FFFFFF;
+            font-weight: 700;
+            text-decoration: underline;
+            text-underline-offset: 3px;
+        }
+        .support-faq-hint a:hover { color: var(--amber); }
+        .support-btn-highlight {
+            border-color: var(--amber) !important;
+            background: rgba(245, 155, 0, 0.22) !important;
+            box-shadow: 0 0 0 3px rgba(245, 155, 0, 0.35);
+        }
 
         /* Terms */
         .terms-box {
@@ -3286,8 +3304,8 @@
             </div>
         </section>
 
-        <!-- Closing CTA -->
-        <section class="closing-cta">
+        <!-- Closing CTA / Support Anchor -->
+        <section class="closing-cta" id="support">
             <div class="wrap">
                 <h2 data-lang="zh">更快完成注音學習單</h2>
                 <h2 data-lang="en">Prepare Accurate Zhuyin Worksheets in Less Time</h2>
@@ -3298,11 +3316,13 @@
                         <span data-lang="zh">前往 Marketplace 免費安裝</span>
                         <span data-lang="en">Install on Marketplace</span>
                     </a>
-                    <a class="btn-ghost-light" href="https://forms.gle/PdeWb9z8v6pLjBLv7" target="_blank" rel="noopener">
+                    <a class="btn-ghost-light" id="support-form-cta" href="https://forms.gle/PdeWb9z8v6pLjBLv7" target="_blank" rel="noopener">
                         <span data-lang="zh">意見回饋與支援</span>
                         <span data-lang="en">Support &amp; Feedback</span>
                     </a>
                 </div>
+                <p class="support-faq-hint" data-lang="zh">需要協助嗎？可先瀏覽上方的 <a href="#faq">常見問題（FAQ）</a>，或透過上方按鈕填寫意見回饋與支援表單。</p>
+                <p class="support-faq-hint" data-lang="en">Need help? Browse the <a href="#faq">Frequently Asked Questions (FAQ)</a> above or reach out via the Support &amp; Feedback form.</p>
             </div>
         </section>
 
@@ -4993,6 +5013,26 @@
         npRenderDoc();
         npRenderSidebar();
         demoRenderAll();
+
+        function handleSupportHash(smooth) {
+            if (window.location.hash !== '#support') return;
+            var supportEl = document.getElementById('support');
+            var supportBtn = document.getElementById('support-form-cta');
+            if (supportEl) {
+                supportEl.scrollIntoView({ behavior: smooth ? 'smooth' : 'instant', block: 'center' });
+            }
+            if (supportBtn) {
+                supportBtn.classList.add('support-btn-highlight');
+                window.setTimeout(function () {
+                    supportBtn.classList.remove('support-btn-highlight');
+                }, 4000);
+            }
+        }
+        window.addEventListener('hashchange', function () { handleSupportHash(true); });
+        if (window.location.hash === '#support') {
+            handleSupportHash(false);
+            window.addEventListener('load', function () { handleSupportHash(false); });
+        }
     </script>
 
 </body>

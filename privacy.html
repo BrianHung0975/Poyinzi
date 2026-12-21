@@ -476,6 +476,47 @@
             color: var(--muted);
         }
 
+        /* Storage & Deletion Lists (Sections 4 & 5) */
+        .policy-subheading {
+            margin: 22px 0 10px;
+            font-size: 16px;
+            font-weight: 800;
+            color: var(--navy);
+        }
+
+        .storage-list,
+        .policy-list {
+            margin: 10px 0 0;
+            padding: 0;
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .storage-list li,
+        .policy-list li {
+            background: #F8FAFB;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 12px 15px;
+            font-size: 14.5px;
+            line-height: 1.65;
+            color: var(--text);
+        }
+
+        .storage-list li strong,
+        .policy-list li strong {
+            color: var(--navy);
+        }
+
+        .storage-keys {
+            display: block;
+            margin-top: 4px;
+            font-size: 13px;
+            color: var(--muted);
+        }
+
         /* Contact Card (Section 6) */
         .contact-box {
             display: flex;
@@ -591,8 +632,8 @@
             <div class="hero-eyebrow" data-lang="en">Privacy &amp; Compliance</div>
             <h1 data-lang="zh">隱私權政策</h1>
             <h1 data-lang="en">Privacy Policy</h1>
-            <p class="page-hero-meta" data-lang="zh">破音字標注 Poyinzi · 最後更新日期：2026年12月19日</p>
-            <p class="page-hero-meta" data-lang="en">Poyinzi · Last Updated: December 19, 2026</p>
+            <p class="page-hero-meta" data-lang="zh">破音字標注 Poyinzi · 最後更新日期：2026 年 12 月 21 日</p>
+            <p class="page-hero-meta" data-lang="en">Poyinzi · Last Updated: December 21, 2026</p>
             <div class="summary-pills">
                 <span class="summary-pill" data-lang="zh">零開發者外部伺服器</span>
                 <span class="summary-pill" data-lang="en">Zero Developer Servers</span>
@@ -614,8 +655,8 @@
                     <li><a href="#collection"><span data-lang="zh">1. 資訊收集</span><span data-lang="en">1. Information Collection</span></a></li>
                     <li><a href="#scopes"><span data-lang="zh">2. 權限與範圍</span><span data-lang="en">2. Permissions &amp; Scopes</span></a></li>
                     <li><a href="#sharing"><span data-lang="zh">3. 資料共享與傳輸</span><span data-lang="en">3. Data Sharing</span></a></li>
-                    <li><a href="#protection"><span data-lang="zh">4. 敏感資料保護機制</span><span data-lang="en">4. Data Protection</span></a></li>
-                    <li><a href="#retention"><span data-lang="zh">5. 資料保留</span><span data-lang="en">5. Data Retention</span></a></li>
+                    <li><a href="#protection"><span data-lang="zh">4. 資料儲存與保護機制</span><span data-lang="en">4. Data Storage &amp; Protection</span></a></li>
+                    <li><a href="#retention"><span data-lang="zh">5. 資料保留與刪除</span><span data-lang="en">5. Data Retention &amp; Deletion</span></a></li>
                     <li><a href="#contact"><span data-lang="zh">6. 聯絡方式</span><span data-lang="en">6. Contact</span></a></li>
                 </ul>
             </aside>
@@ -660,8 +701,8 @@
                     <div class="scope-cards">
                         <div class="scope-card">
                             <span class="scope-uri">https://www.googleapis.com/auth/documents.currentonly</span>
-                            <p data-lang="zh">用以讀取並修改您目前選取的文字，以便套用注音字體與修正讀音。</p>
-                            <p data-lang="en">To read and modify the selected text for phonetic correction in the active document.</p>
+                            <p data-lang="zh">當您在文件中選取文字時，本外掛僅讀取並修改您目前選取的文字範圍；若未選取任何文字，執行核心功能（套用注音字型、轉成純國字、掃描破音字）時，本外掛會讀取並修改目前開啟文件的整份本文內容，且當「包含頁首、頁尾與註腳」設定開啟時（預設為開啟），亦會一併讀取並修改該文件的主頁首、主頁尾與註腳。本外掛絕不存取您的其他 Google Drive™ 檔案，也不會請求或存取您的電子郵件信箱或個人資料（<code>userinfo.email</code>、<code>userinfo.profile</code>）。</p>
+                            <p data-lang="en">When you select text, the Add-on reads and modifies only the selected text. When no text is selected, core actions (applying Zhuyin fonts, converting to pure Hanzi, and scanning heteronyms) read and modify the entire active document body—and when the "Include headers, footers &amp; footnotes" setting is enabled (default ON), also the document's primary header, footer, and footnotes. It never accesses any other Google Drive™ files and never requests or accesses your email address or profile information (<code>userinfo.email</code>, <code>userinfo.profile</code>).</p>
                         </div>
                         <div class="scope-card">
                             <span class="scope-uri">https://www.googleapis.com/auth/script.container.ui</span>
@@ -690,11 +731,11 @@
                 <section class="policy-section" id="protection">
                     <h2>
                         <span class="sec-num">4</span>
-                        <span data-lang="zh">敏感資料保護機制</span>
-                        <span data-lang="en">Data Protection Mechanisms</span>
+                        <span data-lang="zh">資料儲存與保護機制</span>
+                        <span data-lang="en">Data Storage, Processing &amp; Protection</span>
                     </h2>
-                    <p data-lang="zh">為保護敏感的 Google 使用者資料，本外掛採取以下安全與資料保護機制：</p>
-                    <p data-lang="en">To protect sensitive Google user data, the Add-on implements the following security and data protection mechanisms:</p>
+                    <p data-lang="zh">為保護您的文件內容與敏感資料，本外掛採取以下安全保護與本機隔離儲存機制：</p>
+                    <p data-lang="en">To protect your documents and user data, the Add-on implements the following security safeguards and isolated storage practices:</p>
 
                     <div class="protection-grid">
                         <div class="protection-item">
@@ -716,22 +757,83 @@
                             <p data-lang="en">Using the <code>documents.currentonly</code> (<code>@OnlyCurrentDoc</code>) scope, the Add-on can only access the currently active document upon explicit user action, and cannot access any other files in Google Drive™.</p>
                         </div>
                         <div class="protection-item">
-                            <h3 data-lang="zh">個人偏好與自備金鑰保存</h3>
-                            <h3 data-lang="en">Per-User Preferences &amp; Optional API Key</h3>
-                            <p data-lang="zh">介面語言、預設注音字型、常用字篩選與（若您選擇填寫的）自備 Gemini API Key 僅保存於您個人帳號隔離的 Apps Script <code>UserProperties</code>（開發者無法讀取），並可隨時於側邊欄「清除金鑰」刪除。</p>
-                            <p data-lang="en">UI language, default Zhuyin font, common-character filter, and (if entered) your own Gemini API key are stored solely in your isolated per-user Apps Script <code>UserProperties</code> (inaccessible to the developer) and can be removed at any time using "Clear Key" in the sidebar.</p>
+                            <h3 data-lang="zh">帳號隔離儲存</h3>
+                            <h3 data-lang="en">Per-Account Isolated Storage</h3>
+                            <p data-lang="zh">偏好設定、個人字典與選用的 AI 設定皆僅保存於您個人 Google 帳號專屬的 Apps Script <code>UserProperties</code> 空間內，開發者無法讀取，也不會傳送給開發者。</p>
+                            <p data-lang="en">Preferences, Personal Dictionary entries, and optional AI settings are stored exclusively in Google Apps Script <code>UserProperties</code> isolated to your Google account—never accessible or transmitted to the developer.</p>
                         </div>
                     </div>
+
+                    <h3 class="policy-subheading" data-lang="zh">儲存在 Google Apps Script <code>UserProperties</code> 與瀏覽器的資料項目</h3>
+                    <h3 class="policy-subheading" data-lang="en">What Is Stored in Google Apps Script <code>UserProperties</code> &amp; Your Browser</h3>
+                    <p data-lang="zh">本外掛不會在 <code>UserProperties</code> 或瀏覽器中保存任何文件本文，僅依功能需求儲存下列設定類別：</p>
+                    <p data-lang="en">No document text is ever stored in <code>UserProperties</code> or browser storage. Only the following categories of user settings are saved:</p>
+
+                    <ul class="storage-list" data-lang="zh">
+                        <li>
+                            <strong>個人字典與匿名匯出識別碼：</strong>儲存您自行加入的個人字典詞條（採分段儲存以支援較大字典），以及一組隨機產生的 6 碼匿名匯出識別碼，僅用於命名您手動下載的 JSON 備份檔。
+                            <span class="storage-keys">屬性項目：<code>PERSONAL_DICT_META</code>、<code>PERSONAL_DICT_C_*</code>、<code>DICT_EXPORT_ID</code></span>
+                        </li>
+                        <li>
+                            <strong>字型與介面語言偏好：</strong>儲存您偏好的預設注音字型、是否一併替換英數字型與指定英數字型名稱，以及側邊欄介面語言。
+                            <span class="storage-keys">屬性項目：<code>DEFAULT_BPMF_FONT</code>（相容舊版 <code>DEFAULT_FONT</code>）、<code>REPLACE_LATIN_FONT</code>、<code>LATIN_FONT_FAMILY</code>、<code>UI_LOCALE</code></span>
+                        </li>
+                        <li>
+                            <strong>掃描與側邊欄顯示偏好：</strong>儲存破音字掃描範圍、是否包含頁首／頁尾／註腳開關、側邊欄版面與顯示設定（精簡頁尾、已收錄詞條隱藏模式、膠囊位置、字典欄數），以及自訂鍵盤快捷鍵。
+                            <span class="storage-keys">屬性項目：<code>SCAN_SCOPE</code>（相容舊版 <code>CORE_ONLY</code>）、<code>INCLUDE_NON_BODY_SECTIONS</code>、<code>HIDE_FOOTER</code>、<code>DICT_HIDE_MODE</code>、<code>DICT_CAPSULE_POS</code>、<code>DICT_GRID_COLS</code>、<code>KEYBOARD_SHORTCUTS</code></span>
+                        </li>
+                        <li>
+                            <strong>選用 Gemini AI 設定（僅於您主動啟用或設定時儲存）：</strong>儲存您自備的 Gemini API Key、隱私同意狀態、偏好的 Gemini 模型、讀取時自動執行 AI，以及 AI 自動重試與次數設定。
+                            <span class="storage-keys">屬性項目：<code>GEMINI_API_KEY</code>、<code>GEMINI_CONSENTED</code>、<code>GEMINI_MODEL</code>、<code>AUTO_AI_ON_READ</code>、<code>AI_AUTO_RETRY</code>、<code>AI_AUTO_RETRY_COUNT</code></span>
+                        </li>
+                        <li>
+                            <strong>瀏覽器端暫存與本機檔案作業：</strong>瀏覽器 <code>localStorage</code> 僅用於記錄選用的介面語言備援設定（絕不存放文件文字）；個人字典的 JSON 匯出與匯入全程於您的瀏覽器本機執行，不會發出任何外部網路請求。
+                        </li>
+                    </ul>
+
+                    <ul class="storage-list" data-lang="en">
+                        <li>
+                            <strong>Personal Dictionary &amp; Anonymous Export Identifier:</strong> Your saved Personal Dictionary entries (stored in chunked user properties) plus a random 6-character anonymous export identifier used solely to name downloaded JSON backup files.
+                            <span class="storage-keys">Stored keys: <code>PERSONAL_DICT_META</code>, <code>PERSONAL_DICT_C_*</code>, <code>DICT_EXPORT_ID</code></span>
+                        </li>
+                        <li>
+                            <strong>Font &amp; Language Preferences:</strong> Your default Zhuyin font, optional English/number font replacement toggle and font family name, and UI display language.
+                            <span class="storage-keys">Stored keys: <code>DEFAULT_BPMF_FONT</code> (legacy <code>DEFAULT_FONT</code>), <code>REPLACE_LATIN_FONT</code>, <code>LATIN_FONT_FAMILY</code>, <code>UI_LOCALE</code></span>
+                        </li>
+                        <li>
+                            <strong>Scanning &amp; Sidebar Display Preferences:</strong> Heteronym scan scope, the include headers/footers/footnotes toggle, sidebar layout and display settings (compact footer, saved-entry hide mode, capsule position, dictionary grid columns), and custom keyboard shortcuts.
+                            <span class="storage-keys">Stored keys: <code>SCAN_SCOPE</code> (legacy <code>CORE_ONLY</code>), <code>INCLUDE_NON_BODY_SECTIONS</code>, <code>HIDE_FOOTER</code>, <code>DICT_HIDE_MODE</code>, <code>DICT_CAPSULE_POS</code>, <code>DICT_GRID_COLS</code>, <code>KEYBOARD_SHORTCUTS</code></span>
+                        </li>
+                        <li>
+                            <strong>Optional Gemini AI Settings (stored only if you enable or configure Gemini AI):</strong> Your own Gemini API key, privacy consent state, preferred Gemini model, auto-run AI on read toggle, and AI auto-retry settings.
+                            <span class="storage-keys">Stored keys: <code>GEMINI_API_KEY</code>, <code>GEMINI_CONSENTED</code>, <code>GEMINI_MODEL</code>, <code>AUTO_AI_ON_READ</code>, <code>AI_AUTO_RETRY</code>, <code>AI_AUTO_RETRY_COUNT</code></span>
+                        </li>
+                        <li>
+                            <strong>Client-Side Browser Storage &amp; Local File Operations:</strong> Browser <code>localStorage</code> stores only an optional UI language fallback (never document text). Personal Dictionary JSON export and import run entirely locally in your browser with no external network requests.
+                        </li>
+                    </ul>
                 </section>
 
                 <section class="policy-section" id="retention">
                     <h2>
                         <span class="sec-num">5</span>
-                        <span data-lang="zh">資料保留</span>
-                        <span data-lang="en">Data Retention</span>
+                        <span data-lang="zh">資料保留與刪除</span>
+                        <span data-lang="en">Data Retention &amp; Deletion</span>
                     </h2>
-                    <p data-lang="zh">本外掛不具備開發者後端資料庫，也不保留任何文件內容；您的文件始終留在您的 Google 文件™中。僅您個人帳號的介面偏好設定與（若主動填寫的）自備 Gemini API Key 會保存在 Apps Script <code>UserProperties</code> 中，您可隨時於側邊欄清除 API Key 或解除安裝本外掛以移除設定。</p>
-                    <p data-lang="en">We do not operate a backend database and do not retain any document content; all document content remains solely within your Google Docs™ document. Only your UI preferences and (if voluntarily provided) your own Gemini API key are stored in your Apps Script <code>UserProperties</code>, which you can clear at any time via "Clear Key" in the sidebar or by uninstalling the Add-on.</p>
+                    <p data-lang="zh">本外掛不具備開發者後端資料庫，也不會保留任何文件內容；您的文件始終留在您的 Google 文件™中。儲存在您個人 Apps Script <code>UserProperties</code> 的設定與字典資料，您可隨時透過以下方式刪除：</p>
+                    <p data-lang="en">We do not operate a backend database and do not retain any document content; your documents remain solely in Google Docs™. You can delete any data stored in your personal Apps Script <code>UserProperties</code> at any time:</p>
+
+                    <ul class="policy-list" data-lang="zh">
+                        <li><strong>刪除個人字典詞條：</strong>直接在側邊欄開啟個人字典的「刪除模式」，選取並移除個別或全部詞條。</li>
+                        <li><strong>清除 Gemini API Key 與同意狀態：</strong>隨時前往側邊欄「AI 設定」點擊「清除金鑰」按鈕，即可立即刪除已儲存的 API Key 與隱私同意狀態。</li>
+                        <li><strong>移除所有其餘偏好設定：</strong>您可以解除安裝本外掛，或前往 <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">Google 帳戶第三方存取權限設定</a> 撤銷本外掛的授權，以移除其餘儲存的偏好設定。</li>
+                    </ul>
+
+                    <ul class="policy-list" data-lang="en">
+                        <li><strong>Delete Personal Dictionary entries:</strong> Open the sidebar's delete mode in the Personal Dictionary tab to remove individual or all saved entries directly.</li>
+                        <li><strong>Clear Gemini API key &amp; consent state:</strong> Click the "Clear Key" button in AI Settings at any time to immediately delete your stored Gemini API key and consent state.</li>
+                        <li><strong>Remove all remaining saved preferences:</strong> Uninstall the Add-on from Google Workspace Marketplace or revoke access in your <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">Google Account third-party access settings</a>.</li>
+                    </ul>
                 </section>
 
                 <section class="policy-section" id="contact">
