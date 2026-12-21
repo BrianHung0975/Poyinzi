@@ -34,13 +34,15 @@ Google Docs™ 注音排版、破音字校正與純國字切換工具（v2.0.0�
 
 ## 介面預覽
 
-![完整工作區與 4 層掃描定位](images/hero-workspace.webp)
+![破音字標注 Poyinzi 品牌總覽與一鍵注音排版](images/showcase/zh-tw/01-hero-zhuyin.webp)
 
-| 注／純一鍵切換（局部放大聚焦） | 個人字典管理與讀音展開 |
+| 注音・純國字一鍵切換（標楷・粉圓・芫荽） | 智慧破音字偵測與 4 層掃描 |
 | :---: | :---: |
-| ![注與純國字切換放大特寫](images/feature-pure-hanzi-zoom.webp) | ![個人字典管理頁](images/feature-personal-dict.webp) |
+| ![純國字切換：字嗨注音標楷、粉圓、芫荽](images/showcase/zh-tw/02-pure-hanzi.webp) | ![一鍵掃描全文精準抓出破音字](images/showcase/zh-tw/03-heteronym-scan.webp) |
 
-![設定頁：4 層掃描範圍、隱藏模式與自訂快捷鍵](images/feature-settings-ai.webp)
+| 一鍵選音與批次更新 | 個人詞庫與偏好設定 |
+| :---: | :---: |
+| ![點選正確讀音並批次寫回文件](images/showcase/zh-tw/04-reading-select.webp) | ![個人詞庫管理與預設字型掃描設定](images/showcase/zh-tw/05-personal-dict.webp) |
 
 ## 安裝與使用方式
 
@@ -70,7 +72,10 @@ Google Docs™ 注音排版、破音字校正與純國字切換工具（v2.0.0�
 ├── privacy.html                # 隱私權政策頁面
 ├── README.md                   # 繁體中文說明文件
 ├── README.en.md                # 英文說明文件
-├── images/                     # 2x 真實介面截圖、放大特寫與純 Logo 封面
+├── images/                     # 官網與 Marketplace 雙語展示截圖、Logo 封面
+│   ├── showcase/
+│   │   ├── zh-tw/              # 繁體中文 5 張 1280×800 展示圖（PNG + WebP）
+│   │   └── en/                 # 英文 5 張 1280×800 展示圖（PNG + WebP）
 │   ├── hero-workspace.{png,webp}
 │   ├── feature-pure-hanzi-zoom.webp
 │   ├── feature-personal-dict.webp
