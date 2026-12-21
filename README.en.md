@@ -40,7 +40,7 @@ This repository hosts the official GitHub Pages website for **Poyinzi (破音字
 | :---: | :---: |
 | ![Pure Hanzi Toggle with Kai-ti, Huninn and Iansui](images/showcase/en/02-pure-hanzi.webp) | ![Smart Heteronym Detection in Context](images/showcase/en/03-heteronym-scan.webp) |
 
-| 1-Click Reading Selection & Update | Personal Dictionary & Preferences |
+| 1-Click Reading Selection & Update | Personal Dictionary, Preferences & More |
 | :---: | :---: |
 | ![Pick Readings and Update Instantly](images/showcase/en/04-reading-select.webp) | ![Personal Dictionary and Font or Scan Preferences](images/showcase/en/05-personal-dict.webp) |
 
