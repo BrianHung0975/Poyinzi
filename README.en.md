@@ -34,13 +34,15 @@ This repository hosts the official GitHub Pages website for **Poyinzi (破音字
 
 ## Screenshots
 
-![Workspace and 4-Tier Heteronym Sync](images/hero-workspace.webp)
+![Poyinzi Brand Overview and 1-Click Zhuyin Typography](images/showcase/en/01-hero-zhuyin.webp)
 
-| Zero-Reflow Pure Hanzi Toggle (Zoomed) | Personal Dictionary Manager |
+| Pure Hanzi Toggle (Kai-ti, Huninn & Iansui) | Smart Heteronym Detection |
 | :---: | :---: |
-| ![Pure Hanzi Toggle Zoomed](images/feature-pure-hanzi-zoom.webp) | ![Personal Dictionary](images/feature-personal-dict.webp) |
+| ![Pure Hanzi Toggle with Kai-ti, Huninn and Iansui](images/showcase/en/02-pure-hanzi.webp) | ![Smart Heteronym Detection in Context](images/showcase/en/03-heteronym-scan.webp) |
 
-![Settings: 4-Tier Scopes, Hide Modes, and Custom Shortcuts](images/feature-settings-ai.webp)
+| 1-Click Reading Selection & Update | Personal Dictionary, Preferences & More |
+| :---: | :---: |
+| ![Pick Readings and Update Instantly](images/showcase/en/04-reading-select.webp) | ![Personal Dictionary and Font or Scan Preferences](images/showcase/en/05-personal-dict.webp) |
 
 ## Installation & Usage
 
@@ -70,7 +72,10 @@ This repository hosts the official GitHub Pages website for **Poyinzi (破音字
 ├── privacy.html                # Privacy Policy page
 ├── README.md                   # Traditional Chinese README
 ├── README.en.md                # English README
-├── images/                     # 2x real-UI screenshots, zoomed callouts, and Logo covers
+├── images/                     # Bilingual website & Marketplace showcase screenshots and Logo covers
+│   ├── showcase/
+│   │   ├── zh-tw/              # Traditional Chinese 5-slide 1280×800 showcase (PNG + WebP)
+│   │   └── en/                 # English 5-slide 1280×800 showcase (PNG + WebP)
 │   ├── hero-workspace.{png,webp}
 │   ├── feature-pure-hanzi-zoom.webp
 │   ├── feature-personal-dict.webp
