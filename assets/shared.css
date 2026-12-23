@@ -78,6 +78,10 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
     flex-shrink: 0;
 }
 
+.brand-link picture {
+    display: contents;
+}
+
 .brand-link img {
     width: 32px;
     height: 32px;
