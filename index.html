@@ -8,8 +8,8 @@
     <title>破音字標注 Poyinzi — Google Docs 注音排版、破音字校正與純國字切換工具</title>
     <meta name="description" content="免費 Google Docs™ 擴充功能：套用三款 Bpmf 注音字型、4 層破音字掃描、同字型切換純國字、個人字典與選用 Gemini AI 輔助判讀。">
     <link rel="canonical" href="https://toobuzy.dev/Poyinzi/">
-    <link rel="icon" type="image/jpeg" href="images/logo.jpg">
-    <link rel="apple-touch-icon" href="images/logo.jpg">
+    <link rel="icon" type="image/png" sizes="64x64" href="images/favicon-64.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
 
     <!-- Open Graph -->
     <meta property="og:type" content="website">
@@ -33,7 +33,8 @@
     <!-- Google Fonts: Real Bpmf Zhuyin fonts for Before/After & Interactive Settings Cards -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bpmf+Zihi+Kai+Std&family=Bpmf+Huninn&family=Bpmf+Iansui&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bpmf+Zihi+Kai+Std&family=Bpmf+Iansui&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Bpmf+Zihi+Kai+Std&family=Bpmf+Huninn&family=Bpmf+Iansui&display=swap" rel="stylesheet"></noscript>
 
     <!-- Structured Data (JSON-LD) -->
     <script type="application/ld+json">
@@ -2184,7 +2185,10 @@
     <header class="site-header">
         <div class="wrap site-header-inner">
             <a class="brand-link" href="#top">
-                <img src="images/logo.jpg" alt="Poyinzi Logo" width="32" height="32">
+                <picture>
+                    <source type="image/webp" srcset="images/logo-64.webp 1x, images/logo-64.webp 2x, images/logo-96.webp 3x">
+                    <img src="images/logo-64.jpg" width="32" height="32" alt="Poyinzi Logo" decoding="async">
+                </picture>
                 <span data-lang="zh">破音字標注 Poyinzi</span>
                 <span data-lang="en">Poyinzi</span>
             </a>
@@ -3227,6 +3231,21 @@
     <script src="assets/lang.js"></script>
     <script>
         const PLAIN_IVS = String.fromCodePoint(0xE01E0);
+        const LAZY_BPMF_FONTS = {
+            'Bpmf Huninn': 'https://fonts.googleapis.com/css2?family=Bpmf+Huninn&display=swap'
+        };
+        const loadedBpmfFonts = new Set();
+
+        function ensureBpmfFont(fontName) {
+            const href = LAZY_BPMF_FONTS[fontName];
+            if (!href || loadedBpmfFonts.has(fontName)) return;
+            loadedBpmfFonts.add(fontName);
+            if (document.querySelector(`link[rel="stylesheet"][href="${href}"]`)) return;
+            const link = document.createElement('link');
+            link.rel = 'stylesheet';
+            link.href = href;
+            document.head.appendChild(link);
+        }
 
         function demoIsEn() {
             return document.body.classList.contains('lang-en');
@@ -3621,6 +3640,7 @@
         }
 
         function demoSetQuickFont(font, isPlain) {
+            ensureBpmfFont(font);
             demoPureFont = font;
             demoPureAll = !!isPlain;
             demoRenderPure();
@@ -4667,6 +4687,7 @@
                     b.className = 'np-font-btn' + (npState.font === fd.f && npState.plainAll === fd.plain ? ' active' : '');
                     b.textContent = isEn ? fd.en : fd.zh;
                     b.onclick = () => {
+                        ensureBpmfFont(fd.f);
                         npState.font = fd.f;
                         npState.plainAll = fd.plain;
                         npSetStatus((isEn ? 'Applied ' : '已套用 ') + (isEn ? fd.en : fd.zh), true);
