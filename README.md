@@ -76,7 +76,6 @@ Google Docs™ 注音排版、破音字校正與純國字切換工具（v2.0.0�
 │   ├── showcase/
 │   │   ├── zh-tw/              # 繁體中文 5 張 1280×800 展示圖（PNG + WebP）
 │   │   └── en/                 # 英文 5 張 1280×800 展示圖（PNG + WebP）
-│   ├── hero-workspace.{png,webp}
 │   ├── feature-pure-hanzi-zoom.webp
 │   ├── feature-personal-dict.webp
 │   ├── feature-settings-ai.webp
@@ -84,15 +83,6 @@ Google Docs™ 注音排版、破音字校正與純國字切換工具（v2.0.0�
 │   ├── banner.jpg
 │   ├── logo-mark.png
 │   └── logo.jpg
-```
-
-### 重新渲染官網視覺素材
-
-```bash
-cd scripts/render-assets
-npm install
-npx playwright install chromium
-node render.mjs
 ```
 
 ## 支援與回饋
