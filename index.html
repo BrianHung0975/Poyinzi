@@ -161,158 +161,13 @@
     }
     </script>
 
+    <link rel="stylesheet" href="assets/shared.css">
+
     <style>
         :root {
-            --navy: #132B4C;
-            --navy-deep: #0D1E36;
-            --teal: #0D646B;
-            --teal-dark: #0A4E54;
-            --teal-light: #E6F2F3;
-            --amber: #F59B00;
-            --amber-hover: #FFA91A;
-            --amber-soft: #FFF7E6;
-            --bg: #F4F7F8;
-            --surface: #FFFFFF;
-            --text: #1E2C36;
-            --muted: #51616A;
-            --border: #D9E4E8;
             --docs-blue: #1A73E8;
             --docs-blue-soft: #E8F0FE;
-            --radius-sm: 8px;
-            --radius-md: 14px;
-            --radius-lg: 20px;
-            --shadow-sm: 0 2px 10px rgba(19, 43, 76, 0.06);
-            --shadow-md: 0 12px 32px rgba(19, 43, 76, 0.11);
             --shadow-lg: 0 22px 54px rgba(13, 30, 54, 0.24);
-            --container: 1180px;
-        }
-
-        *, *::before, *::after { box-sizing: border-box; }
-        html { scroll-behavior: smooth; }
-
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans TC", sans-serif;
-            line-height: 1.7;
-            color: var(--text);
-            margin: 0;
-            background: var(--surface);
-            -webkit-font-smoothing: antialiased;
-        }
-
-        body.lang-zh [data-lang="en"] { display: none !important; }
-        body.lang-en [data-lang="zh"] { display: none !important; }
-
-        .wrap {
-            width: 100%;
-            max-width: var(--container);
-            margin: 0 auto;
-            padding: 0 24px;
-        }
-
-        a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visible {
-            outline: 2px solid var(--teal);
-            outline-offset: 2px;
-        }
-
-        /* Sticky Header Nav */
-        .site-header {
-            position: sticky;
-            top: 0;
-            z-index: 100;
-            background: rgba(255, 255, 255, 0.94);
-            backdrop-filter: blur(10px);
-            border-bottom: 1px solid var(--border);
-        }
-
-        .site-header-inner {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 16px;
-            min-height: 66px;
-        }
-
-        .brand-link {
-            display: inline-flex;
-            align-items: center;
-            gap: 10px;
-            text-decoration: none;
-            color: var(--navy);
-            font-weight: 800;
-            font-size: 16px;
-            white-space: nowrap;
-            flex-shrink: 0;
-        }
-
-        .brand-link img {
-            width: 32px;
-            height: 32px;
-            border-radius: 8px;
-            object-fit: cover;
-            box-shadow: 0 2px 6px rgba(19, 43, 76, 0.16);
-        }
-
-        .header-nav {
-            display: flex;
-            align-items: center;
-            gap: 20px;
-            flex-wrap: wrap;
-        }
-
-        .header-nav a {
-            color: var(--text);
-            text-decoration: none;
-            font-size: 14px;
-            font-weight: 600;
-            white-space: nowrap;
-            transition: color 0.15s;
-        }
-
-        .header-nav a:hover { color: var(--teal); }
-
-        .header-actions {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            flex-shrink: 0;
-        }
-
-        .lang-switch {
-            background: transparent;
-            color: var(--navy);
-            border: 1px solid var(--border);
-            border-radius: 999px;
-            padding: 6px 13px;
-            font-size: 13px;
-            font-weight: 700;
-            cursor: pointer;
-            white-space: nowrap;
-            transition: background 0.15s, border-color 0.15s;
-        }
-
-        .lang-switch:hover {
-            background: var(--teal-light);
-            border-color: var(--teal);
-        }
-
-        .btn-cta-sm {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            background: var(--navy);
-            color: #FFFFFF;
-            text-decoration: none;
-            font-size: 13px;
-            font-weight: 700;
-            padding: 8px 16px;
-            border-radius: 999px;
-            white-space: nowrap;
-            transition: background 0.15s, transform 0.15s;
-        }
-
-        .btn-cta-sm:hover {
-            background: var(--teal);
-            transform: translateY(-1px);
         }
 
         /* Hero Section (Logo style matching screenshot 6) */
@@ -2290,21 +2145,8 @@
             border-radius: 4px;
         }
 
-        /* Footer */
-        footer {
-            background: var(--bg);
-            border-top: 1px solid var(--border);
-            padding: 28px 0 36px;
-            text-align: center;
-            font-size: 13.5px;
-            color: var(--muted);
-        }
-
-        footer a { color: var(--teal); text-decoration: underline; text-underline-offset: 2px; }
-
         /* Responsive */
         @media (max-width: 1020px) {
-            .header-nav { display: none; }
             .hero-grid,
             .feature-row,
             .feature-row.reverse,
@@ -2321,12 +2163,10 @@
         }
 
         @media (max-width: 680px) {
-            .wrap { padding: 0 16px; }
             .hero { padding: 40px 0 46px; }
             .section { padding: 52px 0; }
             .compare-grid { grid-template-columns: 1fr; }
             .sb-stage-side { flex-direction: column; align-items: center; }
-            .btn-cta-sm { display: none; }
             .hero-stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 18px; }
             .np-shell { flex-direction: column; height: auto; }
             .np-docs-col { max-height: none; }
@@ -2337,7 +2177,9 @@
     </style>
 </head>
 
-<body class="lang-zh">
+<body class="lang-zh"
+    data-title-zh="破音字標注 Poyinzi — Google Docs 注音排版、破音字校正與純國字切換工具"
+    data-title-en="Poyinzi — Zhuyin Typography, Heteronym Correction &amp; Pure Hanzi Toggle for Google Docs™">
 
     <header class="site-header">
         <div class="wrap site-header-inner">
@@ -3382,141 +3224,159 @@
         </div>
     </footer>
 
+    <script src="assets/lang.js"></script>
     <script>
-        /* Language toggle + sync into playground iframe */
-        function setLanguage(lang) {
-            var isEn = lang === 'en';
-            document.body.className = isEn ? 'lang-en' : 'lang-zh';
-            document.documentElement.lang = isEn ? 'en' : 'zh-TW';
-            document.title = isEn
-                ? 'Poyinzi — Zhuyin Typography, Heteronym Correction & Pure Hanzi Toggle for Google Docs™'
-                : '破音字標注 Poyinzi — Google Docs 注音排版、破音字校正與純國字切換工具';
-            try {
-                localStorage.setItem('poyinzi-lang', isEn ? 'en' : 'zh');
-            } catch (e) { }
-            if (typeof npRenderSidebar === 'function') npRenderSidebar();
-            if (typeof npRenderDoc === 'function') npRenderDoc();
-            if (typeof demoRenderAll === 'function') demoRenderAll();
-        }
-
-        function toggleLanguage() {
-            setLanguage(document.body.classList.contains('lang-en') ? 'zh' : 'en');
-        }
+        const PLAIN_IVS = String.fromCodePoint(0xE01E0);
 
         function demoIsEn() {
             return document.body.classList.contains('lang-en');
         }
 
         function demoGlyph(ch, idx) {
-            if (idx === -1) return ch + String.fromCodePoint(0xE01E0);
+            if (idx === -1) return ch + PLAIN_IVS;
             return idx > 0 ? (ch + String.fromCodePoint(0xE01E0 + idx)) : ch;
         }
 
-        var DEMO_PLUS_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>';
-        var DEMO_CHECK_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>';
+        const DEMO_PLUS_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>';
+        const DEMO_CHECK_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>';
+
+        function demoBuildReadingBtn(opts) {
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = (opts.btnClass || 'sb-reading-btn')
+                + (opts.selected ? ' selected' : '')
+                + (opts.kbCursor ? ' kb-cursor' : '');
+            if (opts.minHeight) btn.style.minHeight = opts.minHeight;
+            if (opts.title) btn.title = opts.title;
+            if (opts.ariaLabel) btn.setAttribute('aria-label', opts.ariaLabel);
+            if (opts.digitLabel) {
+                const badge = document.createElement('span');
+                badge.className = 'sb-digit-badge';
+                badge.textContent = opts.digitLabel;
+                btn.appendChild(badge);
+            }
+            const glyphText = demoGlyph(opts.ch, opts.level);
+            if (opts.directGlyph) {
+                if (opts.fontCss) btn.style.fontFamily = opts.fontCss;
+                btn.textContent = glyphText;
+            } else {
+                const glyph = document.createElement('span');
+                glyph.className = 'sb-reading-glyph';
+                if (opts.fontCss) glyph.style.fontFamily = opts.fontCss;
+                if (opts.glyphFontSize) glyph.style.fontSize = opts.glyphFontSize;
+                glyph.textContent = glyphText;
+                btn.appendChild(glyph);
+            }
+            if (opts.subTag) {
+                const pTag = document.createElement('span');
+                pTag.className = 'sb-reading-sub-tag';
+                pTag.textContent = opts.subTag;
+                btn.appendChild(pTag);
+            }
+            if (opts.onClick) btn.onclick = opts.onClick;
+            return btn;
+        }
 
         function demoBuildHetCard(opts) {
-            var isEn = demoIsEn();
-            var fontCss = "'" + (opts.fontFamily || 'Bpmf Zihi Kai Std') + "', 'Bpmf Zihi Kai Std', serif";
-            var card = document.createElement('div');
-            card.className = 'sb-het-card'
-                + (opts.focused ? ' card-focused' : '')
-                + (opts.dictSaved ? ' dict-saved-card' : '')
-                + (opts.expandedHidden ? ' dict-expanded-card' : '');
+            const isEn = demoIsEn();
+            const isNp = opts.variant === 'np';
+            const fontCss = opts.fontCss || ("'" + (opts.fontFamily || 'Bpmf Zihi Kai Std') + "', 'Bpmf Zihi Kai Std', serif");
+            const card = document.createElement('div');
+            card.className = (isNp ? 'np-card' : 'sb-het-card')
+                + (opts.focused ? (isNp ? ' focused' : ' card-focused') : '')
+                + (!isNp && opts.dictSaved ? ' dict-saved-card' : '')
+                + (!isNp && opts.expandedHidden ? ' dict-expanded-card' : '');
             if (opts.dataAttr) card.setAttribute(opts.dataAttr[0], opts.dataAttr[1]);
             if (opts.onCardClick) card.onclick = opts.onCardClick;
 
-            var header = document.createElement('div');
-            header.className = 'sb-het-header';
+            const header = document.createElement('div');
+            header.className = isNp ? 'np-card-head' : 'sb-het-header';
 
-            var snippet = document.createElement('div');
-            snippet.className = 'sb-het-snippet';
+            const snippet = document.createElement('div');
+            snippet.className = isNp ? 'np-ctx' : 'sb-het-snippet';
             snippet.appendChild(document.createTextNode(opts.prefix || ''));
-            var hl = document.createElement('span');
-            hl.className = 'sb-het-hl';
+            const hl = document.createElement('span');
+            hl.className = isNp ? 'np-ctx-char' : 'sb-het-hl';
             hl.textContent = opts.ch;
             snippet.appendChild(hl);
             snippet.appendChild(document.createTextNode(opts.suffix || ''));
             if (opts.aiPicked) {
-                var tag = document.createElement('span');
+                const tag = document.createElement('span');
                 tag.className = 'sb-ai-tag';
                 tag.textContent = isEn ? 'AI Pick' : 'AI 建議';
                 snippet.appendChild(tag);
             }
             header.appendChild(snippet);
 
-            var actions = document.createElement('div');
-            actions.className = 'sb-het-actions';
+            const actionsHost = isNp ? header : document.createElement('div');
+            if (!isNp) actionsHost.className = 'sb-het-actions';
             if (opts.showDictBtn !== false) {
-                var dictBtn = document.createElement('button');
+                const dictBtn = document.createElement('button');
                 dictBtn.type = 'button';
-                dictBtn.className = 'sb-het-act-btn' + (opts.dictSaved ? ' saved' : '');
-                dictBtn.innerHTML = opts.dictSaved ? DEMO_CHECK_SVG : DEMO_PLUS_SVG;
-                dictBtn.setAttribute('aria-label', opts.dictSaved ? (isEn ? 'In dictionary' : '已加入個人字典') : (isEn ? 'Add to dictionary' : '加入個人字典'));
-                dictBtn.onclick = function (ev) {
+                dictBtn.className = (isNp ? 'np-dict-add' : 'sb-het-act-btn') + (opts.dictSaved ? ' saved' : '');
+                if (isNp) {
+                    dictBtn.textContent = opts.dictSaved ? '✓' : '+';
+                    dictBtn.title = opts.dictSaved
+                        ? (isEn ? 'Saved in demo dict' : '已加入示範字典')
+                        : (isEn ? 'Add to demo dict' : '加入示範字典');
+                } else {
+                    dictBtn.innerHTML = opts.dictSaved ? DEMO_CHECK_SVG : DEMO_PLUS_SVG;
+                    dictBtn.setAttribute('aria-label', opts.dictSaved ? (isEn ? 'In dictionary' : '已加入個人字典') : (isEn ? 'Add to dictionary' : '加入個人字典'));
+                }
+                dictBtn.onclick = (ev) => {
                     ev.stopPropagation();
                     if (opts.onDictToggle) opts.onDictToggle();
                 };
-                actions.appendChild(dictBtn);
+                actionsHost.appendChild(dictBtn);
             }
             if (opts.onCollapse) {
-                var colBtn = document.createElement('button');
+                const colBtn = document.createElement('button');
                 colBtn.type = 'button';
                 colBtn.className = 'sb-het-act-btn';
                 colBtn.textContent = '×';
                 colBtn.setAttribute('aria-label', isEn ? 'Collapse' : '收合');
-                colBtn.onclick = function (ev) {
+                colBtn.onclick = (ev) => {
                     ev.stopPropagation();
                     opts.onCollapse();
                 };
-                actions.appendChild(colBtn);
+                actionsHost.appendChild(colBtn);
             }
-            header.appendChild(actions);
+            if (!isNp) header.appendChild(actionsHost);
             card.appendChild(header);
 
-            var optGrid = document.createElement('div');
-            optGrid.className = 'sb-reading-options';
-            (opts.options || [0, 1, -1]).forEach(function (lv, idx) {
-                var btn = document.createElement('button');
-                btn.type = 'button';
-                btn.className = 'sb-reading-btn'
-                    + (opts.selected === lv ? ' selected' : '')
-                    + (opts.kbCursorIdx === idx ? ' kb-cursor' : '');
-                if (lv === -1) {
-                    btn.title = isEn ? 'Pure Hanzi' : '純國字';
-                    btn.setAttribute('aria-label', opts.ch + (isEn ? ' Pure Hanzi' : ' 純國字'));
-                } else {
-                    btn.setAttribute('aria-label', opts.ch + ' ' + (idx + 1));
-                }
-                if (opts.showDigits) {
-                    var badge = document.createElement('span');
-                    badge.className = 'sb-digit-badge';
-                    badge.textContent = String(idx + 1);
-                    btn.appendChild(badge);
-                }
-                var glyph = document.createElement('span');
-                glyph.className = 'sb-reading-glyph';
-                glyph.style.fontFamily = fontCss;
-                glyph.textContent = demoGlyph(opts.ch, lv);
-                btn.appendChild(glyph);
-                if (lv === -1 && opts.labelPlain) {
-                    var pTag = document.createElement('span');
-                    pTag.className = 'sb-reading-sub-tag';
-                    pTag.textContent = isEn ? 'Pure' : '純';
-                    btn.appendChild(pTag);
-                }
-                btn.onclick = function (ev) {
-                    ev.stopPropagation();
-                    if (opts.onSelect) opts.onSelect(lv, idx);
-                };
-                optGrid.appendChild(btn);
+            const optGrid = document.createElement('div');
+            optGrid.className = isNp ? 'np-opts' : 'sb-reading-options';
+            (opts.options || [0, 1, -1]).forEach((lv, idx) => {
+                const isPlain = lv === -1;
+                const ariaLabel = opts.getOptionAriaLabel
+                    ? opts.getOptionAriaLabel(lv, idx)
+                    : (isPlain
+                        ? (opts.ch + (isEn ? ' Pure Hanzi' : ' 純國字'))
+                        : (opts.ch + ' ' + (idx + 1)));
+                optGrid.appendChild(demoBuildReadingBtn({
+                    btnClass: isNp ? 'np-opt' : 'sb-reading-btn',
+                    ch: opts.ch,
+                    level: lv,
+                    selected: opts.selected === lv,
+                    kbCursor: !isNp && opts.kbCursorIdx === idx,
+                    title: isPlain ? (isEn ? 'Pure Hanzi' : '純國字') : '',
+                    ariaLabel,
+                    digitLabel: opts.showDigits ? String(idx + 1) : '',
+                    directGlyph: isNp,
+                    fontCss,
+                    subTag: (isPlain && opts.labelPlain) ? (isEn ? 'Pure' : '純') : '',
+                    onClick: (ev) => {
+                        ev.stopPropagation();
+                        if (opts.onSelect) opts.onSelect(lv, idx);
+                    }
+                }));
             });
             card.appendChild(optGrid);
             return card;
         }
 
         /* Row 1: 4-tier Scan Scope UI shell (hardcoded sample counts & cards) */
-        var DEMO_SCAN_DATA = {
+        const DEMO_SCAN_DATA = {
             disputed: {
                 count: 52,
                 cards: [
@@ -3546,29 +3406,29 @@
                 ]
             }
         };
-        var demoCurrentScope = 'core';
+        let demoCurrentScope = 'core';
 
         function demoSetScope(scope) {
             demoCurrentScope = DEMO_SCAN_DATA[scope] ? scope : 'core';
-            document.querySelectorAll('[data-demo-scope]').forEach(function (btn) {
+            document.querySelectorAll('[data-demo-scope]').forEach((btn) => {
                 btn.classList.toggle('active', btn.getAttribute('data-demo-scope') === demoCurrentScope);
             });
             demoRenderScope();
         }
 
         function demoRenderScope() {
-            var isEn = demoIsEn();
-            var data = DEMO_SCAN_DATA[demoCurrentScope] || DEMO_SCAN_DATA.core;
-            var st = document.getElementById('demo-scope-status');
+            const isEn = demoIsEn();
+            const data = DEMO_SCAN_DATA[demoCurrentScope] || DEMO_SCAN_DATA.core;
+            const st = document.getElementById('demo-scope-status');
             if (st) {
                 st.textContent = isEn
                     ? ('Sample matches: ' + data.count + ' items · Showing ' + data.cards.length + ' card(s)')
                     : ('示範掃描：' + data.count + ' 處 · 預覽 ' + data.cards.length + ' 張卡片');
             }
-            var wrap = document.getElementById('demo-scope-cards');
+            const wrap = document.getElementById('demo-scope-cards');
             if (!wrap) return;
             wrap.innerHTML = '';
-            data.cards.forEach(function (c, i) {
+            data.cards.forEach((c, i) => {
                 wrap.appendChild(demoBuildHetCard({
                     prefix: c.p,
                     ch: c.ch,
@@ -3576,7 +3436,7 @@
                     options: c.opts,
                     selected: c.sel,
                     focused: i === 0,
-                    onSelect: function (lv) {
+                    onSelect: (lv) => {
                         c.sel = lv;
                         demoRenderScope();
                     }
@@ -3585,27 +3445,27 @@
         }
 
         /* Row 2: Two-Way Locate UI shell */
-        var DEMO_LOC_ITEMS = [
+        const DEMO_LOC_ITEMS = [
             { p: '昨天去銀', ch: '行', s: '辦完事', opts: [0, 1, -1], sel: 1, zh: '行（銀行）', en: '行 (bank)' },
             { p: '辦完事，', ch: '覺', s: '得很累', opts: [0, 1, -1], sel: 0, zh: '覺（覺得）', en: '覺 (feel)' },
             { p: '很累，卻', ch: '還', s: '得重新', opts: [0, 1, -1], sel: 0, zh: '還（還得）', en: '還 (still)' },
             { p: '卻還得', ch: '重', s: '新調整行程', opts: [0, 1, -1], sel: 1, zh: '重（重新）', en: '重 (re-)' },
             { p: '重新調整', ch: '行', s: '程。', opts: [0, 1, -1], sel: 0, zh: '行（行程）', en: '行 (schedule)' }
         ];
-        var demoLocCardIdx = 0;
-        var demoDocCursorIdx = 0;
+        let demoLocCardIdx = 0;
+        let demoDocCursorIdx = 0;
 
         function demoRenderLocate() {
-            var isEn = demoIsEn();
-            document.querySelectorAll('[data-loc-idx]').forEach(function (el) {
-                var idx = Number(el.getAttribute('data-loc-idx'));
+            const isEn = demoIsEn();
+            document.querySelectorAll('[data-loc-idx]').forEach((el) => {
+                const idx = Number(el.getAttribute('data-loc-idx'));
                 el.classList.toggle('doc-hl', idx === demoLocCardIdx);
                 el.classList.toggle('cursor', idx === demoDocCursorIdx && idx !== demoLocCardIdx);
             });
-            var cardsWrap = document.getElementById('demo-locate-cards');
+            const cardsWrap = document.getElementById('demo-locate-cards');
             if (cardsWrap) {
                 cardsWrap.innerHTML = '';
-                DEMO_LOC_ITEMS.forEach(function (it, idx) {
+                DEMO_LOC_ITEMS.forEach((it, idx) => {
                     cardsWrap.appendChild(demoBuildHetCard({
                         prefix: it.p,
                         ch: it.ch,
@@ -3614,15 +3474,15 @@
                         selected: it.sel,
                         focused: idx === demoLocCardIdx,
                         dataAttr: ['data-loc-card', String(idx)],
-                        onCardClick: function () { demoLocateFromCard(idx); },
-                        onSelect: function (lv) {
+                        onCardClick: () => { demoLocateFromCard(idx); },
+                        onSelect: (lv) => {
                             it.sel = lv;
                             demoLocateFromCard(idx);
                         }
                     }));
                 });
             }
-            var st = document.getElementById('demo-locate-status');
+            const st = document.getElementById('demo-locate-status');
             if (st && !st.dataset.touched) {
                 st.textContent = isEn
                     ? 'Click any underlined word above, then press the crosshair button below.'
@@ -3631,10 +3491,10 @@
         }
 
         function demoScrollLocateCard(idx) {
-            var scrollBox = document.getElementById('demo-locate-scroll');
-            var card = scrollBox && scrollBox.querySelector('[data-loc-card="' + idx + '"]');
+            const scrollBox = document.getElementById('demo-locate-scroll');
+            const card = scrollBox && scrollBox.querySelector('[data-loc-card="' + idx + '"]');
             if (!scrollBox || !card) return;
-            var targetTop = card.offsetTop - scrollBox.offsetTop - 12;
+            const targetTop = card.offsetTop - scrollBox.offsetTop - 12;
             scrollBox.scrollTo({ top: Math.max(0, targetTop), behavior: 'smooth' });
         }
 
@@ -3642,10 +3502,10 @@
             demoLocCardIdx = idx;
             demoDocCursorIdx = idx;
             demoRenderLocate();
-            var st = document.getElementById('demo-locate-status');
+            const st = document.getElementById('demo-locate-status');
             if (st) {
                 st.dataset.touched = '1';
-                var item = DEMO_LOC_ITEMS[idx];
+                const item = DEMO_LOC_ITEMS[idx];
                 st.textContent = demoIsEn()
                     ? ('Card -> Doc: highlighted ' + item.en)
                     : ('卡片 → 文件：已反白定位「' + item.zh + '」');
@@ -3655,10 +3515,10 @@
         function demoSetDocCursor(idx) {
             demoDocCursorIdx = idx;
             demoRenderLocate();
-            var st = document.getElementById('demo-locate-status');
+            const st = document.getElementById('demo-locate-status');
             if (st) {
                 st.dataset.touched = '1';
-                var item = DEMO_LOC_ITEMS[idx];
+                const item = DEMO_LOC_ITEMS[idx];
                 st.textContent = demoIsEn()
                     ? ('Cursor at ' + item.en + '. Press the crosshair button below.')
                     : ('游標移至「' + item.zh + '」，請點右下角準星鈕定位卡片。');
@@ -3669,10 +3529,10 @@
             demoLocCardIdx = demoDocCursorIdx;
             demoRenderLocate();
             demoScrollLocateCard(demoLocCardIdx);
-            var st = document.getElementById('demo-locate-status');
+            const st = document.getElementById('demo-locate-status');
             if (st) {
                 st.dataset.touched = '1';
-                var item = DEMO_LOC_ITEMS[demoLocCardIdx];
+                const item = DEMO_LOC_ITEMS[demoLocCardIdx];
                 st.textContent = demoIsEn()
                     ? ('Doc -> Card: focused card ' + item.en)
                     : ('文件 → 卡片：已聚焦「' + item.zh + '」卡片');
@@ -3680,21 +3540,20 @@
         }
 
         /* Row 3: Quick Font & Pure Hanzi Toggle UI shell */
-        var demoPureFont = 'Bpmf Zihi Kai Std';
-        var demoPureAll = false;
-        var demoSingleCharLv = 1;
+        let demoPureFont = 'Bpmf Zihi Kai Std';
+        let demoPureAll = false;
+        let demoSingleCharLv = 1;
 
         function demoRenderPure() {
-            var isEn = demoIsEn();
-            var pEl = document.getElementById('demo-pure-preview');
-            var plain = String.fromCodePoint(0xE01E0);
+            const isEn = demoIsEn();
+            const pEl = document.getElementById('demo-pure-preview');
             if (pEl) {
-                var text = '昨天去銀行辦完事，一覺醒來重新調整。';
-                var out = '';
-                for (var i = 0; i < text.length; i++) {
-                    var ch = text[i];
+                const text = '昨天去銀行辦完事，一覺醒來重新調整。';
+                let out = '';
+                for (let i = 0; i < text.length; i++) {
+                    const ch = text[i];
                     if (demoPureAll && /[\u4e00-\u9fff]/.test(ch)) {
-                        out += ch + plain;
+                        out += ch + PLAIN_IVS;
                     } else if (i === 4) {
                         out += demoGlyph('行', demoSingleCharLv);
                     } else if (i === 10) {
@@ -3709,16 +3568,16 @@
                 pEl.textContent = out;
             }
 
-            var fl = document.getElementById('demo-pure-font-label');
+            const fl = document.getElementById('demo-pure-font-label');
             if (fl) fl.textContent = demoPureFont;
-            var mb = document.getElementById('demo-pure-mode-badge');
+            const mb = document.getElementById('demo-pure-mode-badge');
             if (mb) {
                 mb.textContent = demoPureAll
                     ? (isEn ? 'Pure Hanzi' : '純國字模式')
                     : (isEn ? 'Zhuyin' : '注音模式');
                 mb.classList.toggle('pure', demoPureAll);
             }
-            var cap = document.getElementById('demo-pure-caption');
+            const cap = document.getElementById('demo-pure-caption');
             if (cap) {
                 if (demoPureAll) {
                     cap.textContent = isEn
@@ -3735,7 +3594,7 @@
                 }
             }
 
-            var cardWrap = document.getElementById('demo-pure-single-card');
+            const cardWrap = document.getElementById('demo-pure-single-card');
             if (cardWrap) {
                 cardWrap.innerHTML = '';
                 cardWrap.appendChild(demoBuildHetCard({
@@ -3747,16 +3606,16 @@
                     selected: demoPureAll ? -1 : demoSingleCharLv,
                     focused: true,
                     labelPlain: true,
-                    onSelect: function (lv) { demoSetSingleChar(lv); }
+                    onSelect: (lv) => { demoSetSingleChar(lv); }
                 }));
             }
 
-            document.querySelectorAll('[data-qf]').forEach(function (btn) {
-                var key = btn.getAttribute('data-qf');
+            document.querySelectorAll('[data-qf]').forEach((btn) => {
+                const key = btn.getAttribute('data-qf');
                 btn.classList.toggle('active', key === (demoPureFont + '|' + (demoPureAll ? '1' : '0')));
             });
-            var zb = document.getElementById('demo-pure-btn-z');
-            var pb = document.getElementById('demo-pure-btn-p');
+            const zb = document.getElementById('demo-pure-btn-z');
+            const pb = document.getElementById('demo-pure-btn-p');
             if (zb) zb.classList.toggle('active', !demoPureAll);
             if (pb) pb.classList.toggle('active', demoPureAll);
         }
@@ -3779,7 +3638,7 @@
         }
 
         /* Row 4: Faithful Personal Dictionary UI shell + Live Home Cards Sync */
-        var DEMO_DICT_BASE = [
+        const DEMO_DICT_BASE = [
             { ch: '行', zhuyin: 'ㄒㄧㄥ ㄏㄤ', readings: ['ㄒㄧㄥˊ', 'ㄏㄤˊ', 'ㄒㄧㄥˋ', 'ㄏㄤˋ'], selected: 1 },
             { ch: '得', zhuyin: 'ㄉㄜ ㄉㄟ', readings: ['ㄉㄜˊ', '˙ㄉㄜ', 'ㄉㄟˇ'], selected: 1 },
             { ch: '累', zhuyin: 'ㄌㄟ', readings: ['ㄌㄟˋ', 'ㄌㄟˇ'], selected: 0 },
@@ -3789,62 +3648,60 @@
             { ch: '樂', zhuyin: 'ㄌㄜ ㄩㄝ ㄧㄠ', readings: ['ㄌㄜˋ', 'ㄩㄝˋ', 'ㄧㄠˋ'], selected: 1 },
             { ch: '著', zhuyin: 'ㄓㄜ ㄓㄨ ㄓㄠ ㄓㄨㄛ', readings: ['˙ㄓㄜ', 'ㄓㄨˋ', 'ㄓㄠ', 'ㄓㄠˊ', 'ㄓㄨㄛˊ'], selected: 0 }
         ];
-        var DEMO_DICT_IMPORT_EXTRA = [
+        const DEMO_DICT_IMPORT_EXTRA = [
             { ch: '便', zhuyin: 'ㄅㄧㄢ ㄆㄧㄢ', readings: ['ㄅㄧㄢˋ', 'ㄆㄧㄢˊ'], selected: 1 },
             { ch: '還', zhuyin: 'ㄏㄞ ㄏㄨㄢ', readings: ['ㄏㄞˊ', 'ㄏㄨㄢˊ'], selected: 1 }
         ];
-        var demoDictItems = DEMO_DICT_BASE.map(function (d) { return Object.assign({}, d); });
-        var demoDictCols = 4;
-        var demoDictActiveCh = '得';
-        var demoDictQuery = '';
-        var demoDictDeleteMode = false;
-        var demoDictDeleteSet = {};
-        var demoDictImportOpen = false;
-        var demoDictSyncMsgZh = '';
-        var demoDictSyncMsgEn = '';
+        let demoDictItems = DEMO_DICT_BASE.map((d) => { return Object.assign({}, d); });
+        let demoDictCols = 4;
+        let demoDictActiveCh = '得';
+        let demoDictQuery = '';
+        let demoDictDeleteMode = false;
+        let demoDictDeleteSet = {};
+        let demoDictImportOpen = false;
+        let demoDictSyncMsgZh = '';
+        let demoDictSyncMsgEn = '';
 
         function demoDictStatus(zh, en) {
             demoDictSyncMsgZh = zh || '';
             demoDictSyncMsgEn = en || zh || '';
-            var el = document.getElementById('demo-dict-sync-status');
+            const el = document.getElementById('demo-dict-sync-status');
             if (el) el.textContent = demoIsEn() ? demoDictSyncMsgEn : demoDictSyncMsgZh;
         }
 
         function demoDictGetFiltered() {
-            var q = demoDictQuery.trim();
+            const q = demoDictQuery.trim();
             if (!q) return demoDictItems;
-            var qClean = q.replace(/[ˊˇˋ˙\s]/g, '');
-            return demoDictItems.filter(function (it) {
-                return it.ch.indexOf(q) !== -1 || (qClean && it.zhuyin.indexOf(qClean) !== -1);
-            });
+            const qClean = q.replace(/[ˊˇˋ˙\s]/g, '');
+            return demoDictItems.filter((it) => it.ch.includes(q) || (qClean && it.zhuyin.includes(qClean)));
         }
 
         function demoDictFind(ch) {
-            for (var i = 0; i < demoDictItems.length; i++) {
+            for (let i = 0; i < demoDictItems.length; i++) {
                 if (demoDictItems[i].ch === ch) return demoDictItems[i];
             }
             return null;
         }
 
         function demoRenderDictPreview() {
-            var wrap = document.getElementById('demo-dict-preview-cards');
-            var st = document.getElementById('demo-dict-sync-status');
+            const wrap = document.getElementById('demo-dict-preview-cards');
+            const st = document.getElementById('demo-dict-sync-status');
             if (!wrap) return;
-            var isEn = demoIsEn();
+            const isEn = demoIsEn();
             if (st) {
-                var customMsg = isEn ? demoDictSyncMsgEn : demoDictSyncMsgZh;
+                const customMsg = isEn ? demoDictSyncMsgEn : demoDictSyncMsgZh;
                 st.textContent = customMsg || (isEn
                     ? ('Synced with dictionary (' + demoDictItems.length + ' chars)')
                     : ('與個人字典同步中（共 ' + demoDictItems.length + ' 字）'));
             }
-            var previewDefs = [
+            const previewDefs = [
                 { p: '昨天去銀', ch: '行', s: '辦完事', opts: [0, 1, -1], fallback: 0 },
                 { p: '覺', ch: '得', s: '很累', opts: [0, 1, -1], fallback: 0 },
                 { p: '便宜又方', ch: '便', s: '', opts: [0, 1, -1], fallback: 0 }
             ];
             wrap.innerHTML = '';
-            previewDefs.forEach(function (pd) {
-                var entry = demoDictFind(pd.ch);
+            previewDefs.forEach((pd) => {
+                const entry = demoDictFind(pd.ch);
                 wrap.appendChild(demoBuildHetCard({
                     prefix: pd.p,
                     ch: pd.ch,
@@ -3852,18 +3709,18 @@
                     options: pd.opts,
                     selected: entry ? entry.selected : pd.fallback,
                     dictSaved: !!entry,
-                    onDictToggle: function () {
+                    onDictToggle: () => {
                         if (entry) {
-                            demoDictItems = demoDictItems.filter(function (it) { return it.ch !== pd.ch; });
+                            demoDictItems = demoDictItems.filter((it) => { return it.ch !== pd.ch; });
                             demoDictStatus('已從字典移除「' + pd.ch + '」', 'Removed "' + pd.ch + '" from dictionary');
                         } else {
-                            var base = DEMO_DICT_BASE.concat(DEMO_DICT_IMPORT_EXTRA).filter(function (x) { return x.ch === pd.ch; })[0];
+                            const base = DEMO_DICT_BASE.concat(DEMO_DICT_IMPORT_EXTRA).filter((x) => { return x.ch === pd.ch; })[0];
                             if (base) demoDictItems.push(Object.assign({}, base));
                             demoDictStatus('已將「' + pd.ch + '」加入字典', 'Added "' + pd.ch + '" to dictionary');
                         }
                         demoRenderDict();
                     },
-                    onSelect: function (lv) {
+                    onSelect: (lv) => {
                         if (entry && lv >= 0 && lv < entry.readings.length) {
                             entry.selected = lv;
                             demoDictStatus('已更新字典讀音：' + pd.ch, 'Updated reading for ' + pd.ch);
@@ -3874,29 +3731,29 @@
             });
         }
 
-        var demoDictDragActive = false;
-        var demoDictDragTargetVal = true;
-        var demoDictSuppressClick = false;
+        let demoDictDragActive = false;
+        let demoDictDragTargetVal = true;
+        let demoDictSuppressClick = false;
         function demoDictSyncDeleteConfirm() {
-            var delConfirm = document.getElementById('demo-dict-del-confirm');
-            var selCount = Object.keys(demoDictDeleteSet).length;
+            const delConfirm = document.getElementById('demo-dict-del-confirm');
+            const selCount = Object.keys(demoDictDeleteSet).length;
             if (delConfirm) {
                 delConfirm.disabled = selCount === 0;
                 delConfirm.textContent = (demoIsEn() ? 'Delete (' : '確認刪除 (') + selCount + ')';
             }
         }
-        window.addEventListener('pointerup', function () {
+        window.addEventListener('pointerup', () => {
             if (!demoDictDragActive) return;
             demoDictDragActive = false;
-            setTimeout(function () { demoDictSuppressClick = false; }, 0);
+            setTimeout(() => { demoDictSuppressClick = false; }, 0);
             demoRenderDict();
         });
-        window.addEventListener('pointermove', function (e) {
+        window.addEventListener('pointermove', (e) => {
             if (!demoDictDragActive || !demoDictDeleteMode) return;
-            var el = document.elementFromPoint(e.clientX, e.clientY);
-            var cell = el && el.closest ? el.closest('.sb-dict-cell[data-dict-ch]') : null;
+            const el = document.elementFromPoint(e.clientX, e.clientY);
+            const cell = el && el.closest ? el.closest('.sb-dict-cell[data-dict-ch]') : null;
             if (!cell) return;
-            var ch = cell.getAttribute('data-dict-ch');
+            const ch = cell.getAttribute('data-dict-ch');
             if (!ch) return;
             if (demoDictDragTargetVal) demoDictDeleteSet[ch] = true;
             else delete demoDictDeleteSet[ch];
@@ -3905,18 +3762,18 @@
         });
 
         function demoRenderDict() {
-            var body = document.getElementById('demo-dict-body');
-            var countEl = document.getElementById('demo-dict-count');
-            var zoomOut = document.getElementById('demo-dict-zoom-out');
-            var zoomIn = document.getElementById('demo-dict-zoom-in');
-            var delBtn = document.getElementById('demo-dict-del-btn');
-            var delBar = document.getElementById('demo-dict-delete-bar');
-            var delConfirm = document.getElementById('demo-dict-del-confirm');
-            var searchInput = document.getElementById('demo-dict-search');
-            var clearBtn = document.getElementById('demo-dict-search-clear');
+            const body = document.getElementById('demo-dict-body');
+            const countEl = document.getElementById('demo-dict-count');
+            const zoomOut = document.getElementById('demo-dict-zoom-out');
+            const zoomIn = document.getElementById('demo-dict-zoom-in');
+            const delBtn = document.getElementById('demo-dict-del-btn');
+            const delBar = document.getElementById('demo-dict-delete-bar');
+            const delConfirm = document.getElementById('demo-dict-del-confirm');
+            const searchInput = document.getElementById('demo-dict-search');
+            const clearBtn = document.getElementById('demo-dict-search-clear');
             if (!body) return;
 
-            var isEn = demoIsEn();
+            const isEn = demoIsEn();
             if (searchInput) {
                 searchInput.placeholder = isEn ? 'Search Hanzi or Zhuyin (e.g. ㄏㄤ)' : '搜尋國字或注音（免聲調，例如 ㄏㄤ）';
             }
@@ -3927,16 +3784,16 @@
             if (delBtn) delBtn.classList.toggle('active-danger', demoDictDeleteMode);
             if (delBar) delBar.classList.toggle('visible', demoDictDeleteMode);
 
-            var selCount = Object.keys(demoDictDeleteSet).length;
+            const selCount = Object.keys(demoDictDeleteSet).length;
             if (delConfirm) {
                 delConfirm.disabled = selCount === 0;
                 delConfirm.textContent = (isEn ? 'Delete (' : '確認刪除 (') + selCount + ')';
             }
 
-            var list = demoDictGetFiltered();
+            const list = demoDictGetFiltered();
             body.innerHTML = '';
             if (list.length === 0) {
-                var emp = document.createElement('div');
+                const emp = document.createElement('div');
                 emp.className = 'sb-dict-empty';
                 emp.textContent = isEn ? 'No matching sample entries.' : '找不到符合的範例字。';
                 body.appendChild(emp);
@@ -3944,30 +3801,30 @@
                 return;
             }
 
-            var glyphPx = demoDictCols === 4 ? 27 : (demoDictCols === 6 ? 22 : 18);
-            var cellH = demoDictCols === 4 ? 46 : (demoDictCols === 6 ? 40 : 34);
+            const glyphPx = demoDictCols === 4 ? 27 : (demoDictCols === 6 ? 22 : 18);
+            const cellH = demoDictCols === 4 ? 46 : (demoDictCols === 6 ? 40 : 34);
 
-            for (var r = 0; r < list.length; r += demoDictCols) {
-                var slice = list.slice(r, r + demoDictCols);
-                var rowWrap = document.createElement('div');
+            for (let r = 0; r < list.length; r += demoDictCols) {
+                const slice = list.slice(r, r + demoDictCols);
+                const rowWrap = document.createElement('div');
                 rowWrap.className = 'sb-dict-row-wrap';
-                var grid = document.createElement('div');
+                const grid = document.createElement('div');
                 grid.className = 'sb-dict-grid';
                 grid.style.gridTemplateColumns = 'repeat(' + demoDictCols + ', minmax(0, 1fr))';
 
-                var expandedEntry = null;
-                slice.forEach(function (entry) {
-                    var btn = document.createElement('button');
+                let expandedEntry = null;
+                slice.forEach((entry) => {
+                    const btn = document.createElement('button');
                     btn.type = 'button';
-                    var isActive = !demoDictDeleteMode && entry.ch === demoDictActiveCh;
-                    var isDelSel = demoDictDeleteMode && !!demoDictDeleteSet[entry.ch];
+                    const isActive = !demoDictDeleteMode && entry.ch === demoDictActiveCh;
+                    const isDelSel = demoDictDeleteMode && !!demoDictDeleteSet[entry.ch];
                     btn.className = 'sb-dict-cell' + (isActive ? ' active' : '') + (isDelSel ? ' delete-selected' : '');
                     btn.style.fontSize = glyphPx + 'px';
                     btn.style.height = isActive ? (cellH + 6) + 'px' : cellH + 'px';
                     btn.textContent = demoGlyph(entry.ch, entry.selected);
                     btn.setAttribute('data-dict-ch', entry.ch);
                     btn.setAttribute('aria-label', entry.ch + ' ' + entry.readings[entry.selected]);
-                    btn.onpointerdown = function (e) {
+                    btn.onpointerdown = (e) => {
                         if (!demoDictDeleteMode || e.button !== 0) return;
                         e.preventDefault();
                         demoDictDragActive = true;
@@ -3978,7 +3835,7 @@
                         btn.classList.toggle('delete-selected', demoDictDragTargetVal);
                         demoDictSyncDeleteConfirm();
                     };
-                    btn.onclick = function () {
+                    btn.onclick = () => {
                         if (demoDictSuppressClick) return;
                         if (demoDictDeleteMode) {
                             if (demoDictDeleteSet[entry.ch]) delete demoDictDeleteSet[entry.ch];
@@ -3995,27 +3852,24 @@
                 rowWrap.appendChild(grid);
 
                 if (expandedEntry) {
-                    var panel = document.createElement('div');
+                    const panel = document.createElement('div');
                     panel.className = 'sb-dict-expand-panel';
-                    var rGrid = document.createElement('div');
+                    const rGrid = document.createElement('div');
                     rGrid.className = 'sb-dict-readings-grid';
-                    expandedEntry.readings.forEach(function (rd, rIdx) {
-                        var ob = document.createElement('button');
-                        ob.type = 'button';
-                        ob.className = 'sb-reading-btn' + (expandedEntry.selected === rIdx ? ' selected' : '');
-                        ob.style.minHeight = '44px';
-                        var g = document.createElement('span');
-                        g.className = 'sb-reading-glyph';
-                        g.style.fontSize = '26px';
-                        g.textContent = demoGlyph(expandedEntry.ch, rIdx);
-                        ob.appendChild(g);
-                        ob.setAttribute('aria-label', expandedEntry.ch + ' ' + rd);
-                        ob.onclick = function () {
-                            expandedEntry.selected = rIdx;
-                            demoDictStatus('已同步更新讀音：' + expandedEntry.ch + '（' + rd + '）', 'Updated reading: ' + expandedEntry.ch + ' (' + rd + ')');
-                            demoRenderDict();
-                        };
-                        rGrid.appendChild(ob);
+                    expandedEntry.readings.forEach((rd, rIdx) => {
+                        rGrid.appendChild(demoBuildReadingBtn({
+                            ch: expandedEntry.ch,
+                            level: rIdx,
+                            selected: expandedEntry.selected === rIdx,
+                            minHeight: '44px',
+                            glyphFontSize: '26px',
+                            ariaLabel: expandedEntry.ch + ' ' + rd,
+                            onClick: () => {
+                                expandedEntry.selected = rIdx;
+                                demoDictStatus('已同步更新讀音：' + expandedEntry.ch + '（' + rd + '）', 'Updated reading: ' + expandedEntry.ch + ' (' + rd + ')');
+                                demoRenderDict();
+                            }
+                        }));
                     });
                     panel.appendChild(rGrid);
                     rowWrap.appendChild(panel);
@@ -4031,48 +3885,48 @@
         }
 
         function demoUpdateAllDictSvgOutlines() {
-            var body = document.getElementById('demo-dict-body');
+            const body = document.getElementById('demo-dict-body');
             if (!body) return;
-            var wraps = body.querySelectorAll('.sb-dict-row-wrap');
-            for (var i = 0; i < wraps.length; i++) {
+            const wraps = body.querySelectorAll('.sb-dict-row-wrap');
+            for (let i = 0; i < wraps.length; i++) {
                 demoUpdateDictSvgOutline(wraps[i]);
             }
         }
 
         function demoUpdateDictSvgOutline(rowWrap) {
             if (!rowWrap) return;
-            var activeCell = rowWrap.querySelector('.sb-dict-cell.active');
-            var panel = rowWrap.querySelector('.sb-dict-expand-panel');
-            var oldSvg = rowWrap.querySelector('.sb-dict-outline-svg');
+            const activeCell = rowWrap.querySelector('.sb-dict-cell.active');
+            const panel = rowWrap.querySelector('.sb-dict-expand-panel');
+            const oldSvg = rowWrap.querySelector('.sb-dict-outline-svg');
             if (oldSvg && oldSvg.parentNode) oldSvg.parentNode.removeChild(oldSvg);
             rowWrap.classList.remove('svg-outlined');
             if (!activeCell || !panel) return;
 
-            var gRect = rowWrap.getBoundingClientRect();
-            var cRect = activeCell.getBoundingClientRect();
-            var pRect = panel.getBoundingClientRect();
+            const gRect = rowWrap.getBoundingClientRect();
+            const cRect = activeCell.getBoundingClientRect();
+            const pRect = panel.getBoundingClientRect();
             if (!gRect.width || !cRect.width || !pRect.width) return;
 
-            var ins = 0.75;
-            var px1 = pRect.left - gRect.left + ins;
-            var px2 = pRect.right - gRect.left - ins;
-            var py = pRect.top - gRect.top + ins;
-            var py2 = pRect.bottom - gRect.top - ins;
-            var y1 = cRect.top - gRect.top + ins;
-            var x1 = Math.max(px1, cRect.left - gRect.left + ins);
-            var x2 = Math.min(px2, cRect.right - gRect.left - ins);
+            const ins = 0.75;
+            const px1 = pRect.left - gRect.left + ins;
+            const px2 = pRect.right - gRect.left - ins;
+            const py = pRect.top - gRect.top + ins;
+            const py2 = pRect.bottom - gRect.top - ins;
+            const y1 = cRect.top - gRect.top + ins;
+            let x1 = Math.max(px1, cRect.left - gRect.left + ins);
+            let x2 = Math.min(px2, cRect.right - gRect.left - ins);
 
-            var R = 10;
-            var leftGap = x1 - px1;
-            var rightGap = px2 - x2;
-            var flushLeft = leftGap < 3;
-            var flushRight = rightGap < 3;
+            const R = 10;
+            const leftGap = x1 - px1;
+            const rightGap = px2 - x2;
+            const flushLeft = leftGap < 3;
+            const flushRight = rightGap < 3;
             if (flushLeft) x1 = px1;
             if (flushRight) x2 = px2;
-            var rL = flushLeft ? 0 : Math.min(8, Math.max(0, leftGap / 2), Math.max(0, (py - y1) / 2));
-            var rR = flushRight ? 0 : Math.min(8, Math.max(0, rightGap / 2), Math.max(0, (py - y1) / 2));
+            const rL = flushLeft ? 0 : Math.min(8, Math.max(0, leftGap / 2), Math.max(0, (py - y1) / 2));
+            const rR = flushRight ? 0 : Math.min(8, Math.max(0, rightGap / 2), Math.max(0, (py - y1) / 2));
 
-            var d = '';
+            let d = '';
             if (flushLeft) {
                 d += 'M ' + px1 + ' ' + (y1 + R);
                 d += ' A ' + R + ' ' + R + ' 0 0 1 ' + (px1 + R) + ' ' + y1;
@@ -4108,11 +3962,11 @@
                 d += ' Z';
             }
 
-            var SVG_NS = 'http://www.w3.org/2000/svg';
-            var svg = document.createElementNS(SVG_NS, 'svg');
+            const SVG_NS = 'http://www.w3.org/2000/svg';
+            const svg = document.createElementNS(SVG_NS, 'svg');
             svg.setAttribute('class', 'sb-dict-outline-svg');
             svg.setAttribute('aria-hidden', 'true');
-            var path = document.createElementNS(SVG_NS, 'path');
+            const path = document.createElementNS(SVG_NS, 'path');
             path.setAttribute('d', d);
             path.setAttribute('fill', '#FFFFFF');
             path.setAttribute('stroke', '#1A73E8');
@@ -4128,20 +3982,20 @@
         window.addEventListener('resize', demoUpdateAllDictSvgOutlines);
 
         function demoDictSearchInput() {
-            var input = document.getElementById('demo-dict-search');
+            const input = document.getElementById('demo-dict-search');
             demoDictQuery = input ? input.value : '';
             demoRenderDict();
         }
 
         function demoDictClearSearch() {
-            var input = document.getElementById('demo-dict-search');
+            const input = document.getElementById('demo-dict-search');
             if (input) input.value = '';
             demoDictQuery = '';
             demoRenderDict();
         }
 
         function demoDictZoom(dir) {
-            var next = demoDictCols + (dir > 0 ? 2 : -2);
+            let next = demoDictCols + (dir > 0 ? 2 : -2);
             if (next < 4) next = 4;
             if (next > 8) next = 8;
             demoDictCols = next;
@@ -4151,16 +4005,16 @@
 
         function demoDictToggleImport(force) {
             demoDictImportOpen = (typeof force === 'boolean') ? force : !demoDictImportOpen;
-            var banner = document.getElementById('demo-dict-import-banner');
+            const banner = document.getElementById('demo-dict-import-banner');
             if (banner) banner.classList.toggle('visible', demoDictImportOpen);
         }
 
         function demoDictApplyImport(mode) {
             if (mode === 'merge') {
-                DEMO_DICT_IMPORT_EXTRA.forEach(function (ex) {
+                DEMO_DICT_IMPORT_EXTRA.forEach((ex) => {
                     if (!demoDictFind(ex.ch)) demoDictItems.push(Object.assign({}, ex));
                 });
-                var xing = demoDictFind('行');
+                const xing = demoDictFind('行');
                 if (xing) xing.selected = 0;
                 demoDictStatus('已模擬合併：新增「便、還」並更新「行」。', 'Merged sample: added 便, 還 and updated 行.');
             } else {
@@ -4187,12 +4041,12 @@
         }
 
         function demoDictConfirmDelete() {
-            var count = Object.keys(demoDictDeleteSet).length;
-            demoDictItems = demoDictItems.filter(function (it) { return !demoDictDeleteSet[it.ch]; });
+            const count = Object.keys(demoDictDeleteSet).length;
+            demoDictItems = demoDictItems.filter((it) => { return !demoDictDeleteSet[it.ch]; });
             demoDictDeleteSet = {};
             demoDictDeleteMode = false;
             if (demoDictItems.length === 0) {
-                demoDictItems = DEMO_DICT_BASE.map(function (d) { return Object.assign({}, d); });
+                demoDictItems = DEMO_DICT_BASE.map((d) => { return Object.assign({}, d); });
                 demoDictActiveCh = '得';
                 demoDictStatus('已刪除全部並自動重設示範字典。', 'Cleared all and restored defaults.');
             } else {
@@ -4202,45 +4056,45 @@
         }
 
         /* Row 5: Hide Mode live list UI shell */
-        var demoHideMode = 'inline';
-        var demoCapsulePos = 'bottom';
-        var demoHiddenExpanded = false;
+        let demoHideMode = 'inline';
+        let demoCapsulePos = 'bottom';
+        let demoHiddenExpanded = false;
 
         function demoSetHideMode(mode) {
             demoHideMode = mode;
             demoHiddenExpanded = false;
-            document.querySelectorAll('[data-demo-hide]').forEach(function (b) {
+            document.querySelectorAll('[data-demo-hide]').forEach((b) => {
                 b.classList.toggle('active', b.getAttribute('data-demo-hide') === mode);
             });
-            var row = document.getElementById('demo-capsule-pos-row');
+            const row = document.getElementById('demo-capsule-pos-row');
             if (row) row.style.display = mode === 'capsule' ? 'flex' : 'none';
             demoRenderHideList();
         }
 
         function demoSetCapsulePos(pos) {
             demoCapsulePos = pos;
-            document.querySelectorAll('[data-demo-cpos]').forEach(function (b) {
+            document.querySelectorAll('[data-demo-cpos]').forEach((b) => {
                 b.classList.toggle('active', b.getAttribute('data-demo-cpos') === pos);
             });
             demoRenderHideList();
         }
 
         function demoRenderHideList() {
-            var list = document.getElementById('demo-hide-list');
+            const list = document.getElementById('demo-hide-list');
             if (!list) return;
-            var isEn = demoIsEn();
+            const isEn = demoIsEn();
             list.innerHTML = '';
 
             function appendHiddenCards() {
                 list.appendChild(demoBuildHetCard({
                     prefix: '昨天去銀', ch: '行', suffix: '辦完事',
                     options: [0, 1, -1], selected: 1, dictSaved: true, expandedHidden: true,
-                    onCollapse: function () { demoHiddenExpanded = false; demoRenderHideList(); }
+                    onCollapse: () => { demoHiddenExpanded = false; demoRenderHideList(); }
                 }));
                 list.appendChild(demoBuildHetCard({
                     prefix: '覺', ch: '得', suffix: '很累',
                     options: [0, 1, -1], selected: 1, dictSaved: true, expandedHidden: true,
-                    onCollapse: function () { demoHiddenExpanded = false; demoRenderHideList(); }
+                    onCollapse: () => { demoHiddenExpanded = false; demoRenderHideList(); }
                 }));
             }
 
@@ -4249,7 +4103,7 @@
                     prefix: '難得一', ch: '覺', suffix: '醒來',
                     options: [0, 1, -1], selected: 1, focused: true
                 }));
-                var div = document.createElement('button');
+                const div = document.createElement('button');
                 div.type = 'button';
                 div.className = 'sb-hidden-inline-divider';
                 div.innerHTML = '<span class="sb-hidden-inline-line"></span>' +
@@ -4258,7 +4112,7 @@
                         ? (demoHiddenExpanded ? 'Hide 2 dict matches ▴' : '2 dict matches skipped ▾')
                         : (demoHiddenExpanded ? '收合個人字典已略過 2 處 ▴' : '個人字典已略過 2 處 ▾')) +
                     '</span><span class="sb-hidden-inline-line"></span>';
-                div.onclick = function () {
+                div.onclick = () => {
                     demoHiddenExpanded = !demoHiddenExpanded;
                     demoRenderHideList();
                 };
@@ -4269,11 +4123,11 @@
                     options: [0, 1, -1], selected: 1
                 }));
             } else {
-                var cap = document.createElement('button');
+                const cap = document.createElement('button');
                 cap.type = 'button';
                 cap.className = 'sb-hidden-capsule-btn';
                 cap.innerHTML = '<span>' + (isEn ? 'Personal dictionary skipped (2)' : '個人字典已略過 2 處') + '</span><span>' + (demoHiddenExpanded ? '▴' : '▾') + '</span>';
-                cap.onclick = function () {
+                cap.onclick = () => {
                     demoHiddenExpanded = !demoHiddenExpanded;
                     demoRenderHideList();
                 };
@@ -4297,7 +4151,7 @@
         }
 
         /* Row 6: 9 Custom Shortcuts (Exact monochrome SVGs from Sidebar.html, click-to-preview) */
-        var DEMO_SHORTCUT_SVGS = {
+        const DEMO_SHORTCUT_SVGS = {
             moveUp: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"></line><polyline points="6 11 12 5 18 11"></polyline></svg>',
             moveDown: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><polyline points="6 13 12 19 18 13"></polyline></svg>',
             moveLeft: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="11 6 5 12 11 18"></polyline></svg>',
@@ -4308,7 +4162,7 @@
             addToDict: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>',
             toggleHidden: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6z"></path><circle cx="12" cy="12" r="3"></circle></svg>'
         };
-        var DEMO_SHORTCUT_DEFS = [
+        const DEMO_SHORTCUT_DEFS = [
             { id: 'moveUp', zh: '向上', en: 'Up', key: '↑' },
             { id: 'moveDown', zh: '向下', en: 'Down', key: '↓' },
             { id: 'moveLeft', zh: '向左', en: 'Left', key: '←' },
@@ -4319,7 +4173,7 @@
             { id: 'addToDict', zh: '字典', en: 'Dict', key: '⇧+' },
             { id: 'toggleHidden', zh: '隱藏', en: 'Hidden', key: '⇧H' }
         ];
-        var demoKbState = {
+        const demoKbState = {
             activeChip: null,
             focusIdx: 0,
             cursorIdx: 1,
@@ -4335,7 +4189,7 @@
         };
 
         function demoTriggerShortcut(id) {
-            var c = demoKbState.cards[demoKbState.focusIdx];
+            const c = demoKbState.cards[demoKbState.focusIdx];
             demoKbState.activeChip = id;
             demoKbState.applied = false;
             if (id === 'moveUp') {
@@ -4364,7 +4218,7 @@
                 demoKbState.statusEn = 'Load/Apply: simulated batch apply (2 items)';
             } else if (id === 'aiDetect') {
                 demoKbState.aiPicked = true;
-                demoKbState.cards.forEach(function (it) { it.sel = it.rec; });
+                demoKbState.cards.forEach((it) => { it.sel = it.rec; });
                 demoKbState.statusZh = 'AI 判讀：已預選建議讀音';
                 demoKbState.statusEn = 'AI Detect: highlighted suggested readings';
             } else if (id === 'addToDict') {
@@ -4380,12 +4234,12 @@
         }
 
         function demoRenderShortcuts() {
-            var isEn = demoIsEn();
-            var grid = document.getElementById('demo-shortcut-grid');
+            const isEn = demoIsEn();
+            const grid = document.getElementById('demo-shortcut-grid');
             if (grid) {
                 grid.innerHTML = '';
-                DEMO_SHORTCUT_DEFS.forEach(function (s) {
-                    var btn = document.createElement('button');
+                DEMO_SHORTCUT_DEFS.forEach((s) => {
+                    const btn = document.createElement('button');
                     btn.type = 'button';
                     btn.className = 'sb-shortcut-btn' + (demoKbState.activeChip === s.id ? ' active' : '');
                     btn.setAttribute('data-demo-shortcut', s.id);
@@ -4393,24 +4247,24 @@
                     btn.innerHTML = '<span class="sb-shortcut-left"><span class="sb-shortcut-icon">' + DEMO_SHORTCUT_SVGS[s.id] + '</span></span>' +
                         '<span class="sb-shortcut-key">' + s.key + '</span>';
                     btn.title = isEn ? s.en : s.zh;
-                    btn.onclick = function () { demoTriggerShortcut(s.id); };
+                    btn.onclick = () => { demoTriggerShortcut(s.id); };
                     grid.appendChild(btn);
                 });
             }
 
-            var qdEl = document.getElementById('demo-quick-digits');
-            var showDigits = !qdEl || qdEl.checked;
-            var st = document.getElementById('demo-shortcut-status');
+            const qdEl = document.getElementById('demo-quick-digits');
+            const showDigits = !qdEl || qdEl.checked;
+            const st = document.getElementById('demo-shortcut-status');
             if (st) {
                 st.className = 'sb-status-box ' + (demoKbState.applied ? 'success' : 'info');
                 st.textContent = isEn ? demoKbState.statusEn : demoKbState.statusZh;
             }
 
-            var cardsWrap = document.getElementById('demo-shortcut-cards');
+            const cardsWrap = document.getElementById('demo-shortcut-cards');
             if (cardsWrap) {
                 cardsWrap.innerHTML = '';
-                demoKbState.cards.forEach(function (c, i) {
-                    var isFoc = demoKbState.focusIdx === i;
+                demoKbState.cards.forEach((c, i) => {
+                    const isFoc = demoKbState.focusIdx === i;
                     cardsWrap.appendChild(demoBuildHetCard({
                         prefix: c.p,
                         ch: c.ch,
@@ -4422,23 +4276,23 @@
                         aiPicked: demoKbState.aiPicked,
                         showDigits: showDigits,
                         kbCursorIdx: isFoc ? demoKbState.cursorIdx : -1,
-                        onCardClick: function () {
+                        onCardClick: () => {
                             demoKbState.focusIdx = i;
                             demoRenderShortcuts();
                         },
-                        onSelect: function (lv, optIdx) {
+                        onSelect: (lv, optIdx) => {
                             demoKbState.focusIdx = i;
                             demoKbState.cursorIdx = optIdx;
                             c.sel = lv;
                             demoRenderShortcuts();
                         },
-                        onDictToggle: function () {
+                        onDictToggle: () => {
                             c.saved = !c.saved;
                             demoRenderShortcuts();
                         }
                     }));
                 });
-                var div = document.createElement('button');
+                const div = document.createElement('button');
                 div.type = 'button';
                 div.className = 'sb-hidden-inline-divider';
                 div.innerHTML = '<span class="sb-hidden-inline-line"></span>' +
@@ -4447,7 +4301,7 @@
                         ? (demoKbState.hiddenExpanded ? 'Hide 1 skipped ▴' : '1 dict match skipped ▾')
                         : (demoKbState.hiddenExpanded ? '收合已略過 1 處 ▴' : '個人字典已略過 1 處 ▾')) +
                     '</span><span class="sb-hidden-inline-line"></span>';
-                div.onclick = function () {
+                div.onclick = () => {
                     demoKbState.hiddenExpanded = !demoKbState.hiddenExpanded;
                     demoRenderShortcuts();
                 };
@@ -4457,7 +4311,7 @@
                         prefix: '卻還得', ch: '重', suffix: '新調整',
                         options: [0, 1, -1], selected: 1, dictSaved: true, expandedHidden: true,
                         showDigits: showDigits,
-                        onCollapse: function () {
+                        onCollapse: () => {
                             demoKbState.hiddenExpanded = false;
                             demoRenderShortcuts();
                         }
@@ -4483,7 +4337,7 @@
         }
 
         function demoQuickDigitsNote() {
-            var qd = document.getElementById('demo-quick-digits').checked;
+            const qd = document.getElementById('demo-quick-digits').checked;
             demoKbState.statusZh = '數字鍵 1–9 快選：' + (qd ? '已顯示角標' : '已隱藏角標');
             demoKbState.statusEn = 'Quick digits 1–9: ' + (qd ? 'badges ON' : 'badges OFF');
             demoRenderShortcuts();
@@ -4491,14 +4345,14 @@
 
         /* Row 7: Compact Home Mode bottom bar preview */
         function demoMockShare() {
-            var btn = document.getElementById('demo-share-btn');
-            var zh = document.getElementById('demo-share-label');
-            var en = document.getElementById('demo-share-label-en');
+            const btn = document.getElementById('demo-share-btn');
+            const zh = document.getElementById('demo-share-label');
+            const en = document.getElementById('demo-share-label-en');
             if (!btn) return;
             btn.classList.add('copied');
             if (zh) zh.textContent = '已複製';
             if (en) en.textContent = 'Copied';
-            setTimeout(function () {
+            setTimeout(() => {
                 btn.classList.remove('copied');
                 if (zh) zh.textContent = '分享';
                 if (en) en.textContent = 'Share';
@@ -4506,15 +4360,15 @@
         }
 
         function demoRenderCompact() {
-            var chk = document.getElementById('demo-compact-mode');
-            var wrap = document.getElementById('demo-bottom-preview');
+            const chk = document.getElementById('demo-compact-mode');
+            const wrap = document.getElementById('demo-bottom-preview');
             if (!wrap || !chk) return;
-            var compact = chk.checked;
-            var isEn = demoIsEn();
-            var gearSvg = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>';
-            var crossSvg = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="7"></circle><line x1="12" y1="2" x2="12" y2="5"></line><line x1="12" y1="19" x2="12" y2="22"></line><line x1="2" y1="12" x2="5" y2="12"></line><line x1="19" y1="12" x2="22" y2="12"></line><circle cx="12" cy="12" r="1.5" fill="currentColor"></circle></svg>';
+            const compact = chk.checked;
+            const isEn = demoIsEn();
+            const gearSvg = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>';
+            const crossSvg = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="7"></circle><line x1="12" y1="2" x2="12" y2="5"></line><line x1="12" y1="19" x2="12" y2="22"></line><line x1="2" y1="12" x2="5" y2="12"></line><line x1="19" y1="12" x2="22" y2="12"></line><circle cx="12" cy="12" r="1.5" fill="currentColor"></circle></svg>';
 
-            var html = '<div class="sb-batch-footer' + (compact ? '' : ' with-footer') + '"><div class="sb-action-row">' +
+            let html = '<div class="sb-batch-footer' + (compact ? '' : ' with-footer') + '"><div class="sb-action-row">' +
                 '<span class="sb-bp-read">' + (isEn ? 'Load' : '讀取') + '</span>' +
                 '<span class="sb-bp-apply">' + (isEn ? 'Apply All (183)' : '一鍵套用（183 處）') + '</span>';
             if (compact) {
@@ -4538,26 +4392,26 @@
         }
 
         /* Row 8: Optional Gemini AI BYOK UI shell (no API calls, fixed sample preview) */
-        var demoAiHighlighted = false;
+        let demoAiHighlighted = false;
 
         function demoAiSetStatus(msg, cls) {
-            var el = document.getElementById('demo-ai-status');
+            const el = document.getElementById('demo-ai-status');
             if (!el) return;
             el.textContent = msg;
             el.className = 'sb-ai-status' + (cls ? ' ' + cls : '');
         }
 
         function demoAiReady() {
-            var field = document.getElementById('demo-ai-key');
-            var consent = document.getElementById('demo-ai-consent');
+            const field = document.getElementById('demo-ai-key');
+            const consent = document.getElementById('demo-ai-consent');
             return !!(field && field.value.trim() && consent && consent.checked);
         }
 
         function demoAiSyncUI() {
-            var isEn = demoIsEn();
-            var ready = demoAiReady();
-            var runBtn = document.getElementById('demo-ai-run-btn');
-            var hiddenNote = document.getElementById('demo-ai-hidden-note');
+            const isEn = demoIsEn();
+            const ready = demoAiReady();
+            const runBtn = document.getElementById('demo-ai-run-btn');
+            const hiddenNote = document.getElementById('demo-ai-hidden-note');
             if (runBtn) runBtn.style.display = ready ? 'block' : 'none';
             if (hiddenNote) {
                 hiddenNote.style.display = ready ? 'none' : 'block';
@@ -4570,7 +4424,7 @@
         }
 
         function demoAiSave() {
-            var field = document.getElementById('demo-ai-key');
+            const field = document.getElementById('demo-ai-key');
             if (!field || !field.value.trim()) {
                 demoAiSetStatus(demoIsEn() ? 'Please enter a placeholder key first.' : '請先在欄位輸入範例文字。', 'err');
                 return;
@@ -4580,7 +4434,7 @@
         }
 
         function demoAiClear() {
-            var field = document.getElementById('demo-ai-key');
+            const field = document.getElementById('demo-ai-key');
             if (field) field.value = '';
             demoAiHighlighted = false;
             demoAiSetStatus(demoIsEn() ? 'Preview: sample key cleared.' : '示範預覽：已清除範例金鑰。', 'info');
@@ -4588,8 +4442,8 @@
         }
 
         function demoAiAutoToggle() {
-            var chk = document.getElementById('demo-auto-ai');
-            var on = chk && chk.checked;
+            const chk = document.getElementById('demo-auto-ai');
+            const on = chk && chk.checked;
             if (on && demoAiReady()) {
                 demoAiHighlighted = true;
                 demoAiSetStatus(demoIsEn() ? 'Auto AI ON: applied preview suggestions.' : '自動 AI 已開啟：已示範預選建議讀音。', 'ok');
@@ -4602,7 +4456,7 @@
         }
 
         function demoAiConsentChange() {
-            var consent = document.getElementById('demo-ai-consent');
+            const consent = document.getElementById('demo-ai-consent');
             if (consent && !consent.checked) {
                 demoAiSetStatus(demoIsEn() ? 'Consent unchecked: AI button hidden.' : '已取消同意：首頁 AI 判讀按鈕已隱藏。', 'info');
             } else {
@@ -4618,21 +4472,21 @@
         }
 
         function demoRenderAiCards() {
-            var wrap = document.getElementById('demo-ai-cards');
-            var pst = document.getElementById('demo-ai-preview-status');
+            const wrap = document.getElementById('demo-ai-cards');
+            const pst = document.getElementById('demo-ai-preview-status');
             if (!wrap) return;
-            var isEn = demoIsEn();
+            const isEn = demoIsEn();
             if (pst) {
                 pst.textContent = demoAiHighlighted
                     ? (isEn ? 'Preview: marked 2 suggested readings.' : '模擬完成：已標示 2 處建議讀音。')
                     : '';
             }
-            var items = [
+            const items = [
                 { p: '昨天去銀', ch: '行', s: '辦完事', rec: 1, opts: [0, 1, -1] },
                 { p: '我聽著音', ch: '樂', s: '散步', rec: 1, opts: [0, 1, -1] }
             ];
             wrap.innerHTML = '';
-            items.forEach(function (it, i) {
+            items.forEach((it, i) => {
                 wrap.appendChild(demoBuildHetCard({
                     prefix: it.p,
                     ch: it.ch,
@@ -4656,31 +4510,14 @@
             demoAiSyncUI();
         }
 
-        /* Init */
-        (function initLanguage() {
-            var params = new URLSearchParams(window.location.search);
-            var urlLang = params.get('lang');
-            if (urlLang === 'en' || urlLang === 'zh') {
-                setLanguage(urlLang);
-                return;
-            }
-            try {
-                var saved = localStorage.getItem('poyinzi-lang');
-                if (saved === 'en' || saved === 'zh') {
-                    setLanguage(saved);
-                }
-            } catch (e) { }
-        })();
-
         /* Native No-Iframe Playground (15 curated targets from 3 sample paragraphs) */
-        var NP_PLAIN_IVS = String.fromCodePoint(0xE01E0);
-        var NP_BASE_PARAGRAPHS = [
+        const NP_BASE_PARAGRAPHS = [
             '昨天去銀行辦完事，覺得很累，卻還得重新調整行程。走在人行道上，我聽著音樂、數著零錢，發現有間餐廳便宜又方便。坐下來吃飽後，原本想還書並找間教室自習，但真的太睏，只好先回家睡覺。難得一覺醒來，精神好多了，快樂得忘了長途出差的煩惱。',
             '清早，我一覺醒來，覺得精神好多了。昨晚差點忘了把書歸還給學校圖書館，還好出門前看見書包背後的便條紙，才趕緊背起背包往外走。',
             '經過街角銀行時，遇見一位愛彈琴的行家，他正朝著朝陽哼著快樂的音樂，神情格外從容。我和他打聲招呼，順便到對面市場買些便宜的水果，老闆手腳俐落，不但幫我把重量重新秤過，還挑了幾顆果皮乾淨、外表漂亮的蓮霧。'
         ];
         // Verified variant indices: default=0, alternate readings match PoyinData.html
-        var NP_TARGET_DEFS = [
+        const NP_TARGET_DEFS = [
             { p: 0, ch: '行', ctx: '銀行', rec: 1, r: ['ㄒㄧㄥˊ','ㄏㄤˊ'] },
             { p: 0, ch: '覺', ctx: '覺得', rec: 0, r: ['ㄐㄩㄝˊ','ㄐㄧㄠˋ'] },
             { p: 0, ch: '重', ctx: '重新', rec: 1, r: ['ㄓㄨㄥˋ','ㄔㄨㄥˊ'] },
@@ -4699,13 +4536,13 @@
         ];
 
         function npBuildItems() {
-            return NP_TARGET_DEFS.map(function (d, i) {
-                var text = NP_BASE_PARAGRAPHS[d.p];
-                var ctxPos = text.indexOf(d.ctx);
-                var chInCtx = d.ctx.indexOf(d.ch);
-                var offset = ctxPos >= 0 ? ctxPos + chInCtx : -1;
-                var prefix = text.slice(Math.max(0, offset - 4), offset);
-                var suffix = text.slice(offset + 1, Math.min(text.length, offset + 5));
+            return NP_TARGET_DEFS.map((d, i) => {
+                const text = NP_BASE_PARAGRAPHS[d.p];
+                const ctxPos = text.indexOf(d.ctx);
+                const chInCtx = d.ctx.indexOf(d.ch);
+                const offset = ctxPos >= 0 ? ctxPos + chInCtx : -1;
+                const prefix = text.slice(Math.max(0, offset - 4), offset);
+                const suffix = text.slice(offset + 1, Math.min(text.length, offset + 5));
                 return {
                     id: i, p: d.p, offset: offset, ch: d.ch,
                     prefix: prefix, suffix: suffix,
@@ -4714,7 +4551,7 @@
             });
         }
 
-        var npState = {
+        const npState = {
             font: 'Bpmf Iansui',
             plainAll: false,
             scanned: false,
@@ -4725,7 +4562,7 @@
         };
 
         function npSetStatus(text, isInfo) {
-            var el = document.getElementById('np-status');
+            const el = document.getElementById('np-status');
             if (!el) return;
             if (!text) {
                 el.textContent = '';
@@ -4740,19 +4577,14 @@
             return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
         }
 
-        function npGlyphForLevel(ch, level) {
-            if (level === -1) return ch + NP_PLAIN_IVS;
-            return level > 0 ? (ch + String.fromCodePoint(0xE01E0 + level)) : ch;
-        }
-
         function npRenderDoc() {
-            var body = document.getElementById('np-doc-body');
+            const body = document.getElementById('np-doc-body');
             if (!body) return;
-            var isEn = document.body.classList.contains('lang-en');
-            var fontCss = "'" + npState.font + "', 'Noto Sans TC', serif";
-            var tbFont = document.getElementById('np-tb-font');
+            const isEn = demoIsEn();
+            const fontCss = "'" + npState.font + "', 'Noto Sans TC', serif";
+            const tbFont = document.getElementById('np-tb-font');
             if (tbFont) tbFont.textContent = npState.font;
-            var modeBadge = document.getElementById('np-mode-badge');
+            const modeBadge = document.getElementById('np-mode-badge');
             if (modeBadge) {
                 modeBadge.textContent = npState.plainAll
                     ? (isEn ? 'Pure Hanzi' : '純國字模式')
@@ -4760,29 +4592,29 @@
                 modeBadge.style.color = npState.plainAll ? '#A05A00' : '#0D646B';
             }
 
-            var itemMap = {};
-            npState.items.forEach(function (it) {
+            const itemMap = {};
+            npState.items.forEach((it) => {
                 if (it.offset >= 0) itemMap[it.p + ':' + it.offset] = it;
             });
 
             body.innerHTML = '';
-            NP_BASE_PARAGRAPHS.forEach(function (text, pIdx) {
-                var p = document.createElement('p');
+            NP_BASE_PARAGRAPHS.forEach((text, pIdx) => {
+                const p = document.createElement('p');
                 p.className = 'np-para';
                 p.style.fontFamily = fontCss;
-                var html = '';
-                for (var i = 0; i < text.length; i++) {
-                    var ch = text[i];
-                    var key = pIdx + ':' + i;
-                    var item = itemMap[key];
-                    var outChar = ch;
+                let html = '';
+                for (let i = 0; i < text.length; i++) {
+                    const ch = text[i];
+                    const key = pIdx + ':' + i;
+                    const item = itemMap[key];
+                    let outChar = ch;
                     if (item && npState.applied) {
-                        outChar = npGlyphForLevel(ch, item.appliedLevel);
+                        outChar = demoGlyph(ch, item.appliedLevel);
                     } else if (npState.plainAll && /[\u4e00-\u9fff]/.test(ch)) {
-                        outChar = ch + NP_PLAIN_IVS;
+                        outChar = ch + PLAIN_IVS;
                     }
-                    var isHl = item && npState.focusedId === item.id;
-                    var isUpd = item && npState.applied && (npState.plainAll ? item.appliedLevel !== -1 : item.appliedLevel !== 0);
+                    const isHl = item && npState.focusedId === item.id;
+                    const isUpd = item && npState.applied && (npState.plainAll ? item.appliedLevel !== -1 : item.appliedLevel !== 0);
                     if (isHl) {
                         html += '<span class="np-hl" id="np-doc-hl">' + npEscapeHtml(outChar) + '</span>';
                     } else if (isUpd) {
@@ -4797,31 +4629,31 @@
         }
 
         function npScrollDocToHighlight() {
-            var container = document.getElementById('np-canvas-scroll');
-            var hl = document.getElementById('np-doc-hl');
+            const container = document.getElementById('np-canvas-scroll');
+            const hl = document.getElementById('np-doc-hl');
             if (!container || !hl) return;
-            var cRect = container.getBoundingClientRect();
-            var hRect = hl.getBoundingClientRect();
-            var targetTop = (hRect.top - cRect.top) + container.scrollTop - (container.clientHeight / 2) + (hRect.height / 2);
+            const cRect = container.getBoundingClientRect();
+            const hRect = hl.getBoundingClientRect();
+            const targetTop = (hRect.top - cRect.top) + container.scrollTop - (container.clientHeight / 2) + (hRect.height / 2);
             container.scrollTo({ top: Math.max(0, targetTop), behavior: 'smooth' });
         }
 
         function npRenderSidebar() {
-            var body = document.getElementById('np-sb-body');
-            var act = document.getElementById('np-action-row');
+            const body = document.getElementById('np-sb-body');
+            const act = document.getElementById('np-action-row');
             if (!body || !act) return;
-            var prevScrollTop = body.scrollTop;
-            var isEn = document.body.classList.contains('lang-en');
-            var fontCss = "'" + npState.font + "', 'Noto Sans TC', serif";
+            const prevScrollTop = body.scrollTop;
+            const isEn = demoIsEn();
+            const fontCss = "'" + npState.font + "', 'Noto Sans TC', serif";
             body.innerHTML = '';
 
             if (!npState.scanned) {
-                var fc = document.createElement('div');
+                const fc = document.createElement('div');
                 fc.className = 'np-welcome-card';
                 fc.innerHTML = '<div class="np-wc-head"><h3 class="np-wc-title">' + (isEn ? 'Apply Font' : '套用字型') + '</h3><span class="np-wc-sub">' + (isEn ? 'Full doc' : '套用全文') + '</span></div>';
-                var fg = document.createElement('div');
+                const fg = document.createElement('div');
                 fg.className = 'np-font-grid';
-                var fonts = [
+                const fonts = [
                     { f: 'Bpmf Zihi Kai Std', plain: false, zh: '標楷', en: 'Kai' },
                     { f: 'Bpmf Huninn', plain: false, zh: '粉圓', en: 'Huninn' },
                     { f: 'Bpmf Iansui', plain: false, zh: '芫荽', en: 'Iansui' },
@@ -4829,12 +4661,12 @@
                     { f: 'Bpmf Huninn', plain: true, zh: '純粉圓', en: 'Pure H.' },
                     { f: 'Bpmf Iansui', plain: true, zh: '純芫荽', en: 'Pure I.' }
                 ];
-                fonts.forEach(function (fd) {
-                    var b = document.createElement('button');
+                fonts.forEach((fd) => {
+                    const b = document.createElement('button');
                     b.type = 'button';
                     b.className = 'np-font-btn' + (npState.font === fd.f && npState.plainAll === fd.plain ? ' active' : '');
                     b.textContent = isEn ? fd.en : fd.zh;
-                    b.onclick = function () {
+                    b.onclick = () => {
                         npState.font = fd.f;
                         npState.plainAll = fd.plain;
                         npSetStatus((isEn ? 'Applied ' : '已套用 ') + (isEn ? fd.en : fd.zh), true);
@@ -4846,7 +4678,7 @@
                 fc.appendChild(fg);
                 body.appendChild(fc);
 
-                var gc = document.createElement('div');
+                const gc = document.createElement('div');
                 gc.className = 'np-welcome-card';
                 gc.innerHTML = '<div class="np-wc-head"><h3 class="np-wc-title">' + (isEn ? 'Quick Start' : '快速上手') + '</h3></div>' +
                     '<ol class="np-steps">' +
@@ -4856,93 +4688,58 @@
                     '</ol>';
                 body.appendChild(gc);
             } else {
-                npState.items.forEach(function (it) {
-                    var card = document.createElement('div');
-                    card.className = 'np-card' + (npState.focusedId === it.id ? ' focused' : '');
-                    card.onclick = function () {
-                        npState.focusedId = it.id;
-                        npRenderDoc();
-                        npRenderSidebar();
-                        npScrollDocToHighlight();
-                    };
-                    var head = document.createElement('div');
-                    head.className = 'np-card-head';
-                    var ctx = document.createElement('div');
-                    ctx.className = 'np-ctx';
-                    ctx.innerHTML = npEscapeHtml(it.prefix) + '<span class="np-ctx-char">' + npEscapeHtml(it.ch) + '</span>' + npEscapeHtml(it.suffix);
-                    var addBtn = document.createElement('button');
-                    addBtn.type = 'button';
-                    var saved = !!npState.dict[it.ch];
-                    addBtn.className = 'np-dict-add' + (saved ? ' saved' : '');
-                    addBtn.textContent = saved ? '✓' : '+';
-                    addBtn.title = saved ? (isEn ? 'Saved in demo dict' : '已加入示範字典') : (isEn ? 'Add to demo dict' : '加入示範字典');
-                    addBtn.onclick = function (ev) {
-                        ev.stopPropagation();
-                        if (npState.dict[it.ch]) {
-                            delete npState.dict[it.ch];
-                            npSetStatus(isEn ? ('Removed ' + it.ch) : ('已移除「' + it.ch + '」'), true);
-                        } else {
-                            npState.dict[it.ch] = it.readings[it.selected] || '純國字';
-                            npSetStatus(isEn ? ('Added ' + it.ch + ' to demo dict') : ('已將「' + it.ch + '」加入示範字典'));
-                        }
-                        npRenderSidebar();
-                    };
-                    head.appendChild(ctx);
-                    head.appendChild(addBtn);
-                    card.appendChild(head);
-
-                    var opts = document.createElement('div');
-                    opts.className = 'np-opts';
-                    it.readings.forEach(function (r, idx) {
-                        var ob = document.createElement('button');
-                        ob.type = 'button';
-                        ob.className = 'np-opt' + (it.selected === idx ? ' selected' : '');
-                        ob.style.fontFamily = fontCss;
-                        ob.textContent = npGlyphForLevel(it.ch, idx);
-                        ob.setAttribute('aria-label', it.ch + ' ' + r);
-                        ob.onclick = function (ev) {
-                            ev.stopPropagation();
-                            var changedFocus = npState.focusedId !== it.id;
-                            it.selected = idx;
+                npState.items.forEach((it) => {
+                    const saved = !!npState.dict[it.ch];
+                    const options = it.readings.map((_, idx) => idx).concat([-1]);
+                    body.appendChild(demoBuildHetCard({
+                        variant: 'np',
+                        prefix: it.prefix,
+                        ch: it.ch,
+                        suffix: it.suffix,
+                        fontCss,
+                        options,
+                        selected: it.selected,
+                        focused: npState.focusedId === it.id,
+                        dictSaved: saved,
+                        getOptionAriaLabel: (lv, idx) => (lv === -1 ? (it.ch + ' 純國字') : (it.ch + ' ' + it.readings[idx])),
+                        onCardClick: () => {
+                            npState.focusedId = it.id;
+                            npRenderDoc();
+                            npRenderSidebar();
+                            npScrollDocToHighlight();
+                        },
+                        onDictToggle: () => {
+                            if (npState.dict[it.ch]) {
+                                delete npState.dict[it.ch];
+                                npSetStatus(isEn ? ('Removed ' + it.ch) : ('已移除「' + it.ch + '」'), true);
+                            } else {
+                                npState.dict[it.ch] = it.readings[it.selected] || '純國字';
+                                npSetStatus(isEn ? ('Added ' + it.ch + ' to demo dict') : ('已將「' + it.ch + '」加入示範字典'));
+                            }
+                            npRenderSidebar();
+                        },
+                        onSelect: (lv) => {
+                            const changedFocus = npState.focusedId !== it.id;
+                            it.selected = lv;
                             npState.focusedId = it.id;
                             npRenderDoc();
                             npRenderSidebar();
                             if (changedFocus) npScrollDocToHighlight();
-                        };
-                        opts.appendChild(ob);
-                    });
-                    var pb = document.createElement('button');
-                    pb.type = 'button';
-                    pb.className = 'np-opt' + (it.selected === -1 ? ' selected' : '');
-                    pb.style.fontFamily = fontCss;
-                    pb.textContent = npGlyphForLevel(it.ch, -1);
-                    pb.title = isEn ? 'Pure Hanzi' : '純國字';
-                    pb.setAttribute('aria-label', it.ch + ' 純國字');
-                    pb.onclick = function (ev) {
-                        ev.stopPropagation();
-                        var changedFocus = npState.focusedId !== it.id;
-                        it.selected = -1;
-                        npState.focusedId = it.id;
-                        npRenderDoc();
-                        npRenderSidebar();
-                        if (changedFocus) npScrollDocToHighlight();
-                    };
-                    opts.appendChild(pb);
-                    card.appendChild(opts);
-                    body.appendChild(card);
+                        }
+                    }));
                 });
             }
 
             act.innerHTML = '';
-            var readBtn = document.createElement('button');
+            const readBtn = document.createElement('button');
             readBtn.type = 'button';
             readBtn.id = 'np-btn-read';
             readBtn.className = npState.scanned ? 'np-btn-secondary' : 'np-btn-primary';
             readBtn.textContent = isEn ? 'Load' : '讀取';
-            readBtn.onclick = function () {
+            readBtn.onclick = () => {
                 npState.scanned = true;
                 npState.focusedId = 0;
-                var cnt = npState.items.length;
+                const cnt = npState.items.length;
                 npSetStatus(isEn ? ('Loaded ' + cnt + ' demo targets') : ('已載入 ' + cnt + ' 處示範破音字'), true);
                 npRenderDoc();
                 npRenderSidebar();
@@ -4950,15 +4747,15 @@
             act.appendChild(readBtn);
 
             if (npState.scanned) {
-                var applyBtn = document.createElement('button');
+                const applyBtn = document.createElement('button');
                 applyBtn.type = 'button';
                 applyBtn.id = 'np-btn-apply';
                 applyBtn.className = 'np-btn-primary';
-                var applyCnt = npState.items.length;
+                const applyCnt = npState.items.length;
                 applyBtn.textContent = isEn ? ('Apply All (' + applyCnt + ')') : ('一鍵套用（' + applyCnt + ' 處）');
-                applyBtn.onclick = function () {
+                applyBtn.onclick = () => {
                     npState.applied = true;
-                    npState.items.forEach(function (it) { it.appliedLevel = it.selected; });
+                    npState.items.forEach((it) => { it.appliedLevel = it.selected; });
                     npSetStatus(isEn ? ('Applied ' + applyCnt + ' readings!') : ('已套用 ' + applyCnt + ' 處讀音（綠底標示已更新）'));
                     npRenderDoc();
                     npRenderSidebar();
@@ -4966,25 +4763,25 @@
                 act.appendChild(applyBtn);
             }
 
-            var pair = document.createElement('div');
+            const pair = document.createElement('div');
             pair.className = 'np-side-pair';
-            var zBtn = document.createElement('button');
+            const zBtn = document.createElement('button');
             zBtn.type = 'button';
             zBtn.id = 'np-btn-zhuyin';
             zBtn.className = 'np-mini-btn' + (!npState.plainAll ? ' active' : '');
             zBtn.textContent = isEn ? 'Bpmf' : '注';
-            zBtn.onclick = function () {
+            zBtn.onclick = () => {
                 npState.plainAll = false;
                 npSetStatus(isEn ? 'Restored Zhuyin' : '已還原注音顯示', true);
                 npRenderDoc();
                 npRenderSidebar();
             };
-            var pBtn = document.createElement('button');
+            const pBtn = document.createElement('button');
             pBtn.type = 'button';
             pBtn.id = 'np-btn-pure';
             pBtn.className = 'np-mini-btn' + (npState.plainAll ? ' active' : '');
             pBtn.textContent = isEn ? 'Pure' : '純';
-            pBtn.onclick = function () {
+            pBtn.onclick = () => {
                 npState.plainAll = true;
                 npState.applied = false;
                 npSetStatus(isEn ? 'Switched to Pure Hanzi (same font)' : '已切換為純國字（保留原字型）', true);
@@ -5013,25 +4810,30 @@
         npRenderDoc();
         npRenderSidebar();
         demoRenderAll();
+        setLanguageChangeCallback(() => {
+            npRenderSidebar();
+            npRenderDoc();
+            demoRenderAll();
+        });
 
         function handleSupportHash(smooth) {
             if (window.location.hash !== '#support') return;
-            var supportEl = document.getElementById('support');
-            var supportBtn = document.getElementById('support-form-cta');
+            const supportEl = document.getElementById('support');
+            const supportBtn = document.getElementById('support-form-cta');
             if (supportEl) {
                 supportEl.scrollIntoView({ behavior: smooth ? 'smooth' : 'instant', block: 'center' });
             }
             if (supportBtn) {
                 supportBtn.classList.add('support-btn-highlight');
-                window.setTimeout(function () {
+                window.setTimeout(() => {
                     supportBtn.classList.remove('support-btn-highlight');
                 }, 4000);
             }
         }
-        window.addEventListener('hashchange', function () { handleSupportHash(true); });
+        window.addEventListener('hashchange', () => { handleSupportHash(true); });
         if (window.location.hash === '#support') {
             handleSupportHash(false);
-            window.addEventListener('load', function () { handleSupportHash(false); });
+            window.addEventListener('load', () => { handleSupportHash(false); });
         }
     </script>
 
