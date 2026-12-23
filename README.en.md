@@ -76,7 +76,6 @@ This repository hosts the official GitHub Pages website for **Poyinzi (破音字
 │   ├── showcase/
 │   │   ├── zh-tw/              # Traditional Chinese 5-slide 1280×800 showcase (PNG + WebP)
 │   │   └── en/                 # English 5-slide 1280×800 showcase (PNG + WebP)
-│   ├── hero-workspace.{png,webp}
 │   ├── feature-pure-hanzi-zoom.webp
 │   ├── feature-personal-dict.webp
 │   ├── feature-settings-ai.webp
@@ -84,15 +83,6 @@ This repository hosts the official GitHub Pages website for **Poyinzi (破音字
 │   ├── banner.jpg
 │   ├── logo-mark.png
 │   └── logo.jpg
-```
-
-### Regenerating Visual Assets
-
-```bash
-cd scripts/render-assets
-npm install
-npx playwright install chromium
-node render.mjs
 ```
 
 ## Support & Feedback
